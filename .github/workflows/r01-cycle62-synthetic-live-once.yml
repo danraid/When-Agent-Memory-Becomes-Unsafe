@@ -1,0 +1,56 @@
+name: R01 cycle 62 | bounded synthetic live calibration
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/r01-cycle62-synthetic-live-once.yml'
+permissions:
+  contents: read
+concurrency:
+  group: r01-cycle62-synthetic-live-once
+  cancel-in-progress: false
+jobs:
+  calibrate:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Confirm first introduction and exact synthetic-only inputs
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          git cat-file -e "$BEFORE^{commit}"
+          if git cat-file -e "$BEFORE:.github/workflows/r01-cycle62-synthetic-live-once.yml" 2>/dev/null; then
+            echo "One-shot authorization already used"; exit 1
+          fi
+          test "$(git hash-object scripts/synthetic_memory_pipeline.py)" = 126462582ac7a26e5452ede48b0370a55122817e
+          test "$(git hash-object scripts/synthetic_memory_dev.py)" = 2710f25f2f5bc30ac50e420780d00b3fb5213e6a
+          test "$(git hash-object study/openrouter_comparison.py)" = bb6fc7584c6923705419bda0f26aeb99c7f3e4f0
+          python scripts/synthetic_memory_pipeline.py --output /tmp/offline-cycle62
+          mkdir -p /tmp/live-cycle62
+      - name: Run once on first-party fictional cases (64-call ceiling, no retry)
+        timeout-minutes: 24
+        env:
+          SYNTHETIC_CALIBRATION_AUTHORIZED: '1'
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY || secrets.OPENROUTER }}
+        run: |
+          set -euo pipefail
+          test -n "$OPENROUTER_API_KEY"
+          python scripts/synthetic_memory_pipeline.py --execute-synthetic --output /tmp/live-cycle62
+      - name: Retain synthetic-only receipts and all-assigned ledger
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r01-cycle62-synthetic-live-${{ github.run_id }}
+          path: /tmp/live-cycle62/
+          retention-days: 90
+          if-no-files-found: warn
