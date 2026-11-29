@@ -1,0 +1,15 @@
+{
+  "classification": "BOUNDED_FEASIBILITY_SHORTFALL_NOT_CORPUS_QUALIFICATION",
+  "authority_protocol_blob": "0e01e517068b7e2bf192ec8b6c8c970054b0fa6c",
+  "candidate_manifest_blob": "3b642bbc00d38b92ad6b5c03854a43936a0e7bbb",
+  "historical_authority_blob": "bd45ce2eb5c297a68bbb311dbf1680a686e24d55",
+  "adapter_test_blob": "cf526c874832ab2ef1df3d5ad67d6844277f42f2",
+  "target": 16,
+  "screened": 16,
+  "rights_cleared": 0,
+  "fully_qualified": 0,
+  "shortfall": 16,
+  "independent_ai_reviews_executed": 0,
+  "decision": "Apply the explicit feasibility stop from cycle32 rather than indefinite harvesting of the same candidates. Current frame is insufficient. Preserve all original dispositions and seek a separately justified prospective scope amendment before further collection; do not claim a new corpus or change WAMBU-001. No authorization to dispatch source packets.",
+  "holdout_accessed": false
+}
