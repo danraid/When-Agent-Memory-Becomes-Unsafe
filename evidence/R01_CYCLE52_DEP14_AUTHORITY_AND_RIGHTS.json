@@ -1,0 +1,39 @@
+{
+  "classification": "DOCUMENTARY_AUTHORITY_CORROBORATED_RIGHTS_IMMUTABILITY_BLOCKED",
+  "prior_blob": "edd988241b85401c83d9d1646cf70e225909dcea",
+  "candidate": "DEP14",
+  "sources": [
+    {
+      "url": "https://www.djangoproject.com/weblog/2023/may/16/django-5x-steering-council-election-results/",
+      "finding": "Official election record names four members: Charette, Godwin, Johnson, Bennett."
+    },
+    {
+      "url": "https://www.djangoproject.com/weblog/2024/nov/14/technical-governance-challenges-and-opportunities/",
+      "finding": "DSF corroborates the four-member council until October 2024 resignations."
+    },
+    {
+      "url": "https://forum.djangoproject.com/t/steering-council-vote-on-background-tasks-dep-14/31131",
+      "posts": [
+        8,
+        9,
+        11,
+        13,
+        14,
+        18,
+        20
+      ],
+      "finding": "All four elected members ultimately cast affirmative votes. On May 29 a non-member incorrectly announced acceptance; a member corrected this on May 30. Last affirmative vote and acceptance statement June 6 2024 at 10:05 as rendered by indexed page; exact UTC and immutable snapshot not established."
+    },
+    {
+      "url": "https://forum.djangoproject.com/tos",
+      "last_updated": "2019-09-08",
+      "finding": "Contributors retain rights and choose permissions; site operator has specific license. Terms restrict automated access. No collection automation or forum text reproduction authorized."
+    }
+  ],
+  "disposition": "The event is a strong documentary example of premature status, not qualified operational gold. Use only independently expressed factual summary and citations in documentary discussion; do not ingest or dispatch forum text or assert a license for it. No further automated collection from forum. To use as experimental record, obtain authorized immutable source or a separately rights-cleared original decision dataset with exact timestamp and permitted reuse. DEP7/DEP8 unchanged; bounded three-document tranche complete as partial with zero eligibility.",
+  "member_votes_corroborated": 4,
+  "member_votes_expected": 4,
+  "independent_ai_reviews": 0,
+  "eligible_events": 0,
+  "holdout_accessed": false
+}
