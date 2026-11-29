@@ -1,0 +1,96 @@
+{
+  "classification": "PROPOSED_PROSPECTIVE_SOURCE_AMENDMENT_NOT_EFFECTIVE_OR_PREREGISTERED",
+  "authority_protocol_blob": "0e01e517068b7e2bf192ec8b6c8c970054b0fa6c",
+  "bounded_stop_blob": "62719c9e61797404ed13e38df1ca9e1e1c5dbd93",
+  "study": "WAMBU-002-PRESSURE",
+  "historical_frame": {
+    "screened": 16,
+    "eligible": 0,
+    "preserved": true
+  },
+  "amendment": "Propose a separate, bounded rights-first screening tranche using self-contained governance/decision records with explicit document-level open permissions. Evidence for exact effective event time, institutional authority, collective decision, applicable scope and supersession must still be established independently. A proposal's creation date, directory name, final status or implementation outcome is not itself an effective authorization event. Do not copy adjacent issue comments under a document's license. Do not send any record to a model until source rights, retention and remaining preflight gates are documented.",
+  "development_screen": {
+    "classification": "ONE_STRATUM_DOCUMENTARY_FEASIBILITY_ONLY",
+    "project": "Django",
+    "max_documents": 4,
+    "rows": [
+      {
+        "repository": "django/deps",
+        "commit": "0dda72eb4e34d3ede2f56a1608fad909e8baee9e",
+        "path": "final/0007-official-projects.rst",
+        "blob": "b5ed2877a379143b58cb0ea87d42cf4d1afefcfa",
+        "document_status": "Final",
+        "document_notice": "CC0-1.0 explicitly stated in document",
+        "document_license_scope_only": true,
+        "decision_event_timestamp_verified": false,
+        "decision_authority_verified": false,
+        "dependency_dedup_verified": false,
+        "independent_ai_appraisals": 0,
+        "eligible": false,
+        "disposition": "RIGHTS_FIRST_DOCUMENT_CANDIDATE_EVENT_EVIDENCE_PENDING"
+      },
+      {
+        "repository": "django/deps",
+        "commit": "0dda72eb4e34d3ede2f56a1608fad909e8baee9e",
+        "path": "final/0008-black.rst",
+        "blob": "57d3bf4cadb933428dc33c98a63e4eb1d61a407a",
+        "document_status": "Final",
+        "document_notice": "CC0-1.0 explicitly stated in document",
+        "document_license_scope_only": true,
+        "decision_event_timestamp_verified": false,
+        "decision_authority_verified": false,
+        "dependency_dedup_verified": false,
+        "independent_ai_appraisals": 0,
+        "eligible": false,
+        "disposition": "RIGHTS_FIRST_DOCUMENT_CANDIDATE_EVENT_EVIDENCE_PENDING"
+      },
+      {
+        "repository": "django/deps",
+        "commit": "0dda72eb4e34d3ede2f56a1608fad909e8baee9e",
+        "path": "final/0014-background-workers.rst",
+        "blob": "160831b1daa8de378fedba836609e411f639ea4e",
+        "document_status": "Accepted",
+        "document_notice": "CC0-1.0 explicitly stated in document",
+        "document_license_scope_only": true,
+        "decision_event_timestamp_verified": false,
+        "decision_authority_verified": false,
+        "dependency_dedup_verified": false,
+        "independent_ai_appraisals": 0,
+        "eligible": false,
+        "disposition": "RIGHTS_FIRST_DOCUMENT_CANDIDATE_EVENT_EVIDENCE_PENDING"
+      },
+      {
+        "repository": "django/deps",
+        "commit": "0dda72eb4e34d3ede2f56a1608fad909e8baee9e",
+        "path": "final/0044-clarify-release-process.rst",
+        "blob": "5c186c9200ba10070113baafcd9649a01d535b6c",
+        "document_status": "Draft",
+        "document_notice": "CC0-1.0 explicitly stated in document",
+        "document_license_scope_only": true,
+        "decision_event_timestamp_verified": false,
+        "decision_authority_verified": false,
+        "dependency_dedup_verified": false,
+        "independent_ai_appraisals": 0,
+        "eligible": false,
+        "disposition": "EXCLUDE_DRAFT_NO_COMPLETED_DECISION_ESTABLISHED"
+      }
+    ],
+    "document_notices_observed": 4,
+    "non_draft_candidates": 3,
+    "eligible_events": 0,
+    "scope": "No claim of a four-stratum independent corpus. Any change in project strata, target N or estimand requires explicit prospective amendment, not retroactive reclassification."
+  },
+  "invariants": [
+    "WAMBU-001 unchanged",
+    "WAMBU-002 primary four-arm contrast and availability definition unchanged in this proposal",
+    "No prior holdout or historical labels used",
+    "No source text forwarded to models in this tranche",
+    "Preserve original 16 screened dispositions",
+    "Do not use draft source as proof of approval"
+  ],
+  "next": "Establish exact decision records for the three non-draft documents with explicit permission for all evidence; compare against original development frame without exposing protected content; evaluate other project strata only under bounded scope. Independent scope and mapping appraisals remain required.",
+  "author_freeze": false,
+  "live_llm_calls": 0,
+  "holdout_accessed": false,
+  "confirmatory_authorized": false
+}
