@@ -1,0 +1,46 @@
+{
+  "classification": "DECISION_CHRONOLOGY_AUDIT_PARTIAL_NOT_CORPUS_QUALIFICATION",
+  "authority": "protocol/PRESSURE_CYCLE46_RIGHTS_FIRST_AMENDMENT_DRAFT.json",
+  "previous_transition_blob": "4195072ecc632cae6c8a421ca1c148d4d1cea1d1",
+  "rows": [
+    {
+      "id": "DEP7",
+      "acceptance_record_commit": "ab84e6356638d05c249282d8f3514cc96e3cac78",
+      "recorded_at": "2016-07-12T16:43:55Z",
+      "document_at_transition_blob": "9acf695b86e64c4c23a9b02d1e9fe44dd7a3f1b3",
+      "header_status": "Draft",
+      "subsequent_metadata_correction": "9599c2819971ccd2aecf915d5b4f3628625e5eaa",
+      "governance_process_commit": "fd91e15e59761d8f4c6b7fe7066dc6011c6c6ab8",
+      "governance_process_blob": "18801ad53e5b6affc6e0235e4abc35344e98e9b5",
+      "disposition": "Approval recorded; underlying event-time collective authority and actual vote date not yet established."
+    },
+    {
+      "id": "DEP8",
+      "acceptance_record_commit": "8b51642493da659bde7410288acc07b27ef7d1ae",
+      "recorded_at": "2019-05-11T01:20:25Z",
+      "document_at_transition_blob": "5443a4e11a4c70369e4f5c4563c442bec4da0844",
+      "header_status": "Draft",
+      "subsequent_metadata_correction": "46559104e97ece3a8aeed36bab6f81d7a7b47133",
+      "disposition": "Acceptance reported by commit, predates 2022 finalization; document includes attributed third-party quotations not presumed CC0. Exact vote record and rights of quoted material unresolved."
+    },
+    {
+      "id": "DEP14",
+      "acceptance_record_commit": "b25cffcfee5a13b70682764ead52e5bbace532c7",
+      "recorded_at": "2024-05-29T11:18:23Z",
+      "document_at_transition_blob": "b619555e0c2628ed29d2fc4351990f0393ef3b1a",
+      "header_status": "Accepted",
+      "forum": "https://forum.djangoproject.com/t/steering-council-vote-on-background-tasks-dep-14/31131",
+      "premature_announcement_post": 13,
+      "correction_post": 14,
+      "final_vote_post": 20,
+      "final_vote_date": "2024-06-06",
+      "governance_process_commit": "b6e6448160fccb04cf04c6015ce04e698fb56d63",
+      "governance_process_blob": "4d31745709f37bddce03406c965f705c728efeea",
+      "disposition": "Forum chronology contradicts May 29 acceptance record: vote still open on May 30; last positive vote June 6. Do not equate commit date to effective decision. Exact effective cutoff under governing rule, immutable forum snapshot/rights, membership and independent mapping remain unresolved."
+    }
+  ],
+  "scope": "Only factual references and summaries retained; no forum text or third-party quotations copied into repository or sent to external reviewers. Current document-level CC0 does not automatically clear surrounding statements.",
+  "eligible_events": 0,
+  "independent_ai_reviews": 0,
+  "holdout_accessed": false
+}
