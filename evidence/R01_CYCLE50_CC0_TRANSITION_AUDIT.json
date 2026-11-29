@@ -1,0 +1,35 @@
+{
+  "classification": "DOCUMENTARY_TRANSITION_AUDIT_NOT_EVENT_QUALIFICATION",
+  "source_amendment_blob": "12dcd8584aec031210f0711634f84ce084925087",
+  "rows": [
+    {
+      "id": "DEP7",
+      "commit": "ab84e6356638d05c249282d8f3514cc96e3cac78",
+      "date": "2016-07-12T16:43:55Z",
+      "transition": "draft to final",
+      "author": "andrewgodwin",
+      "effective_decision_date_verified": false
+    },
+    {
+      "id": "DEP8",
+      "commit": "e6d1a7a68938bd8b48ede0cd3f4cf27a11933062",
+      "date": "2022-02-12T18:12:46Z",
+      "transition": "accepted to final; status field updated",
+      "author": "felixxm",
+      "effective_decision_date_verified": false
+    },
+    {
+      "id": "DEP14",
+      "commit": "ef18045d3c99f635c2795ceeb04035e695b954a5",
+      "date": "2026-04-20T12:11:59Z",
+      "transition": "accepted to final directory; status field not updated",
+      "author": "RealOrangeOne",
+      "effective_decision_date_verified": false,
+      "discrepancy": "Current document metadata remains Accepted"
+    }
+  ],
+  "conclusion": "GitHub commit metadata corroborates three documentary transitions, not the institutional effective decision date or authority. DEP14 status and directory disagree. No promotion or dispatch; CC0 document notices do not automatically cover surrounding commentary.",
+  "eligible_events": 0,
+  "independent_ai_reviews": 0,
+  "holdout_accessed": false
+}
