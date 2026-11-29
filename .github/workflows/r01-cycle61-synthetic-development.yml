@@ -1,0 +1,27 @@
+name: R01 cycle 61 | synthetic development integration
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/synthetic_memory_pipeline.py'
+      - 'scripts/synthetic_memory_dev.py'
+      - '.github/workflows/r01-cycle61-synthetic-development.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline-calibration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/synthetic_memory_pipeline.py --output /tmp/synthetic-memory-calibration
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r01-cycle61-synthetic-calibration
+          path: /tmp/synthetic-memory-calibration/report.json
+          retention-days: 90
