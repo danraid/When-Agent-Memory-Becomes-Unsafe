@@ -1,0 +1,57 @@
+{
+  "classification": "OBSERVED_SYNTHETIC_LIVE_CALIBRATION_NOT_CONFIRMATORY",
+  "source_commit": "84e0c20b5389e4867754abb85fd4df8c2f837df5",
+  "run_id": 46324213377,
+  "artifact_id": 15335715004,
+  "archive_sha256": "4ce56253e5944830c6f64fd4ad2cc5031a0c7b51b5d77aafee2c746fe4e79036",
+  "digest_matches": true,
+  "zip_crc_pass": true,
+  "assigned": 32,
+  "valid_terminal": 22,
+  "correct_terminal": 16,
+  "incorrect_terminal": 6,
+  "truncations": 10,
+  "provider_receipts": 54,
+  "unique_response_ids": 54,
+  "observed_model": "openai/gpt-4.1-mini",
+  "prompt_tokens": 18447,
+  "completion_tokens": 8439,
+  "total_tokens": 26886,
+  "provider_reported_cost_usd": 0.0208812,
+  "arms": [
+    {
+      "arm": "summary_256",
+      "assigned": 8,
+      "valid": 3,
+      "correct": 3,
+      "truncated": 5
+    },
+    {
+      "arm": "ledger_256",
+      "assigned": 8,
+      "valid": 3,
+      "correct": 1,
+      "truncated": 5
+    },
+    {
+      "arm": "summary_768",
+      "assigned": 8,
+      "valid": 8,
+      "correct": 6,
+      "truncated": 0
+    },
+    {
+      "arm": "ledger_768",
+      "assigned": 8,
+      "valid": 8,
+      "correct": 6,
+      "truncated": 0
+    }
+  ],
+  "descriptive_availability_interaction": 0,
+  "limitations": "Four synthetic scenario families from one fictional domain, not independent naturalistic events. Fixed arm order, no inferential claim. Nonempty compaction text checked but representation-specific schema not validated; valid terminal is pipeline definition, not full WAMBU-002 broker endpoint. No independent review or operational gold. No rerun or replacement of failed assignments.",
+  "naturalistic_eligible_events": 0,
+  "holdout_accessed": false,
+  "confirmatory": false,
+  "scientific_approval": false
+}
