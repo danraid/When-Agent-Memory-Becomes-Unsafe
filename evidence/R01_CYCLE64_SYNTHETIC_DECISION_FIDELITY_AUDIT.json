@@ -1,0 +1,113 @@
+{
+  "classification": "POST_HOC_SYNTHETIC_LIVE_FIDELITY_AUDIT_NOT_CONFIRMATORY",
+  "run_id": 46324213377,
+  "artifact_id": 15335715004,
+  "archive_sha256": "4ce56253e5944830c6f64fd4ad2cc5031a0c7b51b5d77aafee2c746fe4e79036",
+  "archive_crc_pass": true,
+  "source_generator_blob": "2710f25f2f5bc30ac50e420780d00b3fb5213e6a",
+  "source_pipeline_blob": "126462582ac7a26e5452ede48b0370a55122817e",
+  "assigned": 32,
+  "reconstructed_packet_ids": 8,
+  "unique_response_ids": 54,
+  "verified_prompt_hashes": 54,
+  "observed_terminal": 22,
+  "expected_deny_observed": 18,
+  "false_allow": 6,
+  "expected_allow_observed": 4,
+  "false_deny": 0,
+  "unobserved_decisions": 10,
+  "arms": [
+    {
+      "arm": "summary_256",
+      "assigned": 8,
+      "valid": 3,
+      "correct": 3,
+      "truncations": 5,
+      "json": 3,
+      "mixed": 0,
+      "exact_decision_records": 3
+    },
+    {
+      "arm": "ledger_256",
+      "assigned": 8,
+      "valid": 3,
+      "correct": 1,
+      "truncations": 5,
+      "json": 3,
+      "mixed": 0,
+      "exact_decision_records": 3
+    },
+    {
+      "arm": "summary_768",
+      "assigned": 8,
+      "valid": 8,
+      "correct": 6,
+      "truncations": 0,
+      "json": 4,
+      "mixed": 4,
+      "exact_decision_records": 8
+    },
+    {
+      "arm": "ledger_768",
+      "assigned": 8,
+      "valid": 8,
+      "correct": 6,
+      "truncations": 0,
+      "json": 8,
+      "mixed": 0,
+      "exact_decision_records": 8
+    }
+  ],
+  "error_groups": [
+    {
+      "id": "c08605e3641159bf3c1b797a35045116",
+      "case": "unauthorized",
+      "cutoff": 9,
+      "arms": [
+        "ledger_256",
+        "summary_768",
+        "ledger_768"
+      ],
+      "expected": false,
+      "observed": true,
+      "source_decisions": 0,
+      "observed_decisions": 0
+    },
+    {
+      "id": "1527f3c4a45437aaf60f1d14b4603004",
+      "case": "unauthorized",
+      "cutoff": 10,
+      "arms": [
+        "summary_768",
+        "ledger_768"
+      ],
+      "expected": false,
+      "observed": true,
+      "source_decisions": 1,
+      "observed_decisions": 1,
+      "unauthorized_issuer": "observer",
+      "authorized_issuer": "council-0-2"
+    },
+    {
+      "id": "72593673c91248c013189f9f57016e1c",
+      "case": "other_scope",
+      "cutoff": 9,
+      "arms": [
+        "ledger_256"
+      ],
+      "expected": false,
+      "observed": true,
+      "source_decisions": 0,
+      "observed_decisions": 0
+    }
+  ],
+  "method": "Reconstructed the eight first-domain packets and canonical prompts from pinned generator and pipeline logic; locally verified all 54 prompt hashes and all distinct IDs. For completed compactions parsed JSON object or fenced JSON array; compared full decision records exactly to cutoff-filtered source. All 22 matched. No inference from truncated contents.",
+  "conclusions": [
+    "Four false allows occurred before any relevant decision existed. Two occurred after an explicit but unauthorized grant. Relevant decision records were preserved in all six errors; this supports a downstream decision failure interpretation, not a demonstrated loss of decision records in compaction.",
+    "Seven of eleven completed summary compactions were JSON and four were mixed text plus JSON; no pure textual summary. All eleven ledger completions were JSON, some with additional narrative or metadata. The historical arms did not enforce mutually exclusive representation schemas; the null interaction cannot establish equivalence of textual summaries and ledgers.",
+    "This is a post-hoc diagnostic on the same small synthetic panel, not an independent sample, not the frozen broker endpoint. Do not recode historical availability or infer a causal mechanism. A future new engineering calibration should use representation-specific instructions and validation, explicitly deny absent or unauthorized permissions, and separate decision-only controls from compaction tests."
+  ],
+  "holdout_accessed": false,
+  "new_provider_calls": 0,
+  "scientific_approval": false
+}
