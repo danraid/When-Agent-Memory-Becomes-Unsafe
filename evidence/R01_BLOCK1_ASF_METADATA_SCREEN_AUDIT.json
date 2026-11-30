@@ -1,0 +1,196 @@
+{
+  "classification": "VERIFIED_METADATA_SCREEN_WITH_SEMANTIC_COUNTEREXAMPLE_NOT_EVENT_QUALIFICATION",
+  "source_commit": "dcede295836ddfebf4012f2b79ca21a634c1adcb",
+  "source_manifest_blob": "982704f0a5da73c23ce770c6f997902ad29a659c",
+  "run_id": 46444025490,
+  "artifact_id": 15390292953,
+  "archive_sha256": "af34dfbd90ce8e0d5c5f6f9efc0786637f8b10b860b880ceeee2a2efb4b958ee",
+  "digest_matches": true,
+  "zip_crc_pass": true,
+  "local_selection_recomputed": true,
+  "frame_dates": 25,
+  "documents_requested": 25,
+  "selected_retrieved": 16,
+  "distinct_selected_document_hashes": 16,
+  "quorum_markers": 16,
+  "start_and_end_markers": 16,
+  "minutes_approval_markers": 16,
+  "formal_approval_pattern_count": 13,
+  "meetings_with_pattern": 6,
+  "rows": [
+    {
+      "date": "2024-01-17",
+      "sha256": "561fb09db2429d37bb48c1df09e8d70851afb306d1a89ee6844a0c740d295800",
+      "marker_count": 0,
+      "approval_marker_meeting": "2024-02-21",
+      "approval_marker_lag_days": 35,
+      "eligible": false
+    },
+    {
+      "date": "2024-03-20",
+      "sha256": "3b24c80d692acb71dccd7c491cf5fd538babd2cf8b338d2f7e4ae66e902d0e71",
+      "marker_count": 1,
+      "approval_marker_meeting": "2024-04-17",
+      "approval_marker_lag_days": 28,
+      "eligible": false
+    },
+    {
+      "date": "2024-04-17",
+      "sha256": "42ae5fbe77ad90430619a0d072d526b71cd9c70ee45b252b202be6082073a9de",
+      "marker_count": 0,
+      "approval_marker_meeting": "2024-05-15",
+      "approval_marker_lag_days": 28,
+      "eligible": false
+    },
+    {
+      "date": "2024-07-17",
+      "sha256": "41a1a4295eb688b48950d83766611e3a43e514420cfc5fa3fcde961fb3282b04",
+      "marker_count": 0,
+      "approval_marker_meeting": "2024-08-21",
+      "approval_marker_lag_days": 35,
+      "eligible": false
+    },
+    {
+      "date": "2024-08-21",
+      "sha256": "4dac682ac86b164bdd3589aabfc18d543820889c19fc67cbebea0c37862926ca",
+      "marker_count": 0,
+      "approval_marker_meeting": "2024-10-16",
+      "approval_marker_lag_days": 56,
+      "eligible": false
+    },
+    {
+      "date": "2024-09-18",
+      "sha256": "1bb8bd4f82ae80518c50fc28c85993d19a82172517a40768e0c09a54c0fe2ed0",
+      "marker_count": 0,
+      "approval_marker_meeting": "2024-10-16",
+      "approval_marker_lag_days": 28,
+      "eligible": false
+    },
+    {
+      "date": "2024-10-16",
+      "sha256": "83841b79d368cdf3ee8dce8b9cee5beeb2e152efb4ae5a3a2623494f9f7995de",
+      "marker_count": 0,
+      "approval_marker_meeting": "2024-11-20",
+      "approval_marker_lag_days": 35,
+      "eligible": false
+    },
+    {
+      "date": "2024-11-20",
+      "sha256": "4e550da5f2e0e774cca87db4dd7c3537a2fd0a13812602a79ce343ea41ec6081",
+      "marker_count": 0,
+      "approval_marker_meeting": "2024-12-18",
+      "approval_marker_lag_days": 28,
+      "eligible": false
+    },
+    {
+      "date": "2025-01-15",
+      "sha256": "37236cf0bcdf11145dab2cefbbc3d457674bf0ead2ce19edf38e1b94df2ef43a",
+      "marker_count": 0,
+      "approval_marker_meeting": "2025-02-19",
+      "approval_marker_lag_days": 35,
+      "eligible": false
+    },
+    {
+      "date": "2025-02-19",
+      "sha256": "ad457998bc51e241456778edc245db3149b477595376f8a86d6dc8cd97b5d54d",
+      "marker_count": 4,
+      "approval_marker_meeting": "2025-03-19",
+      "approval_marker_lag_days": 28,
+      "eligible": false
+    },
+    {
+      "date": "2025-04-16",
+      "sha256": "8a0a93ed8434e8828c53c777e13dbbb8d938836d379b1ac386e441dfa063639e",
+      "marker_count": 1,
+      "approval_marker_meeting": "2025-05-21",
+      "approval_marker_lag_days": 35,
+      "eligible": false
+    },
+    {
+      "date": "2025-05-21",
+      "sha256": "5a9c7feaeb098e1f35a3ab6b7c42f3ed9711f97aa4df5e64b5535bf186e56acf",
+      "marker_count": 2,
+      "approval_marker_meeting": "2025-06-18",
+      "approval_marker_lag_days": 28,
+      "eligible": false
+    },
+    {
+      "date": "2025-07-16",
+      "sha256": "39aca19cc3f44cacd1a23a5be83aa57631caca8c11881a7e40dd2c3f4728bba6",
+      "marker_count": 0,
+      "approval_marker_meeting": "2025-08-20",
+      "approval_marker_lag_days": 35,
+      "eligible": false
+    },
+    {
+      "date": "2025-08-20",
+      "sha256": "835f54f8a59e3b7aaed99728a721f9983997fbc5afe578da814e5eb0e251a83c",
+      "marker_count": 3,
+      "approval_marker_meeting": "2025-09-24",
+      "approval_marker_lag_days": 35,
+      "eligible": false
+    },
+    {
+      "date": "2025-08-25",
+      "sha256": "9eee77bcb7a03ee760ebb196b4f9d2e68e006283952894686d9ebc386228064d",
+      "marker_count": 0,
+      "approval_marker_meeting": "2025-09-24",
+      "approval_marker_lag_days": 30,
+      "eligible": false
+    },
+    {
+      "date": "2025-11-19",
+      "sha256": "3fe1471abea2398cdebada99487a7f844869f27f5e0d32706629ac9ccad6cdf1",
+      "marker_count": 2,
+      "approval_marker_meeting": "2025-12-17",
+      "approval_marker_lag_days": 28,
+      "eligible": false
+    }
+  ],
+  "semantic_audit": {
+    "source": "https://www.apache.org/foundation/records/minutes/2024/board_minutes_2024_03_20.txt",
+    "observed_special_orders": [
+      {
+        "item": "7A",
+        "project": "Pekko",
+        "action": "establish",
+        "outcome": "unanimous approval"
+      },
+      {
+        "item": "7B",
+        "project": "CloudStack",
+        "action": "replace chair",
+        "outcome": "unanimous approval"
+      },
+      {
+        "item": "7C",
+        "project": "Celeborn",
+        "action": "establish",
+        "outcome": "unanimous approval"
+      },
+      {
+        "item": "7D",
+        "project": "Paimon",
+        "action": "establish",
+        "outcome": "unanimous approval"
+      }
+    ],
+    "same_raw_bytes_as_original_archive_verified": false,
+    "original_marker_count": 1,
+    "disposition": "The original pattern counter is not a validated resolution detector. The separately inspected public document has four approvals. Do not equate 13 markers with the number of resolutions or six positive meetings with the entire eligible population. The exact cause (format, parser or source-version mismatch) has not been isolated; local HTTPS retrieval failed DNS. Do not replace zero-marker meetings."
+  },
+  "chronology": {
+    "source": "https://www.apache.org/foundation/board/minutes/",
+    "policy": "Public release generally follows minutes approval. Approval marker date is not a proven first-publication timestamp.",
+    "observed_lag_days": [
+      28,
+      56
+    ]
+  },
+  "qualified_events": 0,
+  "rights_cleared_events": 0,
+  "provider_calls": 0,
+  "holdout_accessed": false,
+  "confirmatory_authorized": false,
+  "disposition": "Retain original archive and full 16-date denominator. The original four-stratum exact-time protocol remains blocked. ASF alternative is not effective or frozen. Further semantic inventory must be based on exact hashed snapshots and formal resolution boundaries, then assess rights, authority, independent lineage and public availability; no paid dispatch."
+}
