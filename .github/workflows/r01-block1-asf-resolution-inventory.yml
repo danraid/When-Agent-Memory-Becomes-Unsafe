@@ -1,0 +1,38 @@
+name: R01 block 1 | hash-bound ASF formal order inventory
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/r01-block1-asf-resolution-inventory.yml'
+permissions:
+  contents: read
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify fixed sources and test exact parser
+        run: |
+          set -euo pipefail
+          test "$(git hash-object scripts/asf_resolution_inventory.py)" = 7f08cbf70af4c131b90aac27bebaca3e35591c46
+          test "$(git hash-object evidence/R01_BLOCK1_ASF_METADATA_SCREEN_AUDIT.json)" = 9952e87a6bac3023d393456e8d95911cc9743f4a
+          test "$(git hash-object protocol/ASF_BLOCK1_SOURCE_FRAME.json)" = 982704f0a5da73c23ce770c6f997902ad29a659c
+          python scripts/asf_resolution_inventory.py --self-test
+      - name: Recover only selected documents and inventory metadata
+        run: |
+          mkdir -p /tmp/asf-resolution
+          python scripts/asf_resolution_inventory.py --output /tmp/asf-resolution/report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r01-block1-asf-resolution-${{ github.run_id }}
+          path: /tmp/asf-resolution/report.json
+          retention-days: 90
+          if-no-files-found: warn
