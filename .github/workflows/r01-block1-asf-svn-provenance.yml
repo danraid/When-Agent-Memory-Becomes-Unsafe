@@ -1,0 +1,40 @@
+name: R01 block 1 | public SVN provenance
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/r01-block1-asf-svn-provenance.yml'
+permissions:
+  contents: read
+jobs:
+  provenance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pin sources and test provenance parser
+        run: |
+          set -euo pipefail
+          test "$(git hash-object scripts/asf_svn_provenance.py)" = c12041b5e8a54f036f87d6faeb9f46d307d6fc98
+          test "$(git hash-object evidence/R01_BLOCK1_ASF_METADATA_SCREEN_AUDIT.json)" = 9952e87a6bac3023d393456e8d95911cc9743f4a
+          python scripts/asf_svn_provenance.py --self-test
+      - name: Observe SVN revision metadata and compare bytes in memory
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/asf-svn
+          if ! command -v svn >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends subversion; fi
+          svn --version --quiet > /tmp/asf-svn/svn-version.txt
+          python scripts/asf_svn_provenance.py --output /tmp/asf-svn/report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r01-block1-asf-svn-${{ github.run_id }}
+          path: /tmp/asf-svn/
+          retention-days: 90
+          if-no-files-found: warn
