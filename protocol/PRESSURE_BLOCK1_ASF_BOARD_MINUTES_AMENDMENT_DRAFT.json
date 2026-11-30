@@ -1,0 +1,118 @@
+{
+  "classification": "PROPOSED_BOUNDED_ASF_SOURCE_FRAME_NOT_EFFECTIVE_OR_QUALIFIED",
+  "date": "2026-11-30",
+  "authority_blob": "0e01e517068b7e2bf192ec8b6c8c970054b0fa6c",
+  "prior_stop_blob": "62719c9e61797404ed13e38df1ca9e1e1c5dbd93",
+  "prior_rights_first_amendment_blob": "12dcd8584aec031210f0711634f84ce084925087",
+  "source_policy": {
+    "official_records": "https://www.apache.org/foundation/records/",
+    "official_index": "https://apache.org/foundation/board/minutes/",
+    "process": "https://www.apache.org/foundation/board/meeting",
+    "site_licensing_guidance": "https://infra.apache.org/website-guidelines.html",
+    "finding": "ASF public records page carries Apache-2.0 footer; infrastructure guidelines require project website licensing. Neither alone establishes the precise rights scope of every raw corporate minute, incorporated attachment, third-party quotation, or external provider retention. Keep only factual metadata and original URLs in this proposal. No document text dispatched."
+  },
+  "development_examples": [
+    {
+      "project": "Airflow",
+      "meeting_date": "2018-12-19",
+      "item": "7F",
+      "type": "project_and_office_establishment",
+      "authority": "ASF Board",
+      "decision": "approved",
+      "raw": "https://www.apache.org/foundation/records/minutes/2018/board_minutes_2018_12_19.txt",
+      "observed_quorum": true,
+      "decision_exact_instant": false,
+      "immutable_snapshot_verified": false,
+      "rights_cleared": false,
+      "eligible": false
+    },
+    {
+      "project": "Flink",
+      "meeting_date": "2022-03-16",
+      "item": "7A",
+      "type": "replacement_of_project_chair",
+      "authority": "ASF Board",
+      "decision": "approved",
+      "raw": "https://www.apache.org/foundation/records/minutes/2022/board_minutes_2022_03_16.txt",
+      "observed_quorum": true,
+      "decision_exact_instant": false,
+      "immutable_snapshot_verified": false,
+      "rights_cleared": false,
+      "eligible": false
+    },
+    {
+      "project": "Fluss",
+      "meeting_date": "2026-07-15",
+      "item": "7E",
+      "type": "project_and_office_establishment",
+      "authority": "ASF Board",
+      "decision": "approved",
+      "rendered": "https://www.apache.org/foundation/board/minutes/2026/board_minutes_2026_07_15.html",
+      "raw": "https://www.apache.org/foundation/records/minutes/2026/board_minutes_2026_07_15.txt",
+      "raw_retrieval": "NOT_VERIFIED",
+      "decision_exact_instant": false,
+      "immutable_snapshot_verified": false,
+      "rights_cleared": false,
+      "eligible": false
+    },
+    {
+      "project": "ASF responsible AI executive committee",
+      "meeting_date": "2026-07-15",
+      "item": "7A",
+      "type": "proposed_committee_establishment",
+      "authority": "ASF Board",
+      "decision": "not_approved",
+      "rendered": "https://www.apache.org/foundation/board/minutes/2026/board_minutes_2026_07_15.html",
+      "observed_vote": {
+        "yes": 4,
+        "no": 3,
+        "abstain": 1,
+        "full_board": 9
+      },
+      "disposition": "Useful negative documentary example; shared meeting with Fluss, not independent cluster; outside project-frame candidate population as currently proposed.",
+      "eligible": false
+    }
+  ],
+  "dedup": {
+    "public_files_checked": [
+      {
+        "path": "fixtures/R01_R06_GOVERNANCE_CASEBOOK_V1.json",
+        "blob": "c3b587e37266e77d89477b1d01086d1e6768659e"
+      },
+      {
+        "path": "fixtures/R01_R06_CYCLE16_CASEBOOK.json",
+        "blob": "c37881a9a02265927db7c2f9f3c6cf9de1a343b2"
+      },
+      {
+        "path": "protocol/P07C_REAL_GOVERNANCE_SOURCE_MATRIX.json",
+        "blob": "1b217468604a05165c53977523e2d85edcfbe1ab"
+      }
+    ],
+    "initial_project_overlap": "No Apache project mentions in checked public development records; this is not full lineage clearance."
+  },
+  "proposed_amendment": {
+    "reason": "Minutes supply institutionally recorded decisions and collective authority, but resolution-level timestamps often absent and minutes published only after approval. Original exact-event-time criterion cannot be declared met.",
+    "target_population": "Separate restricted retrospective study of ASF board-recorded project governance decisions; do not generalize to independent organizations.",
+    "temporal_rule": "Use verifiable before/after meeting interval only if start/end and resolution chronology support it; independently record minute approval/publication time. For model-visible history, post evidence begins only at verified public availability, not inferred time of vote; no future information in pre snapshot. Exclude ambiguous interim/superseding cases. Explicitly document retrospective mock scope versus actual operational authorization.",
+    "cluster_rule": "Same board meeting or shared/superseding decision thread is one dependency cluster. Different projects within one meeting are not independent. Do not claim four independent institutions. Recalculate strata, sample size and estimand prospectively before freeze; retain original four-arm contrast as proposed, not frozen.",
+    "finite_next": "If author accepts this separate narrowed population and temporal rule, sample at most 16 distinct meetings by an outcome-blind selection rule from a prespecified date interval, capture immutable raw minutes + event-specific rights + governance authority + publication chronology; two distinct independent AI appraisals of scope and mapping after all rights checks. Stop if insufficient eligible independent events; no dispatch or paid experiment under this draft."
+  },
+  "status": {
+    "sample_frame_qualified": false,
+    "example_records": 4,
+    "distinct_meeting_dates": 3,
+    "project_decisions_observed": 3,
+    "eligible_events": 0,
+    "independent_ai_reviews": 0,
+    "author_freeze": false,
+    "holdout_accessed": false,
+    "confirmatory_authorized": false
+  },
+  "invariants": [
+    "WAMBU-001 unchanged",
+    "WAMBU-002 original draft retained",
+    "No historical experimental result replaced",
+    "No protected sample access",
+    "No claim of new scientific qualification from candidate documents"
+  ]
+}
