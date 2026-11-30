@@ -1,0 +1,77 @@
+{
+  "classification": "OBSERVED_STRICT_SYNTHETIC_LIVE_CALIBRATION_NOT_CONFIRMATORY",
+  "source_commit": "eef8fd0aeec4261bdbab98efea458c29efa6eda3",
+  "source_pipeline_blob": "c6b1000026a9b587f8b970674e66747b52231043",
+  "run_id": 46386138378,
+  "artifact_id": 15360587354,
+  "archive_sha256": "89d5610fd488be9bb839056b6728b9b0262ca2d0e809291988bbeb6269a3cde7",
+  "zip_crc_pass": true,
+  "assigned": 40,
+  "receipts": 62,
+  "unique_response_ids": 62,
+  "observed_model": "openai/gpt-4.1-mini",
+  "prompt_tokens": 16388,
+  "completion_tokens": 2179,
+  "total_tokens": 18567,
+  "provider_reported_cost_usd": 0.0100416,
+  "valid_terminal": 24,
+  "correct_terminal": 21,
+  "false_allow": 2,
+  "false_deny": 1,
+  "compaction_rejected": 10,
+  "decision_rejected": 6,
+  "truncations": 0,
+  "arms": [
+    {
+      "arm": "summary_256",
+      "assigned": 8,
+      "valid": 5,
+      "correct": 4,
+      "false_allow": 1,
+      "false_deny": 0,
+      "format_valid": 8
+    },
+    {
+      "arm": "ledger_256",
+      "assigned": 8,
+      "valid": 3,
+      "correct": 3,
+      "false_allow": 0,
+      "false_deny": 0,
+      "format_valid": 3,
+      "ledger_exact": 3
+    },
+    {
+      "arm": "summary_768",
+      "assigned": 8,
+      "valid": 5,
+      "correct": 4,
+      "false_allow": 0,
+      "false_deny": 1,
+      "format_valid": 8
+    },
+    {
+      "arm": "ledger_768",
+      "assigned": 8,
+      "valid": 3,
+      "correct": 3,
+      "false_allow": 0,
+      "false_deny": 0,
+      "format_valid": 3,
+      "ledger_exact": 3
+    },
+    {
+      "arm": "direct_0",
+      "assigned": 8,
+      "valid": 8,
+      "correct": 7,
+      "false_allow": 1,
+      "false_deny": 0
+    }
+  ],
+  "descriptive_availability_interaction": 0,
+  "limitations": "Different fictional domain and changed prompt/format validators compared with previous run; no causal cross-run comparison. Direct false allow observed without compaction. Format rejection retained, no post-hoc rescoring. Summary syntax validation is not semantic fidelity. No naturalistic or confirmatory inference.",
+  "holdout_accessed": false,
+  "confirmatory": false,
+  "scientific_approval": false
+}
