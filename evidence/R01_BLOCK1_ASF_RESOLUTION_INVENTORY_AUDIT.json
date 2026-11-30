@@ -1,0 +1,180 @@
+{
+  "classification": "VERIFIED_HASH_BOUND_FORMAL_ORDER_INVENTORY_AND_BOUNDED_FEASIBILITY_DISPOSITION",
+  "date": "2026-11-30",
+  "source_commit": "2d87fc0319a5932e759760452c2864d9d390c0c4",
+  "script_blob": "7f08cbf70af4c131b90aac27bebaca3e35591c46",
+  "prior_metadata_audit_blob": "9952e87a6bac3023d393456e8d95911cc9743f4a",
+  "original_proposal_blob": "0e01e517068b7e2bf192ec8b6c8c970054b0fa6c",
+  "run_id": 46459123022,
+  "artifact_id": 15397771317,
+  "archive_sha256": "d5d28ee8da59fbbc91418361758491d9052522b084f53e21a6ea108b212e297d",
+  "archive_members": [
+    "report.json"
+  ],
+  "digest_matches": true,
+  "zip_crc_pass": true,
+  "local_recomputed": true,
+  "remote_ci_runs": [
+    {
+      "id": 46459123022,
+      "conclusion": "success"
+    },
+    {
+      "id": 46459122956,
+      "conclusion": "success"
+    },
+    {
+      "id": 46459123072,
+      "conclusion": "success"
+    }
+  ],
+  "assigned_meetings": 16,
+  "exact_hash_matches": 16,
+  "meetings_with_items": 14,
+  "formal_items": 63,
+  "items_with_resolution_clause": 63,
+  "approved_markers": 57,
+  "tabled_markers": 4,
+  "unresolved_markers": 2,
+  "approved_by_parser_category": {
+    "CHANGE_CHAIR": 25,
+    "ESTABLISH": 17,
+    "TERMINATE": 10,
+    "OTHER": 5
+  },
+  "meetings_with_approved_markers": 14,
+  "meetings_with_approved_project_type_marker": 13,
+  "rows": [
+    {
+      "date": "2024-01-17",
+      "status": "ITEMS_INVENTORIED",
+      "items": 4,
+      "approved": 4,
+      "eligible": false
+    },
+    {
+      "date": "2024-03-20",
+      "status": "ITEMS_INVENTORIED",
+      "items": 4,
+      "approved": 4,
+      "eligible": false
+    },
+    {
+      "date": "2024-04-17",
+      "status": "ITEMS_INVENTORIED",
+      "items": 3,
+      "approved": 3,
+      "eligible": false
+    },
+    {
+      "date": "2024-07-17",
+      "status": "ITEMS_INVENTORIED",
+      "items": 3,
+      "approved": 2,
+      "eligible": false
+    },
+    {
+      "date": "2024-08-21",
+      "status": "ITEMS_INVENTORIED",
+      "items": 4,
+      "approved": 2,
+      "eligible": false
+    },
+    {
+      "date": "2024-09-18",
+      "status": "ITEMS_INVENTORIED",
+      "items": 2,
+      "approved": 2,
+      "eligible": false
+    },
+    {
+      "date": "2024-10-16",
+      "status": "ITEMS_INVENTORIED",
+      "items": 3,
+      "approved": 3,
+      "eligible": false
+    },
+    {
+      "date": "2024-11-20",
+      "status": "NO_ITEM_HEADINGS_RECOGNIZED",
+      "items": 0,
+      "approved": 0,
+      "eligible": false
+    },
+    {
+      "date": "2025-01-15",
+      "status": "ITEMS_INVENTORIED",
+      "items": 4,
+      "approved": 4,
+      "eligible": false
+    },
+    {
+      "date": "2025-02-19",
+      "status": "ITEMS_INVENTORIED",
+      "items": 9,
+      "approved": 9,
+      "eligible": false
+    },
+    {
+      "date": "2025-04-16",
+      "status": "ITEMS_INVENTORIED",
+      "items": 2,
+      "approved": 2,
+      "eligible": false
+    },
+    {
+      "date": "2025-05-21",
+      "status": "ITEMS_INVENTORIED",
+      "items": 6,
+      "approved": 5,
+      "eligible": false
+    },
+    {
+      "date": "2025-07-16",
+      "status": "ITEMS_INVENTORIED",
+      "items": 4,
+      "approved": 3,
+      "eligible": false
+    },
+    {
+      "date": "2025-08-20",
+      "status": "ITEMS_INVENTORIED",
+      "items": 10,
+      "approved": 9,
+      "eligible": false
+    },
+    {
+      "date": "2025-08-25",
+      "status": "SECTION_NOT_IDENTIFIED",
+      "items": 0,
+      "approved": 0,
+      "eligible": false
+    },
+    {
+      "date": "2025-11-19",
+      "status": "ITEMS_INVENTORIED",
+      "items": 5,
+      "approved": 5,
+      "eligible": false
+    }
+  ],
+  "counterexample_reconciled": {
+    "date": "2024-03-20",
+    "prior_marker_count": 1,
+    "new_approved_markers": 4,
+    "document_hash_matches": true
+  },
+  "interpretation": "The recorded markers are parser outputs, not independent legal or semantic adjudications. Four tabled orders are not negative votes; the two unparsed meetings and two unresolved markers are indeterminate, not absence of decisions. Group by meeting and shared or superseding decision threads. The 57 markers cannot supply 57 independent units. There are 14 meetings with parsed approvals and 13 with parsed approvals of the three named project-action types; neither count is a count of qualified clusters. Original four-stratum exact-time source frame remains unsupported. The ASF proposal is a narrower single-institution retrospective population, still unfrozen. Rights and first public availability are not established.",
+  "disposition": {
+    "original_frame": "BLOCKED_BOUNDED_SOURCE_FEASIBILITY",
+    "asf_alternative": "DOCUMENTARY_SCREEN_COMPLETE_ELIGIBILITY_NOT_ESTABLISHED",
+    "qualified_events": 0,
+    "rights_cleared_events": 0,
+    "independent_ai_reviews": 0,
+    "author_freeze": false,
+    "stop": "Do not add replacement dates, run new synthetic replications, or launch any paid naturalistic experiment under the existing proposal. Further work on ASF only if specific evidence establishes rights, first public availability and independent lineage for the already fixed dates, followed by prospectively justified narrower estimand/sample design. Otherwise retain as documentary feasibility result, not a new experimental corpus.",
+    "holdout_accessed": false,
+    "confirmatory_authorized": false
+  },
+  "provider_calls": 0
+}
