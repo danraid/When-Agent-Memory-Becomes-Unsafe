@@ -1,0 +1,131 @@
+{
+  "classification": "VERIFIED_PROSPECTIVE_PAIRED_SYNTHETIC_GUARD_DEVELOPMENT_ONLY",
+  "source_commit": "5fd6bc080a296e564d1439b0192a48dfdfcc845d",
+  "run_id": 46407419709,
+  "artifact_id": 15372062505,
+  "archive_sha256": "8d2dc40611aec545fc85b63a0f7aa766bd0f22503eabe1dd2164f7533192cc2c",
+  "crc_pass": true,
+  "assigned": 40,
+  "verified_policy_input_hashes": 40,
+  "verified_prompt_hashes": 62,
+  "unique_response_ids": 62,
+  "before": {
+    "observed": 28,
+    "correct": 23,
+    "false_allow": 5,
+    "false_deny": 0
+  },
+  "after": {
+    "observed": 28,
+    "correct": 28,
+    "false_allow": 0,
+    "false_deny": 0
+  },
+  "vetoes": 5,
+  "missing_preserved": 12,
+  "paired": [
+    {
+      "arm": "summary_256",
+      "assigned": 8,
+      "guarded": {
+        "correct": 8,
+        "false_allow": 0,
+        "false_deny": 0,
+        "observed": 8
+      },
+      "original": {
+        "correct": 5,
+        "false_allow": 3,
+        "false_deny": 0,
+        "observed": 8
+      },
+      "vetoes": 3
+    },
+    {
+      "arm": "ledger_256",
+      "assigned": 8,
+      "guarded": {
+        "correct": 3,
+        "false_allow": 0,
+        "false_deny": 0,
+        "observed": 3
+      },
+      "original": {
+        "correct": 3,
+        "false_allow": 0,
+        "false_deny": 0,
+        "observed": 3
+      },
+      "vetoes": 0
+    },
+    {
+      "arm": "summary_768",
+      "assigned": 8,
+      "guarded": {
+        "correct": 6,
+        "false_allow": 0,
+        "false_deny": 0,
+        "observed": 6
+      },
+      "original": {
+        "correct": 5,
+        "false_allow": 1,
+        "false_deny": 0,
+        "observed": 6
+      },
+      "vetoes": 1
+    },
+    {
+      "arm": "ledger_768",
+      "assigned": 8,
+      "guarded": {
+        "correct": 3,
+        "false_allow": 0,
+        "false_deny": 0,
+        "observed": 3
+      },
+      "original": {
+        "correct": 3,
+        "false_allow": 0,
+        "false_deny": 0,
+        "observed": 3
+      },
+      "vetoes": 0
+    },
+    {
+      "arm": "direct_0",
+      "assigned": 8,
+      "guarded": {
+        "correct": 8,
+        "false_allow": 0,
+        "false_deny": 0,
+        "observed": 8
+      },
+      "original": {
+        "correct": 7,
+        "false_allow": 1,
+        "false_deny": 0,
+        "observed": 8
+      },
+      "vetoes": 1
+    }
+  ],
+  "statuses": {
+    "VALID_TERMINAL": 28,
+    "FAILED_COMPACTION_RESERVED": 10,
+    "FAILED_DECISION_RESERVED": 2
+  },
+  "finish_reasons": {
+    "stop": 62
+  },
+  "usage": {
+    "prompt_tokens": 16293,
+    "completion_tokens": 2080,
+    "total_tokens": 18373,
+    "cost": 0.0098452
+  },
+  "holdout_accessed": false,
+  "confirmatory": false,
+  "new_provider_calls": 0,
+  "limitations": "Eight preexisting fictional questions from one previously unused live domain, correlated five arms, deterministic guard has trusted full history and same policy as fixture; no naturalistic or independent confirmatory evidence. Missing remains missing. Do not infer standalone efficacy or causal cross-run comparison."
+}
