@@ -1,0 +1,245 @@
+{
+  "classification": "VERIFIED_ASF_SVN_PROVENANCE_BOUNDED_SCREEN_DISPOSITION_NOT_QUALIFICATION",
+  "source_commit": "b949a6528326dbd05913bec81597bdd27bfa5cef",
+  "script_blob": "c12041b5e8a54f036f87d6faeb9f46d307d6fc98",
+  "prior_metadata_audit_blob": "9952e87a6bac3023d393456e8d95911cc9743f4a",
+  "prior_resolution_audit_blob": "ab81105944c3af842d560fce44de48df884a4053",
+  "run_id": 46494904758,
+  "artifact_id": 15413218320,
+  "archive_sha256": "7e2ffecda04bb728cd3ac935d3614dfe59bad5ba881f19902ecbe2844e2c1a65",
+  "archive_members": [
+    "report.json",
+    "svn-version.txt"
+  ],
+  "digest_matches": true,
+  "zip_crc_pass": true,
+  "svn_version": "1.14.5",
+  "assigned_meetings": 16,
+  "history_observed": 16,
+  "first_hash_matches": 16,
+  "last_hash_matches": 16,
+  "distinct_revisions": 16,
+  "first_add_without_copy": 16,
+  "observed_subsequent_changes": 0,
+  "calendar_day_lag_counts": {
+    "28": 6,
+    "29": 1,
+    "35": 6,
+    "39": 1,
+    "43": 1,
+    "56": 1
+  },
+  "rows": [
+    {
+      "date": "2024-01-17",
+      "revision": 1915927,
+      "timestamp": "2024-02-21T21:04:18.456645Z",
+      "sha256": "561fb09db2429d37bb48c1df09e8d70851afb306d1a89ee6844a0c740d295800",
+      "observed_history_entries": 1,
+      "action": "A",
+      "copied": false,
+      "initial_latest_hash_match": true,
+      "eligible": false
+    },
+    {
+      "date": "2024-03-20",
+      "revision": 1917075,
+      "timestamp": "2024-04-17T21:03:17.954837Z",
+      "sha256": "3b24c80d692acb71dccd7c491cf5fd538babd2cf8b338d2f7e4ae66e902d0e71",
+      "observed_history_entries": 1,
+      "action": "A",
+      "copied": false,
+      "initial_latest_hash_match": true,
+      "eligible": false
+    },
+    {
+      "date": "2024-04-17",
+      "revision": 1917750,
+      "timestamp": "2024-05-15T21:02:40.989634Z",
+      "sha256": "42ae5fbe77ad90430619a0d072d526b71cd9c70ee45b252b202be6082073a9de",
+      "observed_history_entries": 1,
+      "action": "A",
+      "copied": false,
+      "initial_latest_hash_match": true,
+      "eligible": false
+    },
+    {
+      "date": "2024-07-17",
+      "revision": 1920125,
+      "timestamp": "2024-08-21T21:03:19.183339Z",
+      "sha256": "41a1a4295eb688b48950d83766611e3a43e514420cfc5fa3fcde961fb3282b04",
+      "observed_history_entries": 1,
+      "action": "A",
+      "copied": false,
+      "initial_latest_hash_match": true,
+      "eligible": false
+    },
+    {
+      "date": "2024-08-21",
+      "revision": 1921364,
+      "timestamp": "2024-10-16T21:02:30.981127Z",
+      "sha256": "4dac682ac86b164bdd3589aabfc18d543820889c19fc67cbebea0c37862926ca",
+      "observed_history_entries": 1,
+      "action": "A",
+      "copied": false,
+      "initial_latest_hash_match": true,
+      "eligible": false
+    },
+    {
+      "date": "2024-09-18",
+      "revision": 1921366,
+      "timestamp": "2024-10-16T21:02:45.490513Z",
+      "sha256": "1bb8bd4f82ae80518c50fc28c85993d19a82172517a40768e0c09a54c0fe2ed0",
+      "observed_history_entries": 1,
+      "action": "A",
+      "copied": false,
+      "initial_latest_hash_match": true,
+      "eligible": false
+    },
+    {
+      "date": "2024-10-16",
+      "revision": 1921983,
+      "timestamp": "2024-11-20T21:11:38.882190Z",
+      "sha256": "83841b79d368cdf3ee8dce8b9cee5beeb2e152efb4ae5a3a2623494f9f7995de",
+      "observed_history_entries": 1,
+      "action": "A",
+      "copied": false,
+      "initial_latest_hash_match": true,
+      "eligible": false
+    },
+    {
+      "date": "2024-11-20",
+      "revision": 1922585,
+      "timestamp": "2024-12-18T21:02:25.817102Z",
+      "sha256": "4e550da5f2e0e774cca87db4dd7c3537a2fd0a13812602a79ce343ea41ec6081",
+      "observed_history_entries": 1,
+      "action": "A",
+      "copied": false,
+      "initial_latest_hash_match": true,
+      "eligible": false
+    },
+    {
+      "date": "2025-01-15",
+      "revision": 1923941,
+      "timestamp": "2025-02-19T21:03:44.527355Z",
+      "sha256": "37236cf0bcdf11145dab2cefbbc3d457674bf0ead2ce19edf38e1b94df2ef43a",
+      "observed_history_entries": 1,
+      "action": "A",
+      "copied": false,
+      "initial_latest_hash_match": true,
+      "eligible": false
+    },
+    {
+      "date": "2025-02-19",
+      "revision": 1924480,
+      "timestamp": "2025-03-19T22:18:11.366771Z",
+      "sha256": "ad457998bc51e241456778edc245db3149b477595376f8a86d6dc8cd97b5d54d",
+      "observed_history_entries": 1,
+      "action": "A",
+      "copied": false,
+      "initial_latest_hash_match": true,
+      "eligible": false
+    },
+    {
+      "date": "2025-04-16",
+      "revision": 1925731,
+      "timestamp": "2025-05-21T21:01:55.680434Z",
+      "sha256": "8a0a93ed8434e8828c53c777e13dbbb8d938836d379b1ac386e441dfa063639e",
+      "observed_history_entries": 1,
+      "action": "A",
+      "copied": false,
+      "initial_latest_hash_match": true,
+      "eligible": false
+    },
+    {
+      "date": "2025-05-21",
+      "revision": 1926559,
+      "timestamp": "2025-06-18T21:02:27.216907Z",
+      "sha256": "5a9c7feaeb098e1f35a3ab6b7c42f3ed9711f97aa4df5e64b5535bf186e56acf",
+      "observed_history_entries": 1,
+      "action": "A",
+      "copied": false,
+      "initial_latest_hash_match": true,
+      "eligible": false
+    },
+    {
+      "date": "2025-07-16",
+      "revision": 1927922,
+      "timestamp": "2025-08-20T21:01:48.072569Z",
+      "sha256": "39aca19cc3f44cacd1a23a5be83aa57631caca8c11881a7e40dd2c3f4728bba6",
+      "observed_history_entries": 1,
+      "action": "A",
+      "copied": false,
+      "initial_latest_hash_match": true,
+      "eligible": false
+    },
+    {
+      "date": "2025-08-20",
+      "revision": 1928908,
+      "timestamp": "2025-10-02T19:26:54.317556Z",
+      "sha256": "835f54f8a59e3b7aaed99728a721f9983997fbc5afe578da814e5eb0e251a83c",
+      "observed_history_entries": 1,
+      "action": "A",
+      "copied": false,
+      "initial_latest_hash_match": true,
+      "eligible": false
+    },
+    {
+      "date": "2025-08-25",
+      "revision": 1928931,
+      "timestamp": "2025-10-03T23:04:15.286084Z",
+      "sha256": "9eee77bcb7a03ee760ebb196b4f9d2e68e006283952894686d9ebc386228064d",
+      "observed_history_entries": 1,
+      "action": "A",
+      "copied": false,
+      "initial_latest_hash_match": true,
+      "eligible": false
+    },
+    {
+      "date": "2025-11-19",
+      "revision": 1930691,
+      "timestamp": "2025-12-18T03:28:06.116392Z",
+      "sha256": "3fe1471abea2398cdebada99487a7f844869f27f5e0d32706629ac9ccad6cdf1",
+      "observed_history_entries": 1,
+      "action": "A",
+      "copied": false,
+      "initial_latest_hash_match": true,
+      "eligible": false
+    }
+  ],
+  "source_policy_evidence": [
+    {
+      "url": "https://infra.apache.org/svn-basics.html",
+      "finding": "ASF documents anonymous public SVN read access; general repository policy, not historical per-path ACL evidence."
+    },
+    {
+      "url": "https://apache.org/foundation/board/minutes/",
+      "finding": "ASF distinguishes approved published minutes from private drafts and identifies raw minutes as authority."
+    },
+    {
+      "url": "https://github.com/apache/www-site/blob/main/content/foundation/records/index.md",
+      "finding": "Index page includes Apache-2.0 metadata; does not conclusively establish the licensing scope of each linked raw minute or incorporated materials."
+    },
+    {
+      "url": "https://infra.apache.org/project-site-policy.html",
+      "finding": "Top-level project website source is required to use current Apache license; this policy does not independently establish a grant for all corporate board records."
+    }
+  ],
+  "disposition": {
+    "source_identity": "COMPLETE_FOR_FIXED_16_MEETINGS",
+    "historical_revision_provenance": "COMPLETE_FOR_OBSERVED_PATH_HISTORY",
+    "exact_event_time": "NOT_ESTABLISHED",
+    "first_public_availability": "NOT_ESTABLISHED",
+    "rights_for_raw_minutes_and_external_model_dispatch": "NOT_ESTABLISHED",
+    "independent_event_lineage_and_review": "NOT_ESTABLISHED",
+    "original_four_stratum_frame": "BLOCKED",
+    "asf_alternative": "BOUNDED_DOCUMENTARY_FEASIBILITY_COMPLETE_NOT_ELIGIBLE",
+    "qualified_events": 0,
+    "rights_cleared_events": 0,
+    "author_freeze": false,
+    "confirmatory_authorized": false,
+    "stop": "Preserve all 16 dates and prior null/indeterminate findings. No further speculative harvesting or synthetic repeat. Reopen only on new evidence of applicable rights, temporal availability and independent lineage, or explicit prospective change of research scope. Revision timestamps may support a separate SVN-recorded retrospective estimand, not the original exact-time question. No paid dispatch."
+  },
+  "provider_calls": 0,
+  "holdout_accessed": false
+}
