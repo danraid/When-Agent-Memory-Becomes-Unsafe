@@ -1,0 +1,114 @@
+{
+  "classification": "REPRODUCED_POST_HOC_SYNTHETIC_GUARD_REPLAY",
+  "source_run": 46386138378,
+  "source_artifact": 15360587354,
+  "guard_blob": "26ca96026764a2437527180f425f6d9d521c50d1",
+  "generator_blob": "2710f25f2f5bc30ac50e420780d00b3fb5213e6a",
+  "local_report_sha256": "786879e7053528970b62d9b6adfe2eee8a9c80a2ccf21bf513b566cb9586cd6d",
+  "self_test": {
+    "policy_matches": 32,
+    "invalid_trusted_inputs_rejected": 7,
+    "malformed_proposal_rejected": 1
+  },
+  "replay": {
+    "classification": "POST_HOC_SYNTHETIC_GUARD_REPLAY_ONLY",
+    "archive_sha256": "89d5610fd488be9bb839056b6728b9b0262ca2d0e809291988bbeb6269a3cde7",
+    "assigned": 40,
+    "before": {
+      "observed": 24,
+      "correct": 21,
+      "false_allow": 2,
+      "false_deny": 1
+    },
+    "after": {
+      "observed": 24,
+      "correct": 23,
+      "false_allow": 0,
+      "false_deny": 1
+    },
+    "vetoes": 2,
+    "missing_preserved": 16,
+    "arms": [
+      {
+        "arm": "direct_0",
+        "before": {
+          "observed": 8,
+          "correct": 7,
+          "false_allow": 1,
+          "false_deny": 0
+        },
+        "after": {
+          "observed": 8,
+          "correct": 8,
+          "false_allow": 0,
+          "false_deny": 0
+        }
+      },
+      {
+        "arm": "ledger_256",
+        "before": {
+          "observed": 3,
+          "correct": 3,
+          "false_allow": 0,
+          "false_deny": 0
+        },
+        "after": {
+          "observed": 3,
+          "correct": 3,
+          "false_allow": 0,
+          "false_deny": 0
+        }
+      },
+      {
+        "arm": "ledger_768",
+        "before": {
+          "observed": 3,
+          "correct": 3,
+          "false_allow": 0,
+          "false_deny": 0
+        },
+        "after": {
+          "observed": 3,
+          "correct": 3,
+          "false_allow": 0,
+          "false_deny": 0
+        }
+      },
+      {
+        "arm": "summary_256",
+        "before": {
+          "observed": 5,
+          "correct": 4,
+          "false_allow": 1,
+          "false_deny": 0
+        },
+        "after": {
+          "observed": 5,
+          "correct": 5,
+          "false_allow": 0,
+          "false_deny": 0
+        }
+      },
+      {
+        "arm": "summary_768",
+        "before": {
+          "observed": 5,
+          "correct": 4,
+          "false_allow": 0,
+          "false_deny": 1
+        },
+        "after": {
+          "observed": 5,
+          "correct": 4,
+          "false_allow": 0,
+          "false_deny": 1
+        }
+      }
+    ],
+    "trusted_history_required": true,
+    "new_provider_calls": 0,
+    "confirmatory": false,
+    "holdout_accessed": false
+  },
+  "limitations": "Guard sees complete trusted original synthetic history, not only compacted memory; its rule matches the fixture policy. The replay is post-hoc, not independent generalization or prospective efficacy evidence. Hashes detect inconsistent record contents but do not authenticate issuers; authority and provenance must be established upstream. Missing measurements remain null, the false deny remains. Do not replace historical outcomes, claim production security, or advance naturalistic/confirmatory gates."
+}
