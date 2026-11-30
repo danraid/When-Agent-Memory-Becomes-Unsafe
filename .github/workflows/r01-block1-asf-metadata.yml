@@ -1,0 +1,37 @@
+name: R01 block 1 | ASF documentary metadata screen
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/r01-block1-asf-metadata.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify bounded source selection and deterministic tests
+        run: |
+          set -euo pipefail
+          test "$(git hash-object scripts/asf_metadata_screen.py)" = 28d12ecc9bc9c1255740158e6da6862b7fce7275
+          python scripts/asf_metadata_screen.py --self-test
+      - name: Retrieve official documents and retain metadata only
+        run: |
+          mkdir -p /tmp/asf-screen
+          python scripts/asf_metadata_screen.py --output /tmp/asf-screen/report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r01-block1-asf-metadata-${{ github.run_id }}
+          path: /tmp/asf-screen/report.json
+          retention-days: 90
+          if-no-files-found: warn
