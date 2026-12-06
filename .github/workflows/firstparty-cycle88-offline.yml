@@ -1,0 +1,39 @@
+name: First-party cycle 88 offline controls
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/firstparty-cycle88-offline.yml'
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify pinned public development sources
+        run: |
+          set -euo pipefail
+          test "$(git hash-object scripts/firstparty_cycle88_transport.py)" = 76c827119ac0b16aa25fa6e65a7b67ba9a85884b
+          test "$(git hash-object scripts/firstparty_cycle88_instrument.py)" = 1bd07f932342df704c59959c33c6274328b445e4
+          test "$(git hash-object scripts/firstparty_cycle85_memory.py)" = f067165bc67357cf75b187b6bcd46c28f66f8261
+          test "$(git hash-object scripts/firstparty_cycle86_memory_arms.py)" = da0022b712109c7a56bb53cb95e8978d6dd5bd12
+      - name: Run offline injected transport controls
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/cycle88
+          python scripts/firstparty_cycle88_instrument.py --study memory --output /tmp/cycle88/report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: firstparty-cycle88-memory-${{ github.run_id }}
+          path: /tmp/cycle88/report.json
+          retention-days: 90
+          if-no-files-found: warn
