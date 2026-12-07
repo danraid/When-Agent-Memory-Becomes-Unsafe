@@ -1,0 +1,33 @@
+{
+  "classification": "REVIEW_TRANSPORT_FAILURE_NOT_SCIENTIFIC_RESULT",
+  "run_id": 47725411213,
+  "artifact_id": 16019805309,
+  "archive_sha256": "32ab01ad96fb527db2ed296126a2babf9891d53800af077bdc60aa02e2e87826",
+  "local_digest_match": true,
+  "zip_crc_pass": true,
+  "assigned_candidates": 16,
+  "attempted_calls": 2,
+  "valid_reviews": 0,
+  "reviewers": [
+    {
+      "model": "google/gemma-4-31b-it:free",
+      "quoted_prompt": "0",
+      "quoted_completion": "0",
+      "error_class": "HTTPError",
+      "http_status": null,
+      "receipt": null
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "quoted_prompt": "0",
+      "quoted_completion": "0",
+      "error_class": "HTTPError",
+      "http_status": null,
+      "receipt": null
+    }
+  ],
+  "disposition": "No appraisal observed. HTTP status discarded by original handler; exact cause unknown. Preserve both slots. Do not retry blindly or weaken data_collection restriction. Next eligible action: bounded diagnostic with status capture and endpoint eligibility check, or explicit budget decision for alternative reviewers.",
+  "qualified_families": 0,
+  "holdout_accessed": false,
+  "new_calls": 0
+}
