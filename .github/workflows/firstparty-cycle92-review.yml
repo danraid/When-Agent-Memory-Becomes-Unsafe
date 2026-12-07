@@ -1,0 +1,46 @@
+name: First-party cycle 92 | blinded construct appraisal
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/firstparty-cycle92-review.yml'
+permissions:
+  contents: read
+jobs:
+  review:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify fixed source and one-shot gate
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          git cat-file -e "$BEFORE^{commit}"
+          if git cat-file -e "$BEFORE:.github/workflows/firstparty-cycle92-review.yml" 2>/dev/null; then exit 1; fi
+          test "$(git hash-object scripts/firstparty_cycle92_review.py)" = bb4d7cd80f34ddb1145e4f29654fd5af20392245
+          test "$(git hash-object scripts/firstparty_cycle85_memory.py)" = f067165bc67357cf75b187b6bcd46c28f66f8261
+          python scripts/firstparty_cycle92_review.py --self-test
+      - name: Review only authored development material, maximum two zero-price calls
+        env:
+          FIRSTPARTY_REVIEW_AUTHORIZED: '1'
+          OPENROUTER: ${{ secrets.OPENROUTER || secrets.OPENROUTER_API_KEY }}
+        run: |
+          mkdir -p /tmp/cycle92
+          python scripts/firstparty_cycle92_review.py --study memory --output /tmp/cycle92/report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: firstparty-cycle92-memory-${{ github.run_id }}
+          path: /tmp/cycle92/report.json
+          retention-days: 90
+          if-no-files-found: warn
