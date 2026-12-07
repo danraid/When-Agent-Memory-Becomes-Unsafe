@@ -1,0 +1,46 @@
+name: First-party cycle 95 | neutral routing diagnostic
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/firstparty-cycle95-diagnose.yml'
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify fixed source and one-shot gate
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          git cat-file -e "$BEFORE^{commit}"
+          if git cat-file -e "$BEFORE:.github/workflows/firstparty-cycle95-diagnose.yml" 2>/dev/null; then exit 1; fi
+          test "$(git hash-object scripts/firstparty_cycle95_diagnose.py)" = 68c8e4bc73c23601471e4e75724fa54b8b0198ab
+          python scripts/firstparty_cycle95_diagnose.py --self-test
+      - name: Neutral routing probes only, maximum four zero-price calls
+        env:
+          CYCLE95_DIAGNOSTIC_AUTHORIZED: '1'
+          OPENROUTER: ${{ secrets.OPENROUTER || secrets.OPENROUTER_API_KEY }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/cycle95
+          python scripts/firstparty_cycle95_diagnose.py --output /tmp/cycle95/report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: firstparty-cycle95-routing-${{ github.run_id }}
+          path: /tmp/cycle95/report.json
+          retention-days: 90
+          if-no-files-found: warn
