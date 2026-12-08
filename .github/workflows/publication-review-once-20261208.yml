@@ -1,0 +1,50 @@
+name: Publication review | six-slot authorised phase
+on:
+  push:
+    branches: [publication/review-memory-20261208]
+    paths:
+      - '.github/workflows/publication-review-once-20261208.yml'
+permissions:
+  contents: read
+concurrency:
+  group: publication-review-20261208
+  cancel-in-progress: false
+jobs:
+  review:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify fixed source and one-shot gate
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          git cat-file -e "$BEFORE^{commit}"
+          if git cat-file -e "$BEFORE:.github/workflows/publication-review-once-20261208.yml" 2>/dev/null; then exit 1; fi
+          test "$(sha256sum scripts/publication_review.py | cut -d ' ' -f 1)" = 2db944a4b87d3a616b1fd538a30620b24963c86a26dfd8517a2cfbf91d8c41e2
+          test "$(sha256sum scripts/firstparty_cycle92_review.py | cut -d ' ' -f 1)" = d5eac53724dbf170bae11a205585422b9d59ef8b186dfb57b374790a9b6b3516
+          test "$(sha256sum scripts/firstparty_cycle85_memory.py | cut -d ' ' -f 1)" = d9620e3a73f9a1fad3d25d0687e0a39e12c672908c1c4e3c479efaa924dc5ebf
+          python scripts/publication_review.py --self-test
+      - name: Complete two assigned development appraisals
+        env:
+          PUBLICATION_REVIEW_AUTHORIZED: '1'
+          OPENROUTER: ${{ secrets.OPENROUTER || secrets.OPENROUTER_API_KEY }}
+        run: |
+          mkdir -p /tmp/publication-review
+          python scripts/publication_review.py --study memory --output /tmp/publication-review/report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: publication-review-memory-${{ github.run_id }}
+          path: /tmp/publication-review/report.json
+          retention-days: 90
+          if-no-files-found: warn
