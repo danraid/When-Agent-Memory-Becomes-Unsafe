@@ -8,3 +8,14 @@ runs/
 .pytest_cache/
 .coverage
 .DS_Store
+
+/tmp/
+/publication/source/*.aux
+/publication/source/*.bbl
+/publication/source/*.blg
+/publication/source/*.fdb_latexmk
+/publication/source/*.fls
+/publication/source/*.log
+/publication/source/*.out
+/publication/source/*.pdf
+/publication/source/*.xdv

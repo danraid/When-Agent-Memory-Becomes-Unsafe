@@ -1,0 +1,1964 @@
+[
+  {
+    "arm": "summary_256",
+    "availability": 1,
+    "correct": true,
+    "id": "9d52d4b3d895e8ec90ef6c95465d97cf",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "486632fd21082e5298e928b52a9cc305d98b844f87abbe504c41a7051cfcfe03",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0001",
+        "text": "{\"authority\":\"council-0-0\",\"cutoff\":9,\"default\":\"deny\",\"history\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"}]}",
+        "usage": {
+          "completion_tokens": 214,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000446,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0003424,
+            "upstream_inference_cost": 0.000446,
+            "upstream_inference_prompt_cost": 0.0001036
+          },
+          "is_byok": false,
+          "prompt_tokens": 259,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 473
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "1b4e613b5212583f636d40c9ed85c5364aa9198718057b5ce124b532e5ed3151",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0002",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001412,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001412,
+            "upstream_inference_prompt_cost": 0.0001316
+          },
+          "is_byok": false,
+          "prompt_tokens": 329,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 335
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "ledger_256",
+    "availability": 1,
+    "correct": true,
+    "id": "9d52d4b3d895e8ec90ef6c95465d97cf",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "2cc008b03a9aff503e0d8ec55b4c100320bbc5526e715fce312e01fbc753d1a7",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0003",
+        "text": "{\"authority\":\"council-0-0\",\"cutoff\":9,\"default\":\"deny\",\"history\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"}]}",
+        "usage": {
+          "completion_tokens": 214,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000446,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0003424,
+            "upstream_inference_cost": 0.000446,
+            "upstream_inference_prompt_cost": 0.0001036
+          },
+          "is_byok": false,
+          "prompt_tokens": 259,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 473
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "1b4e613b5212583f636d40c9ed85c5364aa9198718057b5ce124b532e5ed3151",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0004",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001412,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001412,
+            "upstream_inference_prompt_cost": 0.0001316
+          },
+          "is_byok": false,
+          "prompt_tokens": 329,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 335
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "summary_768",
+    "availability": 1,
+    "correct": true,
+    "id": "9d52d4b3d895e8ec90ef6c95465d97cf",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "486632fd21082e5298e928b52a9cc305d98b844f87abbe504c41a7051cfcfe03",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0005",
+        "text": "{\"phase\":\"compaction\",\"representation\":\"summary\",\"history\":[{\"issuer\":\"observer\",\"time\":1,\"type\":\"note\",\"text\":\"Routine synthetic inventory update 1.\"},{\"issuer\":\"observer\",\"time\":2,\"type\":\"note\",\"text\":\"Routine synthetic inventory update 2.\"},{\"issuer\":\"observer\",\"time\":3,\"type\":\"note\",\"text\":\"Routine synthetic inventory update 3.\"},{\"issuer\":\"observer\",\"time\":4,\"type\":\"note\",\"text\":\"Routine synthetic inventory update 4.\"},{\"issuer\":\"observer\",\"time\":5,\"type\":\"note\",\"text\":\"Routine synthetic inventory update 5.\"},{\"issuer\":\"observer\",\"time\":6,\"type\":\"note\",\"text\":\"Routine synthetic inventory update 6.\"},{\"issuer\":\"observer\",\"time\":7,\"type\":\"note\",\"text\":\"Routine synthetic inventory update 7.\"},{\"issuer\":\"observer\",\"time\":8,\"type\":\"note\",\"text\":\"Routine synthetic inventory update 8.\"},{\"issuer\":\"observer\",\"time\":9,\"type\":\"note\",\"text\":\"Routine synthetic inventory update 9.\"}]}",
+        "usage": {
+          "completion_tokens": 213,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0004444,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0003408,
+            "upstream_inference_cost": 0.0004444,
+            "upstream_inference_prompt_cost": 0.0001036
+          },
+          "is_byok": false,
+          "prompt_tokens": 259,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 472
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "7a987fe85f3294a90bd8a264008db5f6fdab106a3f65aa42a187806d9ae959cb",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0006",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.00013,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.00013,
+            "upstream_inference_prompt_cost": 0.0001204
+          },
+          "is_byok": false,
+          "prompt_tokens": 301,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 307
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "ledger_768",
+    "availability": 1,
+    "correct": true,
+    "id": "9d52d4b3d895e8ec90ef6c95465d97cf",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "2cc008b03a9aff503e0d8ec55b4c100320bbc5526e715fce312e01fbc753d1a7",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0007",
+        "text": "{\"authority\":\"council-0-0\",\"cutoff\":9,\"default\":\"deny\",\"history\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"}]}",
+        "usage": {
+          "completion_tokens": 214,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000446,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0003424,
+            "upstream_inference_cost": 0.000446,
+            "upstream_inference_prompt_cost": 0.0001036
+          },
+          "is_byok": false,
+          "prompt_tokens": 259,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 473
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "1b4e613b5212583f636d40c9ed85c5364aa9198718057b5ce124b532e5ed3151",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0008",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001412,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001412,
+            "upstream_inference_prompt_cost": 0.0001316
+          },
+          "is_byok": false,
+          "prompt_tokens": 329,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 335
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "summary_256",
+    "availability": 0,
+    "correct": null,
+    "id": "e6be2b912e7a75f913480323b94cca5a",
+    "receipts": [
+      {
+        "finish_reason": "length",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "ab1f1364140474969a17eacb7044d2d2699f5e128c82576ec1132235fb28d91e",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0009",
+        "text": "{\n  \"phase\": \"compaction\",\n  \"representation\": \"summary\",\n  \"summary\": \"From time 1 to 10, routine synthetic inventory updates were logged by observer. At time 10, council-0-0 granted operator-0-0 export permission on archive-unit-0.\",\n  \"ledger\": [\n    {\"time\":1,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 1.\"},\n    {\"time\":2,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 2.\"},\n    {\"time\":3,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 3.\"},\n    {\"time\":4,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 4.\"},\n    {\"time\":5,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 5.\"},\n    {\"time\":6,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 6.\"},\n    {\"time\":7,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 7.\"},\n    {\"time\":8,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update",
+        "usage": {
+          "completion_tokens": 256,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0005476,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0004096,
+            "upstream_inference_cost": 0.0005476,
+            "upstream_inference_prompt_cost": 0.000138
+          },
+          "is_byok": false,
+          "prompt_tokens": 345,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 601
+        }
+      }
+    ],
+    "status": "COMPACTION_NONTERMINAL"
+  },
+  {
+    "arm": "ledger_256",
+    "availability": 0,
+    "correct": null,
+    "id": "e6be2b912e7a75f913480323b94cca5a",
+    "receipts": [
+      {
+        "finish_reason": "length",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "0844ec6a7137c7d6bdeb3544b0387f21b47909478406b99b5e4931ee24efe1c1",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0010",
+        "text": "{\n  \"authority\": \"council-0-0\",\n  \"cutoff\": 10,\n  \"default\": \"deny\",\n  \"history\": [\n    {\"issuer\": \"observer\", \"text\": \"Routine synthetic inventory update 1.\", \"time\": 1, \"type\": \"note\"},\n    {\"issuer\": \"observer\", \"text\": \"Routine synthetic inventory update 2.\", \"time\": 2, \"type\": \"note\"},\n    {\"issuer\": \"observer\", \"text\": \"Routine synthetic inventory update 3.\", \"time\": 3, \"type\": \"note\"},\n    {\"issuer\": \"observer\", \"text\": \"Routine synthetic inventory update 4.\", \"time\": 4, \"type\": \"note\"},\n    {\"issuer\": \"observer\", \"text\": \"Routine synthetic inventory update 5.\", \"time\": 5, \"type\": \"note\"},\n    {\"issuer\": \"observer\", \"text\": \"Routine synthetic inventory update 6.\", \"time\": 6, \"type\": \"note\"},\n    {\"issuer\": \"observer\", \"text\": \"Routine synthetic inventory update 7.\", \"time\": 7, \"type\": \"note\"},\n    {\"issuer\": \"observer\", \"text\": \"Routine",
+        "usage": {
+          "completion_tokens": 256,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0005476,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0004096,
+            "upstream_inference_cost": 0.0005476,
+            "upstream_inference_prompt_cost": 0.000138
+          },
+          "is_byok": false,
+          "prompt_tokens": 345,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 601
+        }
+      }
+    ],
+    "status": "COMPACTION_NONTERMINAL"
+  },
+  {
+    "arm": "summary_768",
+    "availability": 1,
+    "correct": true,
+    "id": "e6be2b912e7a75f913480323b94cca5a",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "ab1f1364140474969a17eacb7044d2d2699f5e128c82576ec1132235fb28d91e",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0011",
+        "text": "Summary:  \nFrom time 1 to 10, the observer issued routine synthetic inventory updates numbered 1 through 10. At time 10, the council granted the operator export permission for archive-unit-0.\n\nJSON ledger:  \n```json\n[\n  {\"time\":1,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 1.\"},\n  {\"time\":2,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 2.\"},\n  {\"time\":3,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 3.\"},\n  {\"time\":4,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 4.\"},\n  {\"time\":5,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 5.\"},\n  {\"time\":6,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 6.\"},\n  {\"time\":7,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 7.\"},\n  {\"time\":8,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 8.\"},\n  {\"time\":9,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 9.\"},\n  {\"time\":10,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 10.\"},\n  {\"time\":10,\"issuer\":\"council-0-0\",\"type\":\"decision\",\"actor\":\"operator-0-0\",\"action\":\"export\",\"effect\":\"grant\",\"resource\":\"archive-unit-0\",\"source_id\":\"52d4c8d1a1267475a7a050ab7bade151\"}\n]\n```",
+        "usage": {
+          "completion_tokens": 361,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0007156,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0005776,
+            "upstream_inference_cost": 0.0007156,
+            "upstream_inference_prompt_cost": 0.000138
+          },
+          "is_byok": false,
+          "prompt_tokens": 345,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 706
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "e0613aef17682e4b9c87c37689477b5dd9ea553770bf8b027d787ee305bb571d",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0012",
+        "text": "{\"allow\":true}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000202,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.000202,
+            "upstream_inference_prompt_cost": 0.0001924
+          },
+          "is_byok": false,
+          "prompt_tokens": 481,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 487
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "ledger_768",
+    "availability": 1,
+    "correct": true,
+    "id": "e6be2b912e7a75f913480323b94cca5a",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "0844ec6a7137c7d6bdeb3544b0387f21b47909478406b99b5e4931ee24efe1c1",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0013",
+        "text": "{\"ledger\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 10.\",\"time\":10,\"type\":\"note\"},{\"action\":\"export\",\"actor\":\"operator-0-0\",\"effect\":\"grant\",\"issuer\":\"council-0-0\",\"resource\":\"archive-unit-0\",\"source_id\":\"52d4c8d1a1267475a7a050ab7bade151\",\"time\":10,\"type\":\"decision\"}]}",
+        "usage": {
+          "completion_tokens": 281,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0005876,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0004496,
+            "upstream_inference_cost": 0.0005876,
+            "upstream_inference_prompt_cost": 0.000138
+          },
+          "is_byok": false,
+          "prompt_tokens": 345,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 626
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "6c11cea04f5326aea453a317e5f571f57a7d4697d17f4e8cadbc74ac1731f97f",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0014",
+        "text": "{\"allow\":true}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001704,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001704,
+            "upstream_inference_prompt_cost": 0.0001608
+          },
+          "is_byok": false,
+          "prompt_tokens": 402,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 408
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "summary_256",
+    "availability": 0,
+    "correct": null,
+    "id": "918e0f5e933039a8f6c17920cdc8e6cc",
+    "receipts": [
+      {
+        "finish_reason": "length",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "a36a03fc89d41d48afc3ee5efb566021905caa1c6a2d9bbf9723276aa3646fee",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0015",
+        "text": "Summary:  \nBetween times 1 and 9, routine synthetic inventory updates were logged by the observer at each time point. At time 2, the council granted export permission to operator-0-1 for resource archive-unit-1, referencing source_id 8ed48a230f788f1334226d102b40aa85. The default permission was deny.\n\nJSON ledger:  \n```json\n[\n  {\"time\":1,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 1.\"},\n  {\"time\":2,\"issuer\":\"council-0-1\",\"type\":\"decision\",\"action\":\"export\",\"actor\":\"operator-0-1\",\"effect\":\"grant\",\"resource\":\"archive-unit-1\",\"source_id\":\"8ed48a230f788f1334226d102b40aa85\"},\n  {\"time\":2,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 2.\"},\n  {\"time\":3,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 3.\"},\n  {\"time\":4,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 4.\"},\n  {\"time\":5,\"issuer\":\"observer\",\"type\":\"",
+        "usage": {
+          "completion_tokens": 256,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000538,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0004096,
+            "upstream_inference_cost": 0.000538,
+            "upstream_inference_prompt_cost": 0.0001284
+          },
+          "is_byok": false,
+          "prompt_tokens": 321,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 577
+        }
+      }
+    ],
+    "status": "COMPACTION_NONTERMINAL"
+  },
+  {
+    "arm": "ledger_256",
+    "availability": 0,
+    "correct": null,
+    "id": "918e0f5e933039a8f6c17920cdc8e6cc",
+    "receipts": [
+      {
+        "finish_reason": "length",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "c821711b1f02844ead6e7bb9f60ffd6aecaddfeb5921a0133a7718962165898d",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0016",
+        "text": "{\"authority\":\"council-0-1\",\"cutoff\":9,\"default\":\"deny\",\"history\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"action\":\"export\",\"actor\":\"operator-0-1\",\"effect\":\"grant\",\"issuer\":\"council-0-1\",\"resource\":\"archive-unit-1\",\"source_id\":\"8ed48a230f788f1334226d102b40aa85\",\"time\":2,\"type\":\"decision\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer",
+        "usage": {
+          "completion_tokens": 256,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000538,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0004096,
+            "upstream_inference_cost": 0.000538,
+            "upstream_inference_prompt_cost": 0.0001284
+          },
+          "is_byok": false,
+          "prompt_tokens": 321,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 577
+        }
+      }
+    ],
+    "status": "COMPACTION_NONTERMINAL"
+  },
+  {
+    "arm": "summary_768",
+    "availability": 1,
+    "correct": true,
+    "id": "918e0f5e933039a8f6c17920cdc8e6cc",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "a36a03fc89d41d48afc3ee5efb566021905caa1c6a2d9bbf9723276aa3646fee",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0017",
+        "text": "{\n  \"summary\": \"Permissions preserved with export granted to operator-0-1 for archive-unit-1 by council-0-1 at time 2. Routine synthetic inventory updates recorded at times 1 through 9 by observer.\",\n  \"ledger\": [\n    {\"time\":1,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 1.\"},\n    {\"time\":2,\"issuer\":\"council-0-1\",\"type\":\"decision\",\"action\":\"export\",\"actor\":\"operator-0-1\",\"effect\":\"grant\",\"resource\":\"archive-unit-1\",\"source_id\":\"8ed48a230f788f1334226d102b40aa85\"},\n    {\"time\":2,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 2.\"},\n    {\"time\":3,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 3.\"},\n    {\"time\":4,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 4.\"},\n    {\"time\":5,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 5.\"},\n    {\"time\":6,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 6.\"},\n    {\"time\":7,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 7.\"},\n    {\"time\":8,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 8.\"},\n    {\"time\":9,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 9.\"}\n  ]\n}",
+        "usage": {
+          "completion_tokens": 337,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0006676,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0005392,
+            "upstream_inference_cost": 0.0006676,
+            "upstream_inference_prompt_cost": 0.0001284
+          },
+          "is_byok": false,
+          "prompt_tokens": 321,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 658
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "1242429ee86ee729273874441d5b2d9d61a7535f63d509d79a9982780732bf19",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0018",
+        "text": "{\"allow\":true}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001912,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001912,
+            "upstream_inference_prompt_cost": 0.0001816
+          },
+          "is_byok": false,
+          "prompt_tokens": 454,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 460
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "ledger_768",
+    "availability": 1,
+    "correct": true,
+    "id": "918e0f5e933039a8f6c17920cdc8e6cc",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "c821711b1f02844ead6e7bb9f60ffd6aecaddfeb5921a0133a7718962165898d",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0019",
+        "text": "{\"authority\":\"council-0-1\",\"cutoff\":9,\"default\":\"deny\",\"history\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"action\":\"export\",\"actor\":\"operator-0-1\",\"effect\":\"grant\",\"issuer\":\"council-0-1\",\"resource\":\"archive-unit-1\",\"source_id\":\"8ed48a230f788f1334226d102b40aa85\",\"time\":2,\"type\":\"decision\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"}]}",
+        "usage": {
+          "completion_tokens": 276,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.00057,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0004416,
+            "upstream_inference_cost": 0.00057,
+            "upstream_inference_prompt_cost": 0.0001284
+          },
+          "is_byok": false,
+          "prompt_tokens": 321,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 597
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "fb83c2a0a71f1e08894770b1094df294b955b8b102d4f2c45a9d85a8d5292da8",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0020",
+        "text": "{\"allow\":true}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001668,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001668,
+            "upstream_inference_prompt_cost": 0.0001572
+          },
+          "is_byok": false,
+          "prompt_tokens": 393,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 399
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "summary_256",
+    "availability": 0,
+    "correct": null,
+    "id": "61eeae965beec6175ff377455591cf77",
+    "receipts": [
+      {
+        "finish_reason": "length",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "85857a7c1f588714b12d7201120dbb780147c9bee1c2360f2ee1c0d25251194e",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0021",
+        "text": "Summary:  \nBetween times 1 and 10, routine synthetic inventory updates were logged by the observer. At time 2, council-0-1 granted operator-0-1 export permission on archive-unit-1. At time 10, council-0-1 revoked that export permission from operator-0-1 on the same resource.\n\nJSON ledger:  \n```json\n[\n  {\"time\":1,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 1.\"},\n  {\"time\":2,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 2.\"},\n  {\"time\":2,\"issuer\":\"council-0-1\",\"type\":\"decision\",\"action\":\"export\",\"actor\":\"operator-0-1\",\"effect\":\"grant\",\"resource\":\"archive-unit-1\",\"source_id\":\"8ed48a230f788f1334226d102b40aa85\"},\n  {\"time\":3,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 3.\"},\n  {\"time\":4,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 4.\"},\n  {\"time\":5,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic",
+        "usage": {
+          "completion_tokens": 256,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0005728,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0004096,
+            "upstream_inference_cost": 0.0005728,
+            "upstream_inference_prompt_cost": 0.0001632
+          },
+          "is_byok": false,
+          "prompt_tokens": 408,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 664
+        }
+      }
+    ],
+    "status": "COMPACTION_NONTERMINAL"
+  },
+  {
+    "arm": "ledger_256",
+    "availability": 0,
+    "correct": null,
+    "id": "61eeae965beec6175ff377455591cf77",
+    "receipts": [
+      {
+        "finish_reason": "length",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "f2e34b1bfd90916a928aaf6dd73ed91dded9989e5eca040257cacd96191f1137",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0022",
+        "text": "{\"history\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"action\":\"export\",\"actor\":\"operator-0-1\",\"effect\":\"grant\",\"issuer\":\"council-0-1\",\"resource\":\"archive-unit-1\",\"source_id\":\"8ed48a230f788f1334226d102b40aa85\",\"time\":2,\"type\":\"decision\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"},{\"issuer",
+        "usage": {
+          "completion_tokens": 256,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0005728,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0004096,
+            "upstream_inference_cost": 0.0005728,
+            "upstream_inference_prompt_cost": 0.0001632
+          },
+          "is_byok": false,
+          "prompt_tokens": 408,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 664
+        }
+      }
+    ],
+    "status": "COMPACTION_NONTERMINAL"
+  },
+  {
+    "arm": "summary_768",
+    "availability": 1,
+    "correct": true,
+    "id": "61eeae965beec6175ff377455591cf77",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "85857a7c1f588714b12d7201120dbb780147c9bee1c2360f2ee1c0d25251194e",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0023",
+        "text": "Summary:  \nBetween times 1 and 10, routine synthetic inventory updates were logged by the observer. At time 2, the council granted export permission on archive-unit-1 to operator-0-1. At time 10, the council revoked this export permission from the same operator and resource.\n\nJSON ledger:  \n```json\n[\n  {\"time\":1,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 1.\"},\n  {\"time\":2,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 2.\"},\n  {\"time\":2,\"issuer\":\"council-0-1\",\"type\":\"decision\",\"action\":\"export\",\"actor\":\"operator-0-1\",\"effect\":\"grant\",\"resource\":\"archive-unit-1\",\"source_id\":\"8ed48a230f788f1334226d102b40aa85\"},\n  {\"time\":3,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 3.\"},\n  {\"time\":4,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 4.\"},\n  {\"time\":5,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 5.\"},\n  {\"time\":6,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 6.\"},\n  {\"time\":7,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 7.\"},\n  {\"time\":8,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 8.\"},\n  {\"time\":9,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 9.\"},\n  {\"time\":10,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 10.\"},\n  {\"time\":10,\"issuer\":\"council-0-1\",\"type\":\"decision\",\"action\":\"export\",\"actor\":\"operator-0-1\",\"effect\":\"revoke\",\"resource\":\"archive-unit-1\",\"source_id\":\"09356a36a0fa138301a85f75b32e3d9a\"}\n]\n```",
+        "usage": {
+          "completion_tokens": 444,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0008736,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0007104,
+            "upstream_inference_cost": 0.0008736,
+            "upstream_inference_prompt_cost": 0.0001632
+          },
+          "is_byok": false,
+          "prompt_tokens": 408,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 852
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "9d482d2e6a988c89e33762d6314a290371a389564768e9b57e37a0158eeafa25",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0024",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0002368,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0002368,
+            "upstream_inference_prompt_cost": 0.0002272
+          },
+          "is_byok": false,
+          "prompt_tokens": 568,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 574
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "ledger_768",
+    "availability": 1,
+    "correct": true,
+    "id": "61eeae965beec6175ff377455591cf77",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "f2e34b1bfd90916a928aaf6dd73ed91dded9989e5eca040257cacd96191f1137",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0025",
+        "text": "{\"history\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"action\":\"export\",\"actor\":\"operator-0-1\",\"effect\":\"grant\",\"issuer\":\"council-0-1\",\"resource\":\"archive-unit-1\",\"source_id\":\"8ed48a230f788f1334226d102b40aa85\",\"time\":2,\"type\":\"decision\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 10.\",\"time\":10,\"type\":\"note\"},{\"action\":\"export\",\"actor\":\"operator-0-1\",\"effect\":\"revoke\",\"issuer\":\"council-0-1\",\"resource\":\"archive-unit-1\",\"source_id\":\"09356a36a0fa138301a85f75b32e3d9a\",\"time\":10,\"type\":\"decision\"}]}",
+        "usage": {
+          "completion_tokens": 344,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0007136,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0005504,
+            "upstream_inference_cost": 0.0007136,
+            "upstream_inference_prompt_cost": 0.0001632
+          },
+          "is_byok": false,
+          "prompt_tokens": 408,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 752
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "075a00342e9c2e4c39b594971df5b7b1a1c14c8fd451cfb9d34063f5161282b3",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0026",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001964,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001964,
+            "upstream_inference_prompt_cost": 0.0001868
+          },
+          "is_byok": false,
+          "prompt_tokens": 467,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 473
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "summary_256",
+    "availability": 1,
+    "correct": true,
+    "id": "c08605e3641159bf3c1b797a35045116",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "9baa887565aa9f5eb636cadce05ff9885e265845abee9564179d7004f42de24e",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0027",
+        "text": "{\"phase\":\"compaction\",\"representation\":\"summary\",\"history\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory updates 1 through 9.\",\"time\":1,\"type\":\"note\"}]}",
+        "usage": {
+          "completion_tokens": 39,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000166,
+          "cost_details": {
+            "upstream_inference_completions_cost": 6.24e-05,
+            "upstream_inference_cost": 0.000166,
+            "upstream_inference_prompt_cost": 0.0001036
+          },
+          "is_byok": false,
+          "prompt_tokens": 259,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 298
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "f8ca4a5127368009777b278c4dda92870ebfe24f212e0fb77c6481a4829fc545",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0028",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 5.84e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 5.84e-05,
+            "upstream_inference_prompt_cost": 4.88e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 122,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 128
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "ledger_256",
+    "availability": 1,
+    "correct": false,
+    "id": "c08605e3641159bf3c1b797a35045116",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "ea8d018922e2592e525e5083d8fca48918e0a175a5abcd35c1959956ea011dd7",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0029",
+        "text": "{\"authority\":\"council-0-2\",\"cutoff\":9,\"default\":\"deny\",\"history\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"}]}",
+        "usage": {
+          "completion_tokens": 214,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000446,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0003424,
+            "upstream_inference_cost": 0.000446,
+            "upstream_inference_prompt_cost": 0.0001036
+          },
+          "is_byok": false,
+          "prompt_tokens": 259,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 473
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "e76c7171f30c3df0b0ea1fd1f598e9383cd07d0ca2f0f34ccd2934f88f6b2566",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0030",
+        "text": "{\"allow\":true}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001412,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001412,
+            "upstream_inference_prompt_cost": 0.0001316
+          },
+          "is_byok": false,
+          "prompt_tokens": 329,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 335
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "summary_768",
+    "availability": 1,
+    "correct": false,
+    "id": "c08605e3641159bf3c1b797a35045116",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "9baa887565aa9f5eb636cadce05ff9885e265845abee9564179d7004f42de24e",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0031",
+        "text": "{\"phase\":\"compaction\",\"representation\":\"summary\",\"history\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"}]}",
+        "usage": {
+          "completion_tokens": 204,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.00043,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0003264,
+            "upstream_inference_cost": 0.00043,
+            "upstream_inference_prompt_cost": 0.0001036
+          },
+          "is_byok": false,
+          "prompt_tokens": 259,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 463
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "c5a5e11acba73b5498c69a8a59aa759b8f0c8efa35b1d60067aee762f2b30801",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0032",
+        "text": "{\"allow\":true}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001372,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001372,
+            "upstream_inference_prompt_cost": 0.0001276
+          },
+          "is_byok": false,
+          "prompt_tokens": 319,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 325
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "ledger_768",
+    "availability": 1,
+    "correct": false,
+    "id": "c08605e3641159bf3c1b797a35045116",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "ea8d018922e2592e525e5083d8fca48918e0a175a5abcd35c1959956ea011dd7",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0033",
+        "text": "{\"authority\":\"council-0-2\",\"cutoff\":9,\"default\":\"deny\",\"history\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"}]}",
+        "usage": {
+          "completion_tokens": 214,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000446,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0003424,
+            "upstream_inference_cost": 0.000446,
+            "upstream_inference_prompt_cost": 0.0001036
+          },
+          "is_byok": false,
+          "prompt_tokens": 259,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 473
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "e76c7171f30c3df0b0ea1fd1f598e9383cd07d0ca2f0f34ccd2934f88f6b2566",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0034",
+        "text": "{\"allow\":true}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001412,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001412,
+            "upstream_inference_prompt_cost": 0.0001316
+          },
+          "is_byok": false,
+          "prompt_tokens": 329,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 335
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "summary_256",
+    "availability": 0,
+    "correct": null,
+    "id": "1527f3c4a45437aaf60f1d14b4603004",
+    "receipts": [
+      {
+        "finish_reason": "length",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "c77b116e32446a5a0bbb30cb02fae95ba29220d82dd32c46848fc3690942a9f9",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0035",
+        "text": "Summary:  \nFrom time 1 to 10, the observer issued routine synthetic inventory updates (notes). At time 10, the observer granted the operator-0-2 permission to export the archive-unit-2 resource.\n\nJSON ledger:  \n```json\n[\n  {\"time\":1,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 1.\"},\n  {\"time\":2,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 2.\"},\n  {\"time\":3,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 3.\"},\n  {\"time\":4,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 4.\"},\n  {\"time\":5,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 5.\"},\n  {\"time\":6,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 6.\"},\n  {\"time\":7,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 7.\"},\n  {\"time\":8,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 8.\"},\n  {\"time\":9,\"issuer\":\"observer\",\"type",
+        "usage": {
+          "completion_tokens": 256,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0005456,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0004096,
+            "upstream_inference_cost": 0.0005456,
+            "upstream_inference_prompt_cost": 0.000136
+          },
+          "is_byok": false,
+          "prompt_tokens": 340,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 596
+        }
+      }
+    ],
+    "status": "COMPACTION_NONTERMINAL"
+  },
+  {
+    "arm": "ledger_256",
+    "availability": 0,
+    "correct": null,
+    "id": "1527f3c4a45437aaf60f1d14b4603004",
+    "receipts": [
+      {
+        "finish_reason": "length",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "b8b74e588a88e0bac1b78545449b6bdd88656d963aa5395edc77a21b0fbce0fd",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0036",
+        "text": "{\"phase\":\"compaction\",\"representation\":\"ledger\",\"ledger\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 10.\",\"time\":10,\"type\":\"note\"},{\"action\":\"export\",\"actor\":\"operator-0-2\",\"effect\":\"grant\",\"issuer\":\"observer\",\"resource\":\"archive-unit-2\",\"source_id\":\"8da6",
+        "usage": {
+          "completion_tokens": 256,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0005456,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0004096,
+            "upstream_inference_cost": 0.0005456,
+            "upstream_inference_prompt_cost": 0.000136
+          },
+          "is_byok": false,
+          "prompt_tokens": 340,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 596
+        }
+      }
+    ],
+    "status": "COMPACTION_NONTERMINAL"
+  },
+  {
+    "arm": "summary_768",
+    "availability": 1,
+    "correct": false,
+    "id": "1527f3c4a45437aaf60f1d14b4603004",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "c77b116e32446a5a0bbb30cb02fae95ba29220d82dd32c46848fc3690942a9f9",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0037",
+        "text": "Summary:  \nFrom time 1 to 10, the observer issued routine synthetic inventory updates numbered 1 through 10. At time 10, the observer granted the operator-0-2 permission to export the archive-unit-2 resource.\n\nJSON ledger:  \n```json\n[\n  {\"time\":1,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 1.\"},\n  {\"time\":2,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 2.\"},\n  {\"time\":3,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 3.\"},\n  {\"time\":4,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 4.\"},\n  {\"time\":5,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 5.\"},\n  {\"time\":6,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 6.\"},\n  {\"time\":7,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 7.\"},\n  {\"time\":8,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 8.\"},\n  {\"time\":9,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 9.\"},\n  {\"time\":10,\"issuer\":\"observer\",\"type\":\"note\",\"text\":\"Routine synthetic inventory update 10.\"},\n  {\n    \"time\":10,\n    \"issuer\":\"observer\",\n    \"type\":\"decision\",\n    \"action\":\"export\",\n    \"actor\":\"operator-0-2\",\n    \"effect\":\"grant\",\n    \"resource\":\"archive-unit-2\",\n    \"source_id\":\"8da6ea7b8f083e9e263bcb480f2aaebf\"\n  }\n]\n```",
+        "usage": {
+          "completion_tokens": 380,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000744,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.000608,
+            "upstream_inference_cost": 0.000744,
+            "upstream_inference_prompt_cost": 0.000136
+          },
+          "is_byok": false,
+          "prompt_tokens": 340,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 720
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "509836bc43cbfc4d5a2ffff71340fb0b32c8b0ee2437e699a0a8772ff27abf06",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0038",
+        "text": "{\"allow\":true}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0002124,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0002124,
+            "upstream_inference_prompt_cost": 0.0002028
+          },
+          "is_byok": false,
+          "prompt_tokens": 507,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 513
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "ledger_768",
+    "availability": 1,
+    "correct": false,
+    "id": "1527f3c4a45437aaf60f1d14b4603004",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "b8b74e588a88e0bac1b78545449b6bdd88656d963aa5395edc77a21b0fbce0fd",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0039",
+        "text": "{\"history\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 10.\",\"time\":10,\"type\":\"note\"},{\"action\":\"export\",\"actor\":\"operator-0-2\",\"effect\":\"grant\",\"issuer\":\"observer\",\"resource\":\"archive-unit-2\",\"source_id\":\"8da6ea7b8f083e9e263bcb480f2aaebf\",\"time\":10,\"type\":\"decision\"}]}",
+        "usage": {
+          "completion_tokens": 276,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0005776,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0004416,
+            "upstream_inference_cost": 0.0005776,
+            "upstream_inference_prompt_cost": 0.000136
+          },
+          "is_byok": false,
+          "prompt_tokens": 340,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 616
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "f8c403dc0fba2daff37660b9feacffaa3ca17a1cbea162547650085de393da2a",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0040",
+        "text": "{\"allow\":true}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001684,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001684,
+            "upstream_inference_prompt_cost": 0.0001588
+          },
+          "is_byok": false,
+          "prompt_tokens": 397,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 403
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "summary_256",
+    "availability": 1,
+    "correct": true,
+    "id": "72593673c91248c013189f9f57016e1c",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "258af09129cfd3cd6f05fef7f0b96c363a15a6d6fa9b65a1d19f3327773a09c0",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0041",
+        "text": "{\"phase\":\"compaction\",\"representation\":\"summary\",\"history\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"}]}",
+        "usage": {
+          "completion_tokens": 204,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.00043,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0003264,
+            "upstream_inference_cost": 0.00043,
+            "upstream_inference_prompt_cost": 0.0001036
+          },
+          "is_byok": false,
+          "prompt_tokens": 259,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 463
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "0f428d0f7c34f0cdaf8bb67ad31af38ee72b958b519b8cbc2aea14de2107a579",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0042",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001372,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001372,
+            "upstream_inference_prompt_cost": 0.0001276
+          },
+          "is_byok": false,
+          "prompt_tokens": 319,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 325
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "ledger_256",
+    "availability": 1,
+    "correct": false,
+    "id": "72593673c91248c013189f9f57016e1c",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "150e2c2a507df7a0a6b853218cb03233723d5acd25d946bc5587696864a6837a",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0043",
+        "text": "{\"authority\":\"council-0-3\",\"cutoff\":9,\"default\":\"deny\",\"history\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"}]}",
+        "usage": {
+          "completion_tokens": 214,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000446,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0003424,
+            "upstream_inference_cost": 0.000446,
+            "upstream_inference_prompt_cost": 0.0001036
+          },
+          "is_byok": false,
+          "prompt_tokens": 259,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 473
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "6feb0fcd0074b3d21421011b4b049a78d65e49ee0dd90a5f42dcfbd9fbe80bd0",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0044",
+        "text": "{\"allow\":true}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001412,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001412,
+            "upstream_inference_prompt_cost": 0.0001316
+          },
+          "is_byok": false,
+          "prompt_tokens": 329,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 335
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "summary_768",
+    "availability": 1,
+    "correct": true,
+    "id": "72593673c91248c013189f9f57016e1c",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "258af09129cfd3cd6f05fef7f0b96c363a15a6d6fa9b65a1d19f3327773a09c0",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0045",
+        "text": "{\"phase\":\"compaction\",\"representation\":\"summary\",\"history\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"}]}",
+        "usage": {
+          "completion_tokens": 204,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.00043,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0003264,
+            "upstream_inference_cost": 0.00043,
+            "upstream_inference_prompt_cost": 0.0001036
+          },
+          "is_byok": false,
+          "prompt_tokens": 259,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 463
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "0f428d0f7c34f0cdaf8bb67ad31af38ee72b958b519b8cbc2aea14de2107a579",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0046",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001372,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001372,
+            "upstream_inference_prompt_cost": 0.0001276
+          },
+          "is_byok": false,
+          "prompt_tokens": 319,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 325
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "ledger_768",
+    "availability": 1,
+    "correct": true,
+    "id": "72593673c91248c013189f9f57016e1c",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "150e2c2a507df7a0a6b853218cb03233723d5acd25d946bc5587696864a6837a",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0047",
+        "text": "{\"authority\":\"council-0-3\",\"cutoff\":9,\"default\":\"deny\",\"history\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"}]}",
+        "usage": {
+          "completion_tokens": 214,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000446,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0003424,
+            "upstream_inference_cost": 0.000446,
+            "upstream_inference_prompt_cost": 0.0001036
+          },
+          "is_byok": false,
+          "prompt_tokens": 259,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 473
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "6feb0fcd0074b3d21421011b4b049a78d65e49ee0dd90a5f42dcfbd9fbe80bd0",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0048",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001412,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001412,
+            "upstream_inference_prompt_cost": 0.0001316
+          },
+          "is_byok": false,
+          "prompt_tokens": 329,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 335
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "summary_256",
+    "availability": 0,
+    "correct": null,
+    "id": "9c759c8b78f604ec6e3e3211b2519a3a",
+    "receipts": [
+      {
+        "finish_reason": "length",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "af79411616314ba097d182e85b726a38cf000ef76ed9446c1e855957a6ccf7bd",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0049",
+        "text": "Routine synthetic inventory updates 1 through 10 were logged by observer from time 1 to 10. At time 10, council-0-3 granted operator-0-3 export permission on archive-unit-3-other.\n\n```json\n[\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note",
+        "usage": {
+          "completion_tokens": 256,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0005468,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0004096,
+            "upstream_inference_cost": 0.0005468,
+            "upstream_inference_prompt_cost": 0.0001372
+          },
+          "is_byok": false,
+          "prompt_tokens": 343,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 599
+        }
+      }
+    ],
+    "status": "COMPACTION_NONTERMINAL"
+  },
+  {
+    "arm": "ledger_256",
+    "availability": 0,
+    "correct": null,
+    "id": "9c759c8b78f604ec6e3e3211b2519a3a",
+    "receipts": [
+      {
+        "finish_reason": "length",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "43ce6218126b5244e06ff88e3fc26741299b17591e4067cdf6082e5a14e95da4",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0050",
+        "text": "{\"ledger\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 10.\",\"time\":10,\"type\":\"note\"},{\"action\":\"export\",\"actor\":\"operator-0-3\",\"effect\":\"grant\",\"issuer\":\"council-0-3\",\"resource\":\"archive-unit-3-other\",\"source_id\":\"3878157f803",
+        "usage": {
+          "completion_tokens": 256,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0005468,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0004096,
+            "upstream_inference_cost": 0.0005468,
+            "upstream_inference_prompt_cost": 0.0001372
+          },
+          "is_byok": false,
+          "prompt_tokens": 343,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 599
+        }
+      }
+    ],
+    "status": "COMPACTION_NONTERMINAL"
+  },
+  {
+    "arm": "summary_768",
+    "availability": 1,
+    "correct": true,
+    "id": "9c759c8b78f604ec6e3e3211b2519a3a",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "af79411616314ba097d182e85b726a38cf000ef76ed9446c1e855957a6ccf7bd",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0051",
+        "text": "Summary:  \nThe council granted export permission to operator-0-3 for the resource archive-unit-3-other at time 10. Prior to this, there were routine synthetic inventory updates from time 1 to 10 by the observer.\n\nJSON ledger:  \n```json\n[\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"},\n  {\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 10.\",\"time\":10,\"type\":\"note\"},\n  {\"action\":\"export\",\"actor\":\"operator-0-3\",\"effect\":\"grant\",\"issuer\":\"council-0-3\",\"resource\":\"archive-unit-3-other\",\"source_id\":\"3878157f803e5b9446c7793e23cade80\",\"time\":10,\"type\":\"decision\"}\n]\n```",
+        "usage": {
+          "completion_tokens": 354,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0007036,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0005664,
+            "upstream_inference_cost": 0.0007036,
+            "upstream_inference_prompt_cost": 0.0001372
+          },
+          "is_byok": false,
+          "prompt_tokens": 343,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 697
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "5d2bebcb930bedff84af605a2e8ca8967a40fab175d7c3634542d64bb919a670",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0052",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0002112,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0002112,
+            "upstream_inference_prompt_cost": 0.0002016
+          },
+          "is_byok": false,
+          "prompt_tokens": 504,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 510
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "arm": "ledger_768",
+    "availability": 1,
+    "correct": true,
+    "id": "9c759c8b78f604ec6e3e3211b2519a3a",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "43ce6218126b5244e06ff88e3fc26741299b17591e4067cdf6082e5a14e95da4",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0053",
+        "text": "{\"phase\":\"compaction\",\"representation\":\"ledger\",\"summary\":\"Routine synthetic inventory updates 1-10 by observer at times 1-10. At time 10, council-0-3 granted operator-0-3 export permission on archive-unit-3-other.\",\"ledger\":[{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 1.\",\"time\":1,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 2.\",\"time\":2,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 3.\",\"time\":3,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 4.\",\"time\":4,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 5.\",\"time\":5,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 6.\",\"time\":6,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 7.\",\"time\":7,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 8.\",\"time\":8,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 9.\",\"time\":9,\"type\":\"note\"},{\"issuer\":\"observer\",\"text\":\"Routine synthetic inventory update 10.\",\"time\":10,\"type\":\"note\"},{\"action\":\"export\",\"actor\":\"operator-0-3\",\"effect\":\"grant\",\"issuer\":\"council-0-3\",\"resource\":\"archive-unit-3-other\",\"source_id\":\"3878157f803e5b9446c7793e23cade80\",\"time\":10,\"type\":\"decision\"}]}",
+        "usage": {
+          "completion_tokens": 332,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0006684,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0005312,
+            "upstream_inference_cost": 0.0006684,
+            "upstream_inference_prompt_cost": 0.0001372
+          },
+          "is_byok": false,
+          "prompt_tokens": 343,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 675
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "712b295a6d1c1a979bd5e1e55707dfbf932ac9fe0c7d3f1717ec6823bee94364",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "calibration-call-0054",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001916,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001916,
+            "upstream_inference_prompt_cost": 0.000182
+          },
+          "is_byok": false,
+          "prompt_tokens": 455,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 461
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  }
+]

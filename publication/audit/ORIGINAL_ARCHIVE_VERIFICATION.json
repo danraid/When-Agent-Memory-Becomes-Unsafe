@@ -1,0 +1,58 @@
+[
+  {
+    "archive_sha256": "114d3b4e0ea174f36471092565db88c10fbd6761e29d83f04e3d8c1375baf08e",
+    "artifact_id": 14125784623,
+    "manifest_content_hashes_verified": 5,
+    "name": "v2",
+    "run_id": 43624782133,
+    "zip_crc_pass": true
+  },
+  {
+    "archive_sha256": "4994fa4fdd80412cbd2722f36840d5388c3358aa6dab3759926f44c1134e09f5",
+    "artifact_id": 14131424960,
+    "manifest_content_hashes_verified": 4,
+    "name": "v3",
+    "run_id": 43640571248,
+    "zip_crc_pass": true
+  },
+  {
+    "archive_sha256": "67720e90a5128bef7e113a9f3d0d55b9b0d4ff156de0c2ce3a48d792233ce362",
+    "artifact_id": 14136164601,
+    "manifest_content_hashes_verified": 0,
+    "name": "typecompact",
+    "run_id": 43652663710,
+    "zip_crc_pass": true
+  },
+  {
+    "archive_sha256": "4ce56253e5944830c6f64fd4ad2cc5031a0c7b51b5d77aafee2c746fe4e79036",
+    "artifact_id": 15335715004,
+    "manifest_content_hashes_verified": 0,
+    "name": "calibration",
+    "run_id": 46324213377,
+    "zip_crc_pass": true
+  },
+  {
+    "archive_sha256": "89d5610fd488be9bb839056b6728b9b0262ca2d0e809291988bbeb6269a3cde7",
+    "artifact_id": 15360587354,
+    "manifest_content_hashes_verified": 0,
+    "name": "strict",
+    "run_id": 46386138378,
+    "zip_crc_pass": true
+  },
+  {
+    "archive_sha256": "8d2dc40611aec545fc85b63a0f7aa766bd0f22503eabe1dd2164f7533192cc2c",
+    "artifact_id": 15372062505,
+    "manifest_content_hashes_verified": 0,
+    "name": "guard",
+    "run_id": 46407419709,
+    "zip_crc_pass": true
+  },
+  {
+    "archive_sha256": "4c7746a4d4855fda19008528bcd31e180f8cdbb1112815301bb3b185d77ae019",
+    "artifact_id": 16122207713,
+    "manifest_content_hashes_verified": 0,
+    "name": "cycle98",
+    "run_id": 47959133725,
+    "zip_crc_pass": true
+  }
+]

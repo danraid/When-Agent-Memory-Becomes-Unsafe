@@ -7,7 +7,19 @@
     "Independent Researcher"
   ],
   "affiliation_confirmation": "Author explicitly confirmed independent researcher status in conversation",
-  "corresponding_author": null,
+  "corresponding_author": {
+    "name": "Daniel Raaid",
+    "email": "daniel.e.raid@gmail.com"
+  },
   "orcid": [],
-  "note": "Do not invent institutional affiliation, ORCID, correspondence email, country, or author declarations. For double-blind review, suppress identifying byline in submission PDF."
+  "note": "Do not invent institutional affiliation, ORCID, correspondence email, country, or author declarations. For double-blind review, suppress identifying byline in submission PDF.",
+  "funding": "This work received no external funding.",
+  "conflicts_of_interest": "The author declares no conflicts of interest.",
+  "declarations_confirmation": {
+    "source": "Direct user confirmation in conversation",
+    "date": "2026-12-08",
+    "public_repository_integration_authorised": true,
+    "scientific_approval_inferred": false,
+    "journal_submission_authorised": false
+  }
 }

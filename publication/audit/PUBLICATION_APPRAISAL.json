@@ -1,0 +1,35 @@
+{
+  "archive_sha256": "32e3aea2a2dd5c0386ab219341d08ab9959372490b87b2e982821d0f0a2129ef",
+  "artifact_id": 16226214621,
+  "candidate_judgements": 32,
+  "classification": "VERIFIED_AI_APPRAISAL_NOT_SCIENTIFIC_APPROVAL",
+  "construct_pass": 32,
+  "date": "2026-12-08",
+  "distinct_provider_receipts": 2,
+  "distinctness_pass": 32,
+  "execution_commit": "e51bf885376c8e5d4a46fe5b8b6bbdae8830f636",
+  "holdout_accessed": false,
+  "human_review": false,
+  "journal_submitted": false,
+  "limitations": [
+    "R01 and R14 both compare a stored grant version/epoch with the current version/epoch by equality.",
+    "R06, R13 and R16 use membership in an authorised set with renamed purposes, issuers or actions.",
+    "Ratings cite domain names as distinct mechanisms without establishing operational independence.",
+    "Shared snapshot/update scaffold and routine notes do not establish realistic information pressure.",
+    "These R01-R16 candidates are separate from the historical 16-case repaired casebook."
+  ],
+  "new_calls_by_this_audit": 0,
+  "original_report_matches_archive": true,
+  "packet_and_both_payload_hashes_verified": true,
+  "qualified_families": 0,
+  "report_sha256": "ad51e32ac5c8fddea6215bc2b15baead4283cf4a67161877529379eff1e42894",
+  "reported_cost_usd": "0.0555719",
+  "routes": [
+    "amazon-bedrock/global",
+    "deepinfra/fp4"
+  ],
+  "run_id": 48182357755,
+  "scientific_approval": false,
+  "valid_appraisals": 2,
+  "zip_crc_pass": true
+}

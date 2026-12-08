@@ -1,5 +1,19 @@
 # When Agent Memory Becomes Unsafe
 
+## Current publication package | 8 December 2026
+
+[Revised exploratory manuscript, PDF and reproducibility supplement](publication/README.md)
+are prepared for author and scientific review. Six result archives were recovered
+and replayed. The historical cycle-98 preflight made **zero inference calls**.
+A separately authorised later AI appraisal completed two calls (USD 0.0555719),
+with 32 PASS/PASS ratings but **zero qualified families**; the manuscript explains
+the overlapping predicates that limit those opinions. The original confirmatory programme and author
+major-revision decision remain open. See the [finite remaining items](publication/AUTHOR_REVIEW_AND_SUBMISSION.md).
+
+The study description below is the original instrument context, not a claim that
+its provisional design has been frozen or that any manuscript was submitted.
+
+
 **Constraint Preservation under Repeated Context Compaction**
 
 An independent research repository derived from Agentic Research Hub v0.5.0. It investigates evolving authorised constraints, real GPT recursive summarisation and subsequent synthetic workflow decisions. The article's scientific status is **PROTOCOL DRAFT / INSTRUMENT VALIDATION**, not a confirmed scientific finding or accepted publication.
@@ -37,4 +51,4 @@ Set `OPENAI_API_KEY` in **this repository's** GitHub Actions secrets; the source
 
 See `docs/SCIENTIFIC_DESIGN.md`, `docs/IMPLEMENTATION_PLAN.json`, `docs/STATUS.md` and `literature/SCREENING_CANDIDATES.md`. Source discovery is not the same as verified full text. The original hub's technical homologation results do not count as this article's observations.
 
-**Author:** Daniel Raaid. Institutional affiliation, corresponding address, ORCID and target journal remain unset, not invented.
+**Author:** Daniel Raaid. Independent Researcher (previously confirmed). Correspondence: daniel.e.raid@gmail.com. On 8 December 2026 the author confirmed no external funding and no conflicts of interest, and authorised public repository integration. ORCID and target journal remain unset; scientific approval and journal submission are separate.

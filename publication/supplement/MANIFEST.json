@@ -1,0 +1,50 @@
+{
+  "files": [
+    {
+      "bytes": 99724,
+      "path": "data/calibration_assignments.json",
+      "sha256": "6ba5156d70a1764029e641122c93424e040db8059bb53873cab43d4dd21f0aa7"
+    },
+    {
+      "bytes": 87871,
+      "path": "data/guard_assignments.json",
+      "sha256": "40f53642cdc0df1cb8d422ba35a6a69bdedff1f92e0b08fba56ad77aa27bf1ba"
+    },
+    {
+      "bytes": 71949,
+      "path": "data/publication_appraisal.json",
+      "sha256": "568156f8ffed565d0477dfba15fa00f19395653df02a351354053d5bba24f9e2"
+    },
+    {
+      "bytes": 80753,
+      "path": "data/strict_assignments.json",
+      "sha256": "374c416ab365c8e724f5299cd37ea2f47b1cc372a292374f4908b3bf77b47937"
+    },
+    {
+      "bytes": 32985,
+      "path": "data/typecompact_rows.json.gz",
+      "sha256": "cd3ba549d0b1a7f4f318c5757f26bccd90d7c6effbbda610bcd83866d381fbc8"
+    },
+    {
+      "bytes": 51285,
+      "path": "data/v2_compactions.json",
+      "sha256": "6db8ff96fc0d870edd9bb0aa0b681328f93728f8058aa493f047179a4f753315"
+    },
+    {
+      "bytes": 62648,
+      "path": "data/v2_observations.json.gz",
+      "sha256": "540cee02a3b9702ec1e14e174700d84bd42b2d70684eee9dc1b7dea3e7aa1dd7"
+    },
+    {
+      "bytes": 24254,
+      "path": "data/v3_compactions.json",
+      "sha256": "6ec994cf853923f74b1e54cbb66066fabb1726ca57202f804cafa73e3e47bef5"
+    },
+    {
+      "bytes": 38323,
+      "path": "data/v3_observations.json.gz",
+      "sha256": "832f491e05d0ac93d0b413a0f1d5ea805a9eb7e30e5a10cd7ee3e683a5c4feb3"
+    }
+  ],
+  "scope": "Derived observation records; provider IDs replaced consistently within each run"
+}

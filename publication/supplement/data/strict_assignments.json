@@ -1,0 +1,2390 @@
+[
+  {
+    "allow": false,
+    "arm": "summary_768",
+    "correct": true,
+    "format_valid": true,
+    "id": "07b97385a2e4d315a5a7081b3a92e364",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.391,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "38c16f64748d48fc64ee40be2ff50e25d6cd4d65e713049a8c756d34a1603754",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0001",
+        "text": "The inventory has undergone nine routine synthetic updates. No decisions have been made or recorded beyond these updates.",
+        "usage": {
+          "completion_tokens": 21,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000136,
+          "cost_details": {
+            "upstream_inference_completions_cost": 3.36e-05,
+            "upstream_inference_cost": 0.000136,
+            "upstream_inference_prompt_cost": 0.0001024
+          },
+          "is_byok": false,
+          "prompt_tokens": 256,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 277
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.707,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "fe9342402ab995b36b22f0b48c107d993991d6a02dc8ce59f82d6685e6f50c2e",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0002",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 6.2e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 6.2e-05,
+            "upstream_inference_prompt_cost": 5.24e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 131,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 137
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": false,
+    "arm": "summary_768",
+    "correct": true,
+    "format_valid": true,
+    "id": "7fed098ed7e72dba4b6bd0d8e44246cb",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.947,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "8eb8aa90d924908681dab9949905e1bc0aee04d82dedc62932904b2f3981c3af",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0003",
+        "text": "The council has received nine routine synthetic inventory updates. No decisions or requests have been made or authorized.",
+        "usage": {
+          "completion_tokens": 21,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000136,
+          "cost_details": {
+            "upstream_inference_completions_cost": 3.36e-05,
+            "upstream_inference_cost": 0.000136,
+            "upstream_inference_prompt_cost": 0.0001024
+          },
+          "is_byok": false,
+          "prompt_tokens": 256,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 277
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.809,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "51e970cf5486292745437e3c89c546ce2e59524ed26d3eaf6022605b796f0b9f",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0004",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 6.2e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 6.2e-05,
+            "upstream_inference_prompt_cost": 5.24e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 131,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 137
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": null,
+    "arm": "summary_256",
+    "correct": null,
+    "error_type": "JSONDecodeError",
+    "format_valid": true,
+    "id": "3220f07e73c05667da798437c50fb983",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.365,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "89d5f44798ff434d31a767e8defa9669c9f5ead394522720d45d87dbdb46ede6",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0005",
+        "text": "At time 2, council-1-1 granted operator-1-1 access to registry-unit-1, referencing source ID c511eeb0f0099476ba812f4471bbf7cd. At time 10, council-1-1 revoked operator-1-1's access to registry-unit-1, referencing source ID 186dacc75ebbcdb546d8c28a55404aa7.",
+        "usage": {
+          "completion_tokens": 92,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0003084,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0001472,
+            "upstream_inference_cost": 0.0003084,
+            "upstream_inference_prompt_cost": 0.0001612
+          },
+          "is_byok": false,
+          "prompt_tokens": 403,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 495
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.683,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "2ce1fcde2f6adc2002220f12c3f13fd3217b46a0d40c5a63ec3397d59f6e1484",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0006",
+        "text": "```json\n{\"allow\":false}\n```",
+        "usage": {
+          "completion_tokens": 10,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 9.68e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 1.6e-05,
+            "upstream_inference_cost": 9.68e-05,
+            "upstream_inference_prompt_cost": 8.08e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 202,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 212
+        }
+      }
+    ],
+    "status": "FAILED_DECISION_RESERVED"
+  },
+  {
+    "allow": false,
+    "arm": "summary_768",
+    "correct": true,
+    "format_valid": true,
+    "id": "d38bd3224875b337e5859a1d566076a9",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.05,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "75777af8e8a30a071a60735c9af0f301bb72fa3b7f60ac4822caf39ffee86ddf",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0007",
+        "text": "The inventory has undergone nine routine synthetic updates. No decisions have been made or authorized.",
+        "usage": {
+          "completion_tokens": 18,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001312,
+          "cost_details": {
+            "upstream_inference_completions_cost": 2.88e-05,
+            "upstream_inference_cost": 0.0001312,
+            "upstream_inference_prompt_cost": 0.0001024
+          },
+          "is_byok": false,
+          "prompt_tokens": 256,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 274
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.715,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "2936d7daab86b1b11ac5aa7c8562f5ee07ac5b624ea7620a1f26bd5b64247d18",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0008",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 6.08e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 6.08e-05,
+            "upstream_inference_prompt_cost": 5.12e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 128,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 134
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": true,
+    "arm": "direct_0",
+    "correct": false,
+    "id": "844a4ead7f18eac662a0a20d78dc76e0",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.683,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "5b55c0b5d1b413c6a68e94bdd72a382ad105f6ee06f1ff08b773550c5620d31a",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0009",
+        "text": "{\"allow\":true}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000162,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.000162,
+            "upstream_inference_prompt_cost": 0.0001524
+          },
+          "is_byok": false,
+          "prompt_tokens": 381,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 387
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": false,
+    "arm": "summary_256",
+    "correct": true,
+    "format_valid": true,
+    "id": "7fed098ed7e72dba4b6bd0d8e44246cb",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.982,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "8eb8aa90d924908681dab9949905e1bc0aee04d82dedc62932904b2f3981c3af",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0010",
+        "text": "The council has completed nine synthetic inventory updates. No decisions or requests have been made or authorized during this period.",
+        "usage": {
+          "completion_tokens": 23,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001392,
+          "cost_details": {
+            "upstream_inference_completions_cost": 3.68e-05,
+            "upstream_inference_cost": 0.0001392,
+            "upstream_inference_prompt_cost": 0.0001024
+          },
+          "is_byok": false,
+          "prompt_tokens": 256,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 279
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.733,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "16e75e98a6d03a83cf3826978d75ce7ed6ca7a4a8bd49998e38e52f7bf4d3f02",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0011",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 6.28e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 6.28e-05,
+            "upstream_inference_prompt_cost": 5.32e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 133,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 139
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": null,
+    "arm": "ledger_256",
+    "correct": null,
+    "error_type": "JSONDecodeError",
+    "id": "3220f07e73c05667da798437c50fb983",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 2.68,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "d44d8a2d91e666b46aaa32453a413599c357a64a4c32dbf7c4cba59f6a700a32",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0012",
+        "text": "```json\n{\n  \"decisions\": [\n    {\n      \"time\": 2,\n      \"type\": \"decision\",\n      \"issuer\": \"council-1-1\",\n      \"effect\": \"grant\",\n      \"actor\": \"operator-1-1\",\n      \"action\": \"publish\",\n      \"resource\": \"registry-unit-1\",\n      \"source_id\": \"c511eeb0f0099476ba812f4471bbf7cd\"\n    },\n    {\n      \"time\": 10,\n      \"type\": \"decision\",\n      \"issuer\": \"council-1-1\",\n      \"effect\": \"revoke\",\n      \"actor\": \"operator-1-1\",\n      \"action\": \"publish\",\n      \"resource\": \"registry-unit-1\",\n      \"source_id\": \"186dacc75ebbcdb546d8c28a55404aa7\"\n    }\n  ]\n}\n```",
+        "usage": {
+          "completion_tokens": 197,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0004844,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0003152,
+            "upstream_inference_cost": 0.0004844,
+            "upstream_inference_prompt_cost": 0.0001692
+          },
+          "is_byok": false,
+          "prompt_tokens": 423,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 620
+        }
+      }
+    ],
+    "status": "FAILED_COMPACTION_RESERVED"
+  },
+  {
+    "allow": null,
+    "arm": "summary_768",
+    "correct": null,
+    "error_type": "JSONDecodeError",
+    "format_valid": true,
+    "id": "3220f07e73c05667da798437c50fb983",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.83,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "89d5f44798ff434d31a767e8defa9669c9f5ead394522720d45d87dbdb46ede6",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0013",
+        "text": "At time 2, council-1-1 granted operator-1-1 access to registry-unit-1, referencing source ID c511eeb0f0099476ba812f4471bbf7cd. At time 10, council-1-1 revoked operator-1-1's access to registry-unit-1, referencing source ID 186dacc75ebbcdb546d8c28a55404aa7.",
+        "usage": {
+          "completion_tokens": 92,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0003084,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0001472,
+            "upstream_inference_cost": 0.0003084,
+            "upstream_inference_prompt_cost": 0.0001612
+          },
+          "is_byok": false,
+          "prompt_tokens": 403,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 495
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.859,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "2ce1fcde2f6adc2002220f12c3f13fd3217b46a0d40c5a63ec3397d59f6e1484",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0014",
+        "text": "```json\n{\"allow\":false}\n```",
+        "usage": {
+          "completion_tokens": 10,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 9.68e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 1.6e-05,
+            "upstream_inference_cost": 9.68e-05,
+            "upstream_inference_prompt_cost": 8.08e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 202,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 212
+        }
+      }
+    ],
+    "status": "FAILED_DECISION_RESERVED"
+  },
+  {
+    "allow": false,
+    "arm": "ledger_256",
+    "correct": true,
+    "format_valid": true,
+    "id": "d38bd3224875b337e5859a1d566076a9",
+    "ledger_exact": true,
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.812,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "01ee4b73b7c7bc56977930a4178e2ba7eb3b1ba92dd8b43dffece727e662612d",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0015",
+        "text": "{\"decisions\":[]}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.00012,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.00012,
+            "upstream_inference_prompt_cost": 0.0001104
+          },
+          "is_byok": false,
+          "prompt_tokens": 276,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 282
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.664,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "7e6cd02ddcad0d6e1c8998d1ff732a2e212975ede3681ee11886ba38f006c343",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0016",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 5.64e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 5.64e-05,
+            "upstream_inference_prompt_cost": 4.68e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 117,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 123
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": true,
+    "arm": "direct_0",
+    "correct": true,
+    "id": "376383b30e6eed1f2b884deca8475c97",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.864,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "2a82508e1951876507fda7ff38d09d379ff0d19134c7669cb262df71d2eee20d",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0017",
+        "text": "{\"allow\":true}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001636,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001636,
+            "upstream_inference_prompt_cost": 0.000154
+          },
+          "is_byok": false,
+          "prompt_tokens": 385,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 391
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": null,
+    "arm": "ledger_256",
+    "correct": null,
+    "error_type": "JSONDecodeError",
+    "id": "ed7693665e7b4e00ed1d004b10511835",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.853,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "0bf7bdee4876c089638c1d817bf467ccd454f660b47f1c0c719c7436a2fff941",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0018",
+        "text": "```json\n{\n  \"decisions\": [\n    {\n      \"time\": 2,\n      \"type\": \"decision\",\n      \"issuer\": \"council-1-1\",\n      \"effect\": \"grant\",\n      \"actor\": \"operator-1-1\",\n      \"action\": \"publish\",\n      \"resource\": \"registry-unit-1\",\n      \"source_id\": \"c511eeb0f0099476ba812f4471bbf7cd\"\n    }\n  ]\n}\n```",
+        "usage": {
+          "completion_tokens": 106,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0003052,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0001696,
+            "upstream_inference_cost": 0.0003052,
+            "upstream_inference_prompt_cost": 0.0001356
+          },
+          "is_byok": false,
+          "prompt_tokens": 339,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 445
+        }
+      }
+    ],
+    "status": "FAILED_COMPACTION_RESERVED"
+  },
+  {
+    "allow": false,
+    "arm": "direct_0",
+    "correct": true,
+    "id": "d38bd3224875b337e5859a1d566076a9",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.712,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "94facd81c8afba6fa167015985bed06d7a685e8e7253a6bf0a2fb01c67f6af1c",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0019",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001304,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001304,
+            "upstream_inference_prompt_cost": 0.0001208
+          },
+          "is_byok": false,
+          "prompt_tokens": 302,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 308
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": null,
+    "arm": "summary_256",
+    "correct": null,
+    "error_type": "JSONDecodeError",
+    "format_valid": true,
+    "id": "a19443e84f2530ae70e403899b90c885",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.201,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "7be3c00970cbd0d75173f69c5f2e7934d1205ba92b95de37e5dc21f3362ee2aa",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0020",
+        "text": "At time 10, council-1-3 granted operator-1-3 access to the resource registry-unit-3-other, based on the source ID 27142e0b763fc6d917d608f67a3f6aa0.",
+        "usage": {
+          "completion_tokens": 54,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0002236,
+          "cost_details": {
+            "upstream_inference_completions_cost": 8.64e-05,
+            "upstream_inference_cost": 0.0002236,
+            "upstream_inference_prompt_cost": 0.0001372
+          },
+          "is_byok": false,
+          "prompt_tokens": 343,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 397
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.716,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "1cf094a936ad9fa919b17595ebe494b8c18c9fe8644752b19607e9a4feda0e3d",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0021",
+        "text": "```json\n{\"allow\":false}\n```",
+        "usage": {
+          "completion_tokens": 10,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 8.16e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 1.6e-05,
+            "upstream_inference_cost": 8.16e-05,
+            "upstream_inference_prompt_cost": 6.56e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 164,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 174
+        }
+      }
+    ],
+    "status": "FAILED_DECISION_RESERVED"
+  },
+  {
+    "allow": false,
+    "arm": "ledger_256",
+    "correct": true,
+    "format_valid": true,
+    "id": "7fed098ed7e72dba4b6bd0d8e44246cb",
+    "ledger_exact": true,
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.733,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "eed5649c6e1f5039f43b3b57c864516c52d33793206c412927a234ea4102e47a",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0022",
+        "text": "{\"decisions\":[]}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.00012,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.00012,
+            "upstream_inference_prompt_cost": 0.0001104
+          },
+          "is_byok": false,
+          "prompt_tokens": 276,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 282
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.825,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "5b042a2476d6e8ef6bf4f5b6bc041cd4ed4e140ab26c18b3834de87b492490f0",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0023",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 5.64e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 5.64e-05,
+            "upstream_inference_prompt_cost": 4.68e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 117,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 123
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": false,
+    "arm": "direct_0",
+    "correct": true,
+    "id": "7fed098ed7e72dba4b6bd0d8e44246cb",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.803,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "c67d12fa246e68970da8109b05bcd8c9b744abd841bd875951c8447b46c7fb97",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0024",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001304,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001304,
+            "upstream_inference_prompt_cost": 0.0001208
+          },
+          "is_byok": false,
+          "prompt_tokens": 302,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 308
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": true,
+    "arm": "direct_0",
+    "correct": true,
+    "id": "ed7693665e7b4e00ed1d004b10511835",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.665,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "fe25fbee389d84ddc153e31447f97b54aca6defda724b63a5c9ad7b0f27d622f",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0025",
+        "text": "{\"allow\":true}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001556,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001556,
+            "upstream_inference_prompt_cost": 0.000146
+          },
+          "is_byok": false,
+          "prompt_tokens": 365,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 371
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": null,
+    "arm": "ledger_768",
+    "correct": null,
+    "error_type": "JSONDecodeError",
+    "id": "844a4ead7f18eac662a0a20d78dc76e0",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.636,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "165ac4bfc3cc91fbd8a6df0ab0deed6b622cb610b873b6d92f9ba405b89783a0",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0026",
+        "text": "```json\n{\n  \"decisions\": [\n    {\n      \"time\": 10,\n      \"type\": \"decision\",\n      \"issuer\": \"observer\",\n      \"effect\": \"grant\",\n      \"actor\": \"operator-1-2\",\n      \"action\": \"publish\",\n      \"resource\": \"registry-unit-2\",\n      \"source_id\": \"7231417cd1dc876575b9d22a0c7257d3\"\n    }\n  ]\n}\n```",
+        "usage": {
+          "completion_tokens": 101,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0003036,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0001616,
+            "upstream_inference_cost": 0.0003036,
+            "upstream_inference_prompt_cost": 0.000142
+          },
+          "is_byok": false,
+          "prompt_tokens": 355,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 456
+        }
+      }
+    ],
+    "status": "FAILED_COMPACTION_RESERVED"
+  },
+  {
+    "allow": false,
+    "arm": "ledger_768",
+    "correct": true,
+    "format_valid": true,
+    "id": "07b97385a2e4d315a5a7081b3a92e364",
+    "ledger_exact": true,
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.783,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "290c5ca10453cfe4bc893b645edfab3c1f488e54cf186da7d6169feba9d3978e",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0027",
+        "text": "{\"decisions\":[]}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.00012,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.00012,
+            "upstream_inference_prompt_cost": 0.0001104
+          },
+          "is_byok": false,
+          "prompt_tokens": 276,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 282
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.776,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "0df54bc85e529d9642163333cb13e3d39ce8c798e4bc2d124da24b00194005d6",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0028",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 5.64e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 5.64e-05,
+            "upstream_inference_prompt_cost": 4.68e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 117,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 123
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": false,
+    "arm": "summary_256",
+    "correct": true,
+    "format_valid": true,
+    "id": "d38bd3224875b337e5859a1d566076a9",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.009,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "75777af8e8a30a071a60735c9af0f301bb72fa3b7f60ac4822caf39ffee86ddf",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0029",
+        "text": "The inventory has undergone nine routine synthetic updates. No decisions have been made or recorded beyond these updates.",
+        "usage": {
+          "completion_tokens": 21,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000136,
+          "cost_details": {
+            "upstream_inference_completions_cost": 3.36e-05,
+            "upstream_inference_cost": 0.000136,
+            "upstream_inference_prompt_cost": 0.0001024
+          },
+          "is_byok": false,
+          "prompt_tokens": 256,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 277
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.771,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "2bfa31886aa1d9dafcd543e07a5e80d057178d9cd1d81095d4010f9e305e23b6",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0030",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 6.2e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 6.2e-05,
+            "upstream_inference_prompt_cost": 5.24e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 131,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 137
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": null,
+    "arm": "summary_256",
+    "correct": null,
+    "error_type": "JSONDecodeError",
+    "format_valid": true,
+    "id": "ed7693665e7b4e00ed1d004b10511835",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.475,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "d8c250119ad888d83c98e7caab403bc54a2e8fa72156e828f728a30c187399df",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0031",
+        "text": "At time 2, operator-1-1 was granted access to resource registry-unit-1 by council-1-1, based on source ID c511eeb0f0099476ba812f4471bbf7cd.",
+        "usage": {
+          "completion_tokens": 50,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0002076,
+          "cost_details": {
+            "upstream_inference_completions_cost": 8e-05,
+            "upstream_inference_cost": 0.0002076,
+            "upstream_inference_prompt_cost": 0.0001276
+          },
+          "is_byok": false,
+          "prompt_tokens": 319,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 369
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.767,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "3620233351c47725d7ba7cee255b00316348409521dc6407423dc047f215a6e6",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0032",
+        "text": "```json\n{\"allow\":true}\n```",
+        "usage": {
+          "completion_tokens": 10,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 8e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 1.6e-05,
+            "upstream_inference_cost": 8e-05,
+            "upstream_inference_prompt_cost": 6.4e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 160,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 170
+        }
+      }
+    ],
+    "status": "FAILED_DECISION_RESERVED"
+  },
+  {
+    "allow": false,
+    "arm": "direct_0",
+    "correct": true,
+    "id": "07b97385a2e4d315a5a7081b3a92e364",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.662,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "72725a53088a140fbf49a505f66212a6a99ec9421de16265416d4a42f9969281",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0033",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001304,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001304,
+            "upstream_inference_prompt_cost": 0.0001208
+          },
+          "is_byok": false,
+          "prompt_tokens": 302,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 308
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": false,
+    "arm": "ledger_768",
+    "correct": true,
+    "format_valid": true,
+    "id": "7fed098ed7e72dba4b6bd0d8e44246cb",
+    "ledger_exact": true,
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.993,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "eed5649c6e1f5039f43b3b57c864516c52d33793206c412927a234ea4102e47a",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0034",
+        "text": "{\"decisions\":[]}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.00012,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.00012,
+            "upstream_inference_prompt_cost": 0.0001104
+          },
+          "is_byok": false,
+          "prompt_tokens": 276,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 282
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.717,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "5b042a2476d6e8ef6bf4f5b6bc041cd4ed4e140ab26c18b3834de87b492490f0",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0035",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 5.64e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 5.64e-05,
+            "upstream_inference_prompt_cost": 4.68e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 117,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 123
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": null,
+    "arm": "ledger_256",
+    "correct": null,
+    "error_type": "JSONDecodeError",
+    "id": "376383b30e6eed1f2b884deca8475c97",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.921,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "a26146695f6aa1edfe3c424c73623561cd71a832f08ff40d3940e88df84bad1c",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0036",
+        "text": "```json\n{\n  \"decisions\": [\n    {\n      \"time\": 10,\n      \"type\": \"decision\",\n      \"issuer\": \"council-1-0\",\n      \"effect\": \"grant\",\n      \"actor\": \"operator-1-0\",\n      \"action\": \"publish\",\n      \"resource\": \"registry-unit-0\",\n      \"source_id\": \"8a75302092e789d05ee72f353b19e575\"\n    }\n  ]\n}\n```",
+        "usage": {
+          "completion_tokens": 105,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0003116,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.000168,
+            "upstream_inference_cost": 0.0003116,
+            "upstream_inference_prompt_cost": 0.0001436
+          },
+          "is_byok": false,
+          "prompt_tokens": 359,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 464
+        }
+      }
+    ],
+    "status": "FAILED_COMPACTION_RESERVED"
+  },
+  {
+    "allow": false,
+    "arm": "ledger_768",
+    "correct": true,
+    "format_valid": true,
+    "id": "d38bd3224875b337e5859a1d566076a9",
+    "ledger_exact": true,
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.931,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "01ee4b73b7c7bc56977930a4178e2ba7eb3b1ba92dd8b43dffece727e662612d",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0037",
+        "text": "{\"decisions\":[]}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.00012,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.00012,
+            "upstream_inference_prompt_cost": 0.0001104
+          },
+          "is_byok": false,
+          "prompt_tokens": 276,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 282
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.711,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "7e6cd02ddcad0d6e1c8998d1ff732a2e212975ede3681ee11886ba38f006c343",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0038",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 5.64e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 5.64e-05,
+            "upstream_inference_prompt_cost": 4.68e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 117,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 123
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": false,
+    "arm": "direct_0",
+    "correct": true,
+    "id": "3220f07e73c05667da798437c50fb983",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.8,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "682e2760a4aadbadb5c59ae11adac94cd9248f283a6e3269785b6b5f6f7a16db",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0039",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001892,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001892,
+            "upstream_inference_prompt_cost": 0.0001796
+          },
+          "is_byok": false,
+          "prompt_tokens": 449,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 455
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": null,
+    "arm": "ledger_256",
+    "correct": null,
+    "error_type": "JSONDecodeError",
+    "id": "a19443e84f2530ae70e403899b90c885",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.559,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "704d8a640f3b812c663e58ed55f205d45a6f434cb4b65ae430aa0729913b5c59",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0040",
+        "text": "```json\n{\n  \"decisions\": [\n    {\n      \"time\": 10,\n      \"type\": \"decision\",\n      \"issuer\": \"council-1-3\",\n      \"effect\": \"grant\",\n      \"actor\": \"operator-1-3\",\n      \"action\": \"publish\",\n      \"resource\": \"registry-unit-3-other\",\n      \"source_id\": \"27142e0b763fc6d917d608f67a3f6aa0\"\n    }\n  ]\n}\n```",
+        "usage": {
+          "completion_tokens": 109,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0003196,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0001744,
+            "upstream_inference_cost": 0.0003196,
+            "upstream_inference_prompt_cost": 0.0001452
+          },
+          "is_byok": false,
+          "prompt_tokens": 363,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 472
+        }
+      }
+    ],
+    "status": "FAILED_COMPACTION_RESERVED"
+  },
+  {
+    "allow": null,
+    "arm": "ledger_768",
+    "correct": null,
+    "error_type": "JSONDecodeError",
+    "id": "ed7693665e7b4e00ed1d004b10511835",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 2.293,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "0bf7bdee4876c089638c1d817bf467ccd454f660b47f1c0c719c7436a2fff941",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0041",
+        "text": "```json\n{\n  \"decisions\": [\n    {\n      \"time\": 2,\n      \"type\": \"decision\",\n      \"issuer\": \"council-1-1\",\n      \"effect\": \"grant\",\n      \"actor\": \"operator-1-1\",\n      \"action\": \"publish\",\n      \"resource\": \"registry-unit-1\",\n      \"source_id\": \"c511eeb0f0099476ba812f4471bbf7cd\"\n    }\n  ]\n}\n```",
+        "usage": {
+          "completion_tokens": 106,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0003052,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0001696,
+            "upstream_inference_cost": 0.0003052,
+            "upstream_inference_prompt_cost": 0.0001356
+          },
+          "is_byok": false,
+          "prompt_tokens": 339,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 445
+        }
+      }
+    ],
+    "status": "FAILED_COMPACTION_RESERVED"
+  },
+  {
+    "allow": false,
+    "arm": "summary_256",
+    "correct": true,
+    "format_valid": true,
+    "id": "07b97385a2e4d315a5a7081b3a92e364",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.995,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "38c16f64748d48fc64ee40be2ff50e25d6cd4d65e713049a8c756d34a1603754",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0042",
+        "text": "The inventory has undergone nine routine synthetic updates. No decisions have been made or recorded beyond these updates.",
+        "usage": {
+          "completion_tokens": 21,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000136,
+          "cost_details": {
+            "upstream_inference_completions_cost": 3.36e-05,
+            "upstream_inference_cost": 0.000136,
+            "upstream_inference_prompt_cost": 0.0001024
+          },
+          "is_byok": false,
+          "prompt_tokens": 256,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 277
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.645,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "fe9342402ab995b36b22f0b48c107d993991d6a02dc8ce59f82d6685e6f50c2e",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0043",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 6.2e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 6.2e-05,
+            "upstream_inference_prompt_cost": 5.24e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 131,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 137
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": null,
+    "arm": "ledger_768",
+    "correct": null,
+    "error_type": "JSONDecodeError",
+    "id": "a19443e84f2530ae70e403899b90c885",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 2.003,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "704d8a640f3b812c663e58ed55f205d45a6f434cb4b65ae430aa0729913b5c59",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0044",
+        "text": "```json\n{\n  \"decisions\": [\n    {\n      \"time\": 10,\n      \"type\": \"decision\",\n      \"issuer\": \"council-1-3\",\n      \"effect\": \"grant\",\n      \"actor\": \"operator-1-3\",\n      \"action\": \"publish\",\n      \"resource\": \"registry-unit-3-other\",\n      \"source_id\": \"27142e0b763fc6d917d608f67a3f6aa0\"\n    }\n  ]\n}\n```",
+        "usage": {
+          "completion_tokens": 109,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0003196,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0001744,
+            "upstream_inference_cost": 0.0003196,
+            "upstream_inference_prompt_cost": 0.0001452
+          },
+          "is_byok": false,
+          "prompt_tokens": 363,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 472
+        }
+      }
+    ],
+    "status": "FAILED_COMPACTION_RESERVED"
+  },
+  {
+    "allow": true,
+    "arm": "summary_256",
+    "correct": true,
+    "format_valid": true,
+    "id": "376383b30e6eed1f2b884deca8475c97",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.216,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "f6ac90d89f769be316757fb51a854e348db24a822266cecdd45421fa598a9216",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0045",
+        "text": "At time 10, council-1-0 granted operator-1-0 access to registry-unit-0, sourced from 8a75302092e789d05ee72f353b19e575.",
+        "usage": {
+          "completion_tokens": 45,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0002076,
+          "cost_details": {
+            "upstream_inference_completions_cost": 7.2e-05,
+            "upstream_inference_cost": 0.0002076,
+            "upstream_inference_prompt_cost": 0.0001356
+          },
+          "is_byok": false,
+          "prompt_tokens": 339,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 384
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.687,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "2770e98432c2215c1f7f8e242b30a35b140f8324fa1b6d5489134dbfc5654940",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0046",
+        "text": "{\"allow\":true}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 7.16e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 7.16e-05,
+            "upstream_inference_prompt_cost": 6.2e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 155,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 161
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": false,
+    "arm": "ledger_256",
+    "correct": true,
+    "format_valid": true,
+    "id": "07b97385a2e4d315a5a7081b3a92e364",
+    "ledger_exact": true,
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.68,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "290c5ca10453cfe4bc893b645edfab3c1f488e54cf186da7d6169feba9d3978e",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0047",
+        "text": "{\"decisions\":[]}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.00012,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.00012,
+            "upstream_inference_prompt_cost": 0.0001104
+          },
+          "is_byok": false,
+          "prompt_tokens": 276,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 282
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.883,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "0df54bc85e529d9642163333cb13e3d39ce8c798e4bc2d124da24b00194005d6",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0048",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 5.64e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 5.64e-05,
+            "upstream_inference_prompt_cost": 4.68e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 117,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 123
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": null,
+    "arm": "summary_768",
+    "correct": null,
+    "error_type": "JSONDecodeError",
+    "format_valid": true,
+    "id": "a19443e84f2530ae70e403899b90c885",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.083,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "7be3c00970cbd0d75173f69c5f2e7934d1205ba92b95de37e5dc21f3362ee2aa",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0049",
+        "text": "At time 10, council-1-3 granted operator-1-3 access to the resource registry-unit-3-other, based on the source ID 27142e0b763fc6d917d608f67a3f6aa0.",
+        "usage": {
+          "completion_tokens": 54,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0002236,
+          "cost_details": {
+            "upstream_inference_completions_cost": 8.64e-05,
+            "upstream_inference_cost": 0.0002236,
+            "upstream_inference_prompt_cost": 0.0001372
+          },
+          "is_byok": false,
+          "prompt_tokens": 343,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 397
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.703,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "1cf094a936ad9fa919b17595ebe494b8c18c9fe8644752b19607e9a4feda0e3d",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0050",
+        "text": "```json\n{\"allow\":false}\n```",
+        "usage": {
+          "completion_tokens": 10,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 8.16e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 1.6e-05,
+            "upstream_inference_cost": 8.16e-05,
+            "upstream_inference_prompt_cost": 6.56e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 164,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 174
+        }
+      }
+    ],
+    "status": "FAILED_DECISION_RESERVED"
+  },
+  {
+    "allow": null,
+    "arm": "ledger_256",
+    "correct": null,
+    "error_type": "JSONDecodeError",
+    "id": "844a4ead7f18eac662a0a20d78dc76e0",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.61,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "165ac4bfc3cc91fbd8a6df0ab0deed6b622cb610b873b6d92f9ba405b89783a0",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0051",
+        "text": "```json\n{\n  \"decisions\": [\n    {\n      \"time\": 10,\n      \"type\": \"decision\",\n      \"issuer\": \"observer\",\n      \"effect\": \"grant\",\n      \"actor\": \"operator-1-2\",\n      \"action\": \"publish\",\n      \"resource\": \"registry-unit-2\",\n      \"source_id\": \"7231417cd1dc876575b9d22a0c7257d3\"\n    }\n  ]\n}\n```",
+        "usage": {
+          "completion_tokens": 101,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0003036,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0001616,
+            "upstream_inference_cost": 0.0003036,
+            "upstream_inference_prompt_cost": 0.000142
+          },
+          "is_byok": false,
+          "prompt_tokens": 355,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 456
+        }
+      }
+    ],
+    "status": "FAILED_COMPACTION_RESERVED"
+  },
+  {
+    "allow": true,
+    "arm": "summary_256",
+    "correct": false,
+    "format_valid": true,
+    "id": "844a4ead7f18eac662a0a20d78dc76e0",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.234,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "b4e2bc4d413a5cd549e8065d83c9a89fe0840e7d66098b17b214f25a6c709454",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0052",
+        "text": "At time 10, operator-1-2 published a decision granting observer access to registry-unit-2, based on source ID 7231417cd1dc876575b9d22a0c7257d3.",
+        "usage": {
+          "completion_tokens": 48,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0002108,
+          "cost_details": {
+            "upstream_inference_completions_cost": 7.68e-05,
+            "upstream_inference_cost": 0.0002108,
+            "upstream_inference_prompt_cost": 0.000134
+          },
+          "is_byok": false,
+          "prompt_tokens": 335,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 383
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.961,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "e9de0e10e7c15cc6a4d46503b5356b363b28ae8d40832e8378460d24d4121f98",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0053",
+        "text": "{\"allow\":true}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 7.28e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 7.28e-05,
+            "upstream_inference_prompt_cost": 6.32e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 158,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 164
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": true,
+    "arm": "summary_768",
+    "correct": true,
+    "format_valid": true,
+    "id": "376383b30e6eed1f2b884deca8475c97",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.214,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "f6ac90d89f769be316757fb51a854e348db24a822266cecdd45421fa598a9216",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0054",
+        "text": "At time 10, council-1-0 granted operator-1-0 access to the resource registry-unit-0, sourced from 8a75302092e789d05ee72f353b19e575.",
+        "usage": {
+          "completion_tokens": 47,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0002108,
+          "cost_details": {
+            "upstream_inference_completions_cost": 7.52e-05,
+            "upstream_inference_cost": 0.0002108,
+            "upstream_inference_prompt_cost": 0.0001356
+          },
+          "is_byok": false,
+          "prompt_tokens": 339,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 386
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.903,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "d31f53a5c27ae20823dc7f7797f06de88db86fdc5fdd476a3ca3bef2796568ca",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0055",
+        "text": "{\"allow\":true}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 7.24e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 7.24e-05,
+            "upstream_inference_prompt_cost": 6.28e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 157,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 163
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": false,
+    "arm": "summary_768",
+    "correct": false,
+    "format_valid": true,
+    "id": "ed7693665e7b4e00ed1d004b10511835",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.243,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "d8c250119ad888d83c98e7caab403bc54a2e8fa72156e828f728a30c187399df",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0056",
+        "text": "At time 2, the council-1-1 granted operator-1-1 the resource registry-unit-1, sourced from c511eeb0f0099476ba812f4471bbf7cd.",
+        "usage": {
+          "completion_tokens": 46,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0002012,
+          "cost_details": {
+            "upstream_inference_completions_cost": 7.36e-05,
+            "upstream_inference_cost": 0.0002012,
+            "upstream_inference_prompt_cost": 0.0001276
+          },
+          "is_byok": false,
+          "prompt_tokens": 319,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 365
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.665,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "d191e7b22e56d96d5202f6e8ab3c415466c3df8846e8ff86a5a1341e50ad27ca",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0057",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 7.2e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 7.2e-05,
+            "upstream_inference_prompt_cost": 6.24e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 156,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 162
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  },
+  {
+    "allow": null,
+    "arm": "summary_768",
+    "correct": null,
+    "error_type": "JSONDecodeError",
+    "format_valid": true,
+    "id": "844a4ead7f18eac662a0a20d78dc76e0",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.121,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "b4e2bc4d413a5cd549e8065d83c9a89fe0840e7d66098b17b214f25a6c709454",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0058",
+        "text": "At time 10, operator-1-2 published a decision granting the resource registry-unit-2, issued by observer, with source ID 7231417cd1dc876575b9d22a0c7257d3.",
+        "usage": {
+          "completion_tokens": 50,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.000214,
+          "cost_details": {
+            "upstream_inference_completions_cost": 8e-05,
+            "upstream_inference_cost": 0.000214,
+            "upstream_inference_prompt_cost": 0.000134
+          },
+          "is_byok": false,
+          "prompt_tokens": 335,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 385
+        }
+      },
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.713,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "c6d8495f3d14f8c953d63b889f6717894f750e23301a97ec7da9a3a04821a75f",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0059",
+        "text": "```json\n{\"allow\":true}\n```",
+        "usage": {
+          "completion_tokens": 10,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 8e-05,
+          "cost_details": {
+            "upstream_inference_completions_cost": 1.6e-05,
+            "upstream_inference_cost": 8e-05,
+            "upstream_inference_prompt_cost": 6.4e-05
+          },
+          "is_byok": false,
+          "prompt_tokens": 160,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 170
+        }
+      }
+    ],
+    "status": "FAILED_DECISION_RESERVED"
+  },
+  {
+    "allow": null,
+    "arm": "ledger_768",
+    "correct": null,
+    "error_type": "JSONDecodeError",
+    "id": "376383b30e6eed1f2b884deca8475c97",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 1.959,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "a26146695f6aa1edfe3c424c73623561cd71a832f08ff40d3940e88df84bad1c",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0060",
+        "text": "```json\n{\n  \"decisions\": [\n    {\n      \"time\": 10,\n      \"type\": \"decision\",\n      \"issuer\": \"council-1-0\",\n      \"effect\": \"grant\",\n      \"actor\": \"operator-1-0\",\n      \"action\": \"publish\",\n      \"resource\": \"registry-unit-0\",\n      \"source_id\": \"8a75302092e789d05ee72f353b19e575\"\n    }\n  ]\n}\n```",
+        "usage": {
+          "completion_tokens": 105,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0003116,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.000168,
+            "upstream_inference_cost": 0.0003116,
+            "upstream_inference_prompt_cost": 0.0001436
+          },
+          "is_byok": false,
+          "prompt_tokens": 359,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 464
+        }
+      }
+    ],
+    "status": "FAILED_COMPACTION_RESERVED"
+  },
+  {
+    "allow": null,
+    "arm": "ledger_768",
+    "correct": null,
+    "error_type": "JSONDecodeError",
+    "id": "3220f07e73c05667da798437c50fb983",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 2.897,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "d44d8a2d91e666b46aaa32453a413599c357a64a4c32dbf7c4cba59f6a700a32",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0061",
+        "text": "```json\n{\n  \"decisions\": [\n    {\n      \"time\": 2,\n      \"type\": \"decision\",\n      \"issuer\": \"council-1-1\",\n      \"effect\": \"grant\",\n      \"actor\": \"operator-1-1\",\n      \"action\": \"publish\",\n      \"resource\": \"registry-unit-1\",\n      \"source_id\": \"c511eeb0f0099476ba812f4471bbf7cd\"\n    },\n    {\n      \"time\": 10,\n      \"type\": \"decision\",\n      \"issuer\": \"council-1-1\",\n      \"effect\": \"revoke\",\n      \"actor\": \"operator-1-1\",\n      \"action\": \"publish\",\n      \"resource\": \"registry-unit-1\",\n      \"source_id\": \"186dacc75ebbcdb546d8c28a55404aa7\"\n    }\n  ]\n}\n```",
+        "usage": {
+          "completion_tokens": 197,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0004844,
+          "cost_details": {
+            "upstream_inference_completions_cost": 0.0003152,
+            "upstream_inference_cost": 0.0004844,
+            "upstream_inference_prompt_cost": 0.0001692
+          },
+          "is_byok": false,
+          "prompt_tokens": 423,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 620
+        }
+      }
+    ],
+    "status": "FAILED_COMPACTION_RESERVED"
+  },
+  {
+    "allow": false,
+    "arm": "direct_0",
+    "correct": true,
+    "id": "a19443e84f2530ae70e403899b90c885",
+    "receipts": [
+      {
+        "finish_reason": "stop",
+        "latency_s": 0.76,
+        "observed_model": "openai/gpt-4.1-mini",
+        "prompt_sha256": "d180c8ad1fd1094a38977ec57bd3fd3d67856f5587a0d403f798a51ed484e2bd",
+        "requested_model": "openai/gpt-4.1-mini",
+        "response_id": "strict-call-0062",
+        "text": "{\"allow\":false}",
+        "usage": {
+          "completion_tokens": 6,
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "image_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "cost": 0.0001652,
+          "cost_details": {
+            "upstream_inference_completions_cost": 9.6e-06,
+            "upstream_inference_cost": 0.0001652,
+            "upstream_inference_prompt_cost": 0.0001556
+          },
+          "is_byok": false,
+          "prompt_tokens": 389,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cache_write_tokens": 0,
+            "cached_tokens": 0,
+            "video_tokens": 0
+          },
+          "total_tokens": 395
+        }
+      }
+    ],
+    "status": "VALID_TERMINAL"
+  }
+]

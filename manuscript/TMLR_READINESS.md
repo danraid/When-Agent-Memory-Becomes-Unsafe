@@ -1,3 +1,18 @@
+# Current preparation addendum | 8 December 2026
+
+The [revised package](../publication/README.md) now includes the official TMLR
+style, an anonymous author-review proof in preprint mode, first-page AI disclosure,
+primary-source reference checks, recovered result archives and an offline
+identifier-screened supplement. A specific venue has not been selected and no
+submission is authorised. The checklist below is historical; its named v3 draft
+and bibliography count no longer identify the current editorial candidate.
+
+See [the exact remaining items](../publication/AUTHOR_REVIEW_AND_SUBMISSION.md).
+The original scientific/confirmatory gates are unchanged. Before an actual TMLR
+submission, use the anonymous submission style option and approve its exact PDF.
+
+---
+
 # TMLR pre-submission checklist for WAMBU-001
 
 **NOT READY FOR SUBMISSION.** This checklist supports preparation but cannot replace official TMLR instructions or a scientific review.

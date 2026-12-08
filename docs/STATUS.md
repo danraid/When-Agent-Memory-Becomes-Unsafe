@@ -1,3 +1,48 @@
+# Current publication preparation | 8 December 2026
+
+**Exploratory author-review package prepared; original scientific programme incomplete;
+no external submission.** Current source inspected: `38b1b289442c9486b36d12b51fe1187889b45590`.
+
+The [current package](../publication/README.md) preserves original archives,
+recomputes the early-pilot tables, re-tabulates later development outcomes without
+pooling and includes an identifier-screened offline supplement. All eight original
+archive hashes/CRCs (including the completed appraisal) and nine historical internal
+content hashes passed. The existing
+repository suite passed 191 tests. These are engineering and numerical checks.
+
+The actual cycle-98 receipt archive from run `47959133725` reports
+`TWO_FIXED_ZDR_ROUTES_NOT_AVAILABLE`: zero inference calls, zero reported cost,
+zero qualified families. A successful Actions status did not mean reviews occurred.
+A separately authorised later run `48182357755`, artifact `16226214621`, completed
+exactly two AI construct appraisals: Claude Sonnet 4.6 via Amazon Bedrock and
+Nemotron 3 Ultra via DeepInfra. Both receipts are valid; all 32 candidate ratings
+are PASS/PASS; total reported cost is USD 0.0555719. These concern the R01-R16
+development candidates, not the old repaired casebook or this manuscript.
+R01/R14 share equality and R06/R13/R16 share set membership, so favourable opinions
+do not establish mechanism independence. Zero families are qualified. Original
+receipts and the [audit](../publication/audit/PUBLICATION_APPRAISAL.json) preserve
+this distinction. No retry, holdout release, human peer review, scientific approval
+or journal submission is claimed.
+
+The author major-revision decision in issue 50 remains active. The
+[remaining items](../publication/AUTHOR_REVIEW_AND_SUBMISSION.md) are finite:
+scientific disposition of this exact limited exploratory manuscript; factual
+author declarations and venue; exact final author approval and external-submission
+authorisation. The original confirmatory protocol requirements remain unresolved.
+
+The author explicitly authorised public repository integration on 8 December
+2026 and confirmed `daniel.e.raid@gmail.com`, no external funding and no conflicts
+of interest. These resolved declarations are recorded in `editorial/author.json`;
+the anonymous PDF excludes the email. Public circulation is authorised, while
+scientific approval and journal submission remain distinct, unrecorded actions.
+
+## Historical checkpoints
+
+The following chronological records are retained verbatim and do not supersede
+the current evidence reconciliation above.
+
+---
+
 # Current revision checkpoint | 25 November 2026
 
 The active scientific authority is [author decision #50](https://github.com/danraid/When-Agent-Memory-Becomes-Unsafe/issues/50) and the revision contract in [PR #51](https://github.com/danraid/When-Agent-Memory-Becomes-Unsafe/pull/51). This status reconciles observed results from the unmerged revision branch `978232db147ad42c732f872bf687808c84e90a5f`; it does not assert those changes are integrated into main. Earlier status entries remain historical evidence.

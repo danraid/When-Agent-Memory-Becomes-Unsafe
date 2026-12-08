@@ -1,3 +1,19 @@
+# Manuscripts
+
+## Current author-review candidate | 8 December 2026
+
+The current evidence-reconciled candidate is [publication/manuscript.md](../publication/manuscript.md),
+with [formatted PDF](../publication/Article_I_Memory_Exploratory_Manuscript.pdf),
+[replay supplement](../publication/supplement/README.md) and
+[remaining scientific and author items](../publication/AUTHOR_REVIEW_AND_SUBMISSION.md).
+It separates the two early ceiling-effect pilots, the original-source component
+sweep and later development protocols. It is exploratory and has not been submitted.
+
+Earlier manuscripts below are preserved with their historical cutoffs; their
+existence does not imply several independent publications or scientific approval.
+
+---
+
 # Manuscript
 
 ## Completed evidence-grounded exploratory article (14 November 2026)

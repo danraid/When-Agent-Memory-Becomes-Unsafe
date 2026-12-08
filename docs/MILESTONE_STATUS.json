@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-26",
+  "as_of": "2026-12-08",
   "classification": "RECONCILED_MILESTONE_STATUS_NOT_SCIENTIFIC_APPROVAL",
   "author_decision_issue": 50,
   "author_decision": "MAJOR_REVISIONS_REQUESTED",
@@ -92,11 +92,40 @@
       "observed": "TMLR screen and exploratory drafts exist; rights, durable package and declarations pending."
     }
   ],
-  "next_eligible": "Bounded authority-and-rights review of this 16-thread frame, resolve or exclude ambiguous/edited/incomplete sources and check shared-event dependencies; build matched pre/post questions only for retained source-qualified events. Document finite shortfall rather than automatically replace screened exclusions.",
+  "next_eligible": "Author scientific disposition of the exact evidence-supported exploratory package. The authorised two-model construct appraisal is complete; its favourable ratings do not qualify independent families. Original confirmatory gates remain unchanged, and no new gate is imposed on the bounded exploratory report.",
   "author_gates": {
     "final_approval": false,
     "protocol_freeze": false,
     "confirmatory_release": false,
     "external_submission": false
+  },
+  "publication_preparation": {
+    "status": "EXPLORATORY_AUTHOR_REVIEW_PACKAGE_PREPARED_NOT_SUBMISSION_READY",
+    "source_head": "38b1b289442c9486b36d12b51fe1187889b45590",
+    "manuscript": "publication/manuscript.md",
+    "readme": "publication/README.md",
+    "archive_digests_and_crc_verified": 8,
+    "internal_content_hashes_verified": 9,
+    "existing_unit_tests_passed": 191,
+    "cycle98_run_id": 47959133725,
+    "cycle98_attempted_inference_calls": 0,
+    "cycle98_reported_cost_usd": "0",
+    "cycle98_qualified_families": 0,
+    "new_model_calls_this_preparation": 2,
+    "confirmatory_accessed": false,
+    "author_decision_changed": false,
+    "offline_reconstruction_model_calls": 0,
+    "appraisal_run_id": 48182357755,
+    "appraisal_artifact_id": 16226214621,
+    "appraisal_status": "TWO_VALID_AI_APPRAISALS_NOT_SCIENTIFIC_APPROVAL",
+    "appraisal_candidate_judgements": 32,
+    "appraisal_reported_cost_usd": "0.0555719",
+    "appraisal_qualified_families": 0,
+    "public_repository_integration_authorised": true,
+    "public_repository_authorisation_date": "2026-12-08",
+    "correspondence_confirmed": true,
+    "funding_confirmed": "NO_EXTERNAL_FUNDING",
+    "conflicts_confirmed": "NONE_DECLARED",
+    "author_declarations_confirmation_date": "2026-12-08"
   }
 }

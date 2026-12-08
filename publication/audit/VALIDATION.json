@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-08",
+  "existing_unit_tests": {
+    "run": 191,
+    "passed": 191
+  },
+  "archive_sha256_and_crc_verified": 8,
+  "internal_manifest_hashes_verified": 9,
+  "early_pilot_prompt_hashes_verified": 1152,
+  "tampered_supplement_rejected": true,
+  "pdf_pages": 8,
+  "first_page_ai_disclosure": true,
+  "direct_author_identifier_scan_passed": true,
+  "tex_overfull_boxes": 0,
+  "undefined_citations": 0,
+  "visual_pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "numerical_replay": "PASS",
+  "new_model_calls": 2,
+  "confirmatory_accessed": false,
+  "scientific_approval": false,
+  "journal_submitted": false,
+  "offline_reconstruction_new_model_calls": 0,
+  "completed_ai_appraisal": {
+    "run_id": 48182357755,
+    "valid_receipts": 2,
+    "candidate_judgements": 32,
+    "reported_cost_usd": "0.0555719",
+    "qualified_families": 0
+  },
+  "author_confirmed_funding_and_conflict_statements": true,
+  "correspondence_excluded_from_anonymous_pdf": true,
+  "lossless_compression_replay_identical": true
+}

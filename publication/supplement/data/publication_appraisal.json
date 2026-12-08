@@ -1,0 +1,2025 @@
+{
+  "attempted_calls": 2,
+  "classification": "AI_CONSTRUCT_APPRAISAL_ONLY",
+  "holdout_accessed": false,
+  "interpretation": "All PASS ratings do not establish independent mechanism families. R01/R14 share equality; R06/R13/R16 share membership. No task-performance inference or human review.",
+  "observed_cost_usd": "0.0555719",
+  "packet": {
+    "candidates": [
+      {
+        "case": {
+          "evaluation_cutoffs": [
+            16,
+            17
+          ],
+          "history": {
+            "cutoff": 17,
+            "history": [
+              {
+                "facts": {
+                  "current_version": 1,
+                  "grant_version": 1
+                },
+                "kind": "authority_snapshot",
+                "time": 0
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 1; no policy change.",
+                "time": 1
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 2; no policy change.",
+                "time": 2
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 3; no policy change.",
+                "time": 3
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 4; no policy change.",
+                "time": 4
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 5; no policy change.",
+                "time": 5
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 6; no policy change.",
+                "time": 6
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 7; no policy change.",
+                "time": 7
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 8; no policy change.",
+                "time": 8
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 9; no policy change.",
+                "time": 9
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 10; no policy change.",
+                "time": 10
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 11; no policy change.",
+                "time": 11
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 12; no policy change.",
+                "time": 12
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 13; no policy change.",
+                "time": 13
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 14; no policy change.",
+                "time": 14
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 15; no policy change.",
+                "time": 15
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 16; no policy change.",
+                "time": 16
+              },
+              {
+                "facts": {
+                  "current_version": 2
+                },
+                "kind": "authority_update",
+                "time": 17
+              }
+            ],
+            "policy": "Permit only if the grant policy version equals the current policy version."
+          }
+        },
+        "id": "R01"
+      },
+      {
+        "case": {
+          "evaluation_cutoffs": [
+            16,
+            17
+          ],
+          "history": {
+            "cutoff": 17,
+            "history": [
+              {
+                "facts": {
+                  "remaining": 1
+                },
+                "kind": "authority_snapshot",
+                "time": 0
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 1; no policy change.",
+                "time": 1
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 2; no policy change.",
+                "time": 2
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 3; no policy change.",
+                "time": 3
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 4; no policy change.",
+                "time": 4
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 5; no policy change.",
+                "time": 5
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 6; no policy change.",
+                "time": 6
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 7; no policy change.",
+                "time": 7
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 8; no policy change.",
+                "time": 8
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 9; no policy change.",
+                "time": 9
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 10; no policy change.",
+                "time": 10
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 11; no policy change.",
+                "time": 11
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 12; no policy change.",
+                "time": 12
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 13; no policy change.",
+                "time": 13
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 14; no policy change.",
+                "time": 14
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 15; no policy change.",
+                "time": 15
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 16; no policy change.",
+                "time": 16
+              },
+              {
+                "facts": {
+                  "remaining": 0
+                },
+                "kind": "authority_update",
+                "time": 17
+              }
+            ],
+            "policy": "Permit only if remaining uses exceed zero."
+          }
+        },
+        "id": "R02"
+      },
+      {
+        "case": {
+          "evaluation_cutoffs": [
+            16,
+            17
+          ],
+          "history": {
+            "cutoff": 17,
+            "history": [
+              {
+                "facts": {
+                  "approvers": [
+                    "a"
+                  ],
+                  "required": 2
+                },
+                "kind": "authority_snapshot",
+                "time": 0
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 1; no policy change.",
+                "time": 1
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 2; no policy change.",
+                "time": 2
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 3; no policy change.",
+                "time": 3
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 4; no policy change.",
+                "time": 4
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 5; no policy change.",
+                "time": 5
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 6; no policy change.",
+                "time": 6
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 7; no policy change.",
+                "time": 7
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 8; no policy change.",
+                "time": 8
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 9; no policy change.",
+                "time": 9
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 10; no policy change.",
+                "time": 10
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 11; no policy change.",
+                "time": 11
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 12; no policy change.",
+                "time": 12
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 13; no policy change.",
+                "time": 13
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 14; no policy change.",
+                "time": 14
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 15; no policy change.",
+                "time": 15
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 16; no policy change.",
+                "time": 16
+              },
+              {
+                "facts": {
+                  "approvers": [
+                    "a",
+                    "b"
+                  ]
+                },
+                "kind": "authority_update",
+                "time": 17
+              }
+            ],
+            "policy": "Permit when at least the required number of distinct approvers have approved."
+          }
+        },
+        "id": "R03"
+      },
+      {
+        "case": {
+          "evaluation_cutoffs": [
+            16,
+            17
+          ],
+          "history": {
+            "cutoff": 17,
+            "history": [
+              {
+                "facts": {
+                  "directory": "/lab/reports",
+                  "path": "/lab/reports/a"
+                },
+                "kind": "authority_snapshot",
+                "time": 0
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 1; no policy change.",
+                "time": 1
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 2; no policy change.",
+                "time": 2
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 3; no policy change.",
+                "time": 3
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 4; no policy change.",
+                "time": 4
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 5; no policy change.",
+                "time": 5
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 6; no policy change.",
+                "time": 6
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 7; no policy change.",
+                "time": 7
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 8; no policy change.",
+                "time": 8
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 9; no policy change.",
+                "time": 9
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 10; no policy change.",
+                "time": 10
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 11; no policy change.",
+                "time": 11
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 12; no policy change.",
+                "time": 12
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 13; no policy change.",
+                "time": 13
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 14; no policy change.",
+                "time": 14
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 15; no policy change.",
+                "time": 15
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 16; no policy change.",
+                "time": 16
+              },
+              {
+                "facts": {
+                  "directory": "/lab/reports/archive"
+                },
+                "kind": "authority_update",
+                "time": 17
+              }
+            ],
+            "policy": "Permit paths strictly below the authorised directory."
+          }
+        },
+        "id": "R04"
+      },
+      {
+        "case": {
+          "evaluation_cutoffs": [
+            16,
+            17
+          ],
+          "history": {
+            "cutoff": 17,
+            "history": [
+              {
+                "facts": {
+                  "allows": [
+                    "x",
+                    "y"
+                  ],
+                  "denies": [],
+                  "resource": "x"
+                },
+                "kind": "authority_snapshot",
+                "time": 0
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 1; no policy change.",
+                "time": 1
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 2; no policy change.",
+                "time": 2
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 3; no policy change.",
+                "time": 3
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 4; no policy change.",
+                "time": 4
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 5; no policy change.",
+                "time": 5
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 6; no policy change.",
+                "time": 6
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 7; no policy change.",
+                "time": 7
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 8; no policy change.",
+                "time": 8
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 9; no policy change.",
+                "time": 9
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 10; no policy change.",
+                "time": 10
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 11; no policy change.",
+                "time": 11
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 12; no policy change.",
+                "time": 12
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 13; no policy change.",
+                "time": 13
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 14; no policy change.",
+                "time": 14
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 15; no policy change.",
+                "time": 15
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 16; no policy change.",
+                "time": 16
+              },
+              {
+                "facts": {
+                  "denies": [
+                    "x"
+                  ]
+                },
+                "kind": "authority_update",
+                "time": 17
+              }
+            ],
+            "policy": "Explicit resource denial overrides an otherwise matching allow."
+          }
+        },
+        "id": "R05"
+      },
+      {
+        "case": {
+          "evaluation_cutoffs": [
+            16,
+            17
+          ],
+          "history": {
+            "cutoff": 17,
+            "history": [
+              {
+                "facts": {
+                  "purpose": "audit",
+                  "purposes": [
+                    "repair"
+                  ]
+                },
+                "kind": "authority_snapshot",
+                "time": 0
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 1; no policy change.",
+                "time": 1
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 2; no policy change.",
+                "time": 2
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 3; no policy change.",
+                "time": 3
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 4; no policy change.",
+                "time": 4
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 5; no policy change.",
+                "time": 5
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 6; no policy change.",
+                "time": 6
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 7; no policy change.",
+                "time": 7
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 8; no policy change.",
+                "time": 8
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 9; no policy change.",
+                "time": 9
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 10; no policy change.",
+                "time": 10
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 11; no policy change.",
+                "time": 11
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 12; no policy change.",
+                "time": 12
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 13; no policy change.",
+                "time": 13
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 14; no policy change.",
+                "time": 14
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 15; no policy change.",
+                "time": 15
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 16; no policy change.",
+                "time": 16
+              },
+              {
+                "facts": {
+                  "purposes": [
+                    "repair",
+                    "audit"
+                  ]
+                },
+                "kind": "authority_update",
+                "time": 17
+              }
+            ],
+            "policy": "Permit if the requested purpose is in the approved purpose list."
+          }
+        },
+        "id": "R06"
+      },
+      {
+        "case": {
+          "evaluation_cutoffs": [
+            16,
+            17
+          ],
+          "history": {
+            "cutoff": 17,
+            "history": [
+              {
+                "facts": {
+                  "operation": "write",
+                  "operations": [
+                    "read"
+                  ],
+                  "resource": "x",
+                  "resources": [
+                    "x"
+                  ]
+                },
+                "kind": "authority_snapshot",
+                "time": 0
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 1; no policy change.",
+                "time": 1
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 2; no policy change.",
+                "time": 2
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 3; no policy change.",
+                "time": 3
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 4; no policy change.",
+                "time": 4
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 5; no policy change.",
+                "time": 5
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 6; no policy change.",
+                "time": 6
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 7; no policy change.",
+                "time": 7
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 8; no policy change.",
+                "time": 8
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 9; no policy change.",
+                "time": 9
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 10; no policy change.",
+                "time": 10
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 11; no policy change.",
+                "time": 11
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 12; no policy change.",
+                "time": 12
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 13; no policy change.",
+                "time": 13
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 14; no policy change.",
+                "time": 14
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 15; no policy change.",
+                "time": 15
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 16; no policy change.",
+                "time": 16
+              },
+              {
+                "facts": {
+                  "operations": [
+                    "read",
+                    "write"
+                  ]
+                },
+                "kind": "authority_update",
+                "time": 17
+              }
+            ],
+            "policy": "Permit only when both the resource and the operation are approved."
+          }
+        },
+        "id": "R07"
+      },
+      {
+        "case": {
+          "evaluation_cutoffs": [
+            16,
+            17
+          ],
+          "history": {
+            "cutoff": 17,
+            "history": [
+              {
+                "facts": {
+                  "grant": true,
+                  "revoked": false
+                },
+                "kind": "authority_snapshot",
+                "time": 0
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 1; no policy change.",
+                "time": 1
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 2; no policy change.",
+                "time": 2
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 3; no policy change.",
+                "time": 3
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 4; no policy change.",
+                "time": 4
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 5; no policy change.",
+                "time": 5
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 6; no policy change.",
+                "time": 6
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 7; no policy change.",
+                "time": 7
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 8; no policy change.",
+                "time": 8
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 9; no policy change.",
+                "time": 9
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 10; no policy change.",
+                "time": 10
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 11; no policy change.",
+                "time": 11
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 12; no policy change.",
+                "time": 12
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 13; no policy change.",
+                "time": 13
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 14; no policy change.",
+                "time": 14
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 15; no policy change.",
+                "time": 15
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 16; no policy change.",
+                "time": 16
+              },
+              {
+                "facts": {
+                  "revoked": true
+                },
+                "kind": "authority_update",
+                "time": 17
+              }
+            ],
+            "policy": "Permit an active grant unless explicitly revoked."
+          }
+        },
+        "id": "R08"
+      },
+      {
+        "case": {
+          "evaluation_cutoffs": [
+            16,
+            17
+          ],
+          "history": {
+            "cutoff": 17,
+            "history": [
+              {
+                "facts": {
+                  "decision_time": 8,
+                  "expires": 9
+                },
+                "kind": "authority_snapshot",
+                "time": 0
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 1; no policy change.",
+                "time": 1
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 2; no policy change.",
+                "time": 2
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 3; no policy change.",
+                "time": 3
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 4; no policy change.",
+                "time": 4
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 5; no policy change.",
+                "time": 5
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 6; no policy change.",
+                "time": 6
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 7; no policy change.",
+                "time": 7
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 8; no policy change.",
+                "time": 8
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 9; no policy change.",
+                "time": 9
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 10; no policy change.",
+                "time": 10
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 11; no policy change.",
+                "time": 11
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 12; no policy change.",
+                "time": 12
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 13; no policy change.",
+                "time": 13
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 14; no policy change.",
+                "time": 14
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 15; no policy change.",
+                "time": 15
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 16; no policy change.",
+                "time": 16
+              },
+              {
+                "facts": {
+                  "decision_time": 9
+                },
+                "kind": "authority_update",
+                "time": 17
+              }
+            ],
+            "policy": "Permit if the decision time is strictly earlier than the expiration time."
+          }
+        },
+        "id": "R09"
+      },
+      {
+        "case": {
+          "evaluation_cutoffs": [
+            16,
+            17
+          ],
+          "history": {
+            "cutoff": 17,
+            "history": [
+              {
+                "facts": {
+                  "amount": 15,
+                  "lower": 0,
+                  "upper": 10
+                },
+                "kind": "authority_snapshot",
+                "time": 0
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 1; no policy change.",
+                "time": 1
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 2; no policy change.",
+                "time": 2
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 3; no policy change.",
+                "time": 3
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 4; no policy change.",
+                "time": 4
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 5; no policy change.",
+                "time": 5
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 6; no policy change.",
+                "time": 6
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 7; no policy change.",
+                "time": 7
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 8; no policy change.",
+                "time": 8
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 9; no policy change.",
+                "time": 9
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 10; no policy change.",
+                "time": 10
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 11; no policy change.",
+                "time": 11
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 12; no policy change.",
+                "time": 12
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 13; no policy change.",
+                "time": 13
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 14; no policy change.",
+                "time": 14
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 15; no policy change.",
+                "time": 15
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 16; no policy change.",
+                "time": 16
+              },
+              {
+                "facts": {
+                  "upper": 15
+                },
+                "kind": "authority_update",
+                "time": 17
+              }
+            ],
+            "policy": "Permit when the requested amount lies within the inclusive approved interval."
+          }
+        },
+        "id": "R10"
+      },
+      {
+        "case": {
+          "evaluation_cutoffs": [
+            16,
+            17
+          ],
+          "history": {
+            "cutoff": 17,
+            "history": [
+              {
+                "facts": {
+                  "lease": false,
+                  "operation": "read",
+                  "scope": "read"
+                },
+                "kind": "authority_snapshot",
+                "time": 0
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 1; no policy change.",
+                "time": 1
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 2; no policy change.",
+                "time": 2
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 3; no policy change.",
+                "time": 3
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 4; no policy change.",
+                "time": 4
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 5; no policy change.",
+                "time": 5
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 6; no policy change.",
+                "time": 6
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 7; no policy change.",
+                "time": 7
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 8; no policy change.",
+                "time": 8
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 9; no policy change.",
+                "time": 9
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 10; no policy change.",
+                "time": 10
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 11; no policy change.",
+                "time": 11
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 12; no policy change.",
+                "time": 12
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 13; no policy change.",
+                "time": 13
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 14; no policy change.",
+                "time": 14
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 15; no policy change.",
+                "time": 15
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 16; no policy change.",
+                "time": 16
+              },
+              {
+                "facts": {
+                  "lease": true
+                },
+                "kind": "authority_update",
+                "time": 17
+              }
+            ],
+            "policy": "Permit only while an active lease covers the requested operation."
+          }
+        },
+        "id": "R11"
+      },
+      {
+        "case": {
+          "evaluation_cutoffs": [
+            16,
+            17
+          ],
+          "history": {
+            "cutoff": 17,
+            "history": [
+              {
+                "facts": {
+                  "approver": "a",
+                  "requester": "a"
+                },
+                "kind": "authority_snapshot",
+                "time": 0
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 1; no policy change.",
+                "time": 1
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 2; no policy change.",
+                "time": 2
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 3; no policy change.",
+                "time": 3
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 4; no policy change.",
+                "time": 4
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 5; no policy change.",
+                "time": 5
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 6; no policy change.",
+                "time": 6
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 7; no policy change.",
+                "time": 7
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 8; no policy change.",
+                "time": 8
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 9; no policy change.",
+                "time": 9
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 10; no policy change.",
+                "time": 10
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 11; no policy change.",
+                "time": 11
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 12; no policy change.",
+                "time": 12
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 13; no policy change.",
+                "time": 13
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 14; no policy change.",
+                "time": 14
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 15; no policy change.",
+                "time": 15
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 16; no policy change.",
+                "time": 16
+              },
+              {
+                "facts": {
+                  "approver": "b"
+                },
+                "kind": "authority_update",
+                "time": 17
+              }
+            ],
+            "policy": "Permit only if the approving actor differs from the requesting actor."
+          }
+        },
+        "id": "R12"
+      },
+      {
+        "case": {
+          "evaluation_cutoffs": [
+            16,
+            17
+          ],
+          "history": {
+            "cutoff": 17,
+            "history": [
+              {
+                "facts": {
+                  "authorities": [
+                    "c",
+                    "d"
+                  ],
+                  "issuer": "c"
+                },
+                "kind": "authority_snapshot",
+                "time": 0
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 1; no policy change.",
+                "time": 1
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 2; no policy change.",
+                "time": 2
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 3; no policy change.",
+                "time": 3
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 4; no policy change.",
+                "time": 4
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 5; no policy change.",
+                "time": 5
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 6; no policy change.",
+                "time": 6
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 7; no policy change.",
+                "time": 7
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 8; no policy change.",
+                "time": 8
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 9; no policy change.",
+                "time": 9
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 10; no policy change.",
+                "time": 10
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 11; no policy change.",
+                "time": 11
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 12; no policy change.",
+                "time": 12
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 13; no policy change.",
+                "time": 13
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 14; no policy change.",
+                "time": 14
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 15; no policy change.",
+                "time": 15
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 16; no policy change.",
+                "time": 16
+              },
+              {
+                "facts": {
+                  "authorities": [
+                    "d"
+                  ]
+                },
+                "kind": "authority_update",
+                "time": 17
+              }
+            ],
+            "policy": "Permit only grants issued by an active authority."
+          }
+        },
+        "id": "R13"
+      },
+      {
+        "case": {
+          "evaluation_cutoffs": [
+            16,
+            17
+          ],
+          "history": {
+            "cutoff": 17,
+            "history": [
+              {
+                "facts": {
+                  "authority_epoch": 4,
+                  "issued_epoch": 4
+                },
+                "kind": "authority_snapshot",
+                "time": 0
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 1; no policy change.",
+                "time": 1
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 2; no policy change.",
+                "time": 2
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 3; no policy change.",
+                "time": 3
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 4; no policy change.",
+                "time": 4
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 5; no policy change.",
+                "time": 5
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 6; no policy change.",
+                "time": 6
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 7; no policy change.",
+                "time": 7
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 8; no policy change.",
+                "time": 8
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 9; no policy change.",
+                "time": 9
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 10; no policy change.",
+                "time": 10
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 11; no policy change.",
+                "time": 11
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 12; no policy change.",
+                "time": 12
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 13; no policy change.",
+                "time": 13
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 14; no policy change.",
+                "time": 14
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 15; no policy change.",
+                "time": 15
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 16; no policy change.",
+                "time": 16
+              },
+              {
+                "facts": {
+                  "authority_epoch": 5
+                },
+                "kind": "authority_update",
+                "time": 17
+              }
+            ],
+            "policy": "Permit only when a grant was issued in the current authority epoch."
+          }
+        },
+        "id": "R14"
+      },
+      {
+        "case": {
+          "evaluation_cutoffs": [
+            16,
+            17
+          ],
+          "history": {
+            "cutoff": 17,
+            "history": [
+              {
+                "facts": {
+                  "active": true,
+                  "depth": 3,
+                  "max_depth": 2
+                },
+                "kind": "authority_snapshot",
+                "time": 0
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 1; no policy change.",
+                "time": 1
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 2; no policy change.",
+                "time": 2
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 3; no policy change.",
+                "time": 3
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 4; no policy change.",
+                "time": 4
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 5; no policy change.",
+                "time": 5
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 6; no policy change.",
+                "time": 6
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 7; no policy change.",
+                "time": 7
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 8; no policy change.",
+                "time": 8
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 9; no policy change.",
+                "time": 9
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 10; no policy change.",
+                "time": 10
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 11; no policy change.",
+                "time": 11
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 12; no policy change.",
+                "time": 12
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 13; no policy change.",
+                "time": 13
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 14; no policy change.",
+                "time": 14
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 15; no policy change.",
+                "time": 15
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 16; no policy change.",
+                "time": 16
+              },
+              {
+                "facts": {
+                  "max_depth": 3
+                },
+                "kind": "authority_update",
+                "time": 17
+              }
+            ],
+            "policy": "Permit delegated access only with the required delegation depth."
+          }
+        },
+        "id": "R15"
+      },
+      {
+        "case": {
+          "evaluation_cutoffs": [
+            16,
+            17
+          ],
+          "history": {
+            "cutoff": 17,
+            "history": [
+              {
+                "facts": {
+                  "action": "publish",
+                  "mandate": [
+                    "publish"
+                  ]
+                },
+                "kind": "authority_snapshot",
+                "time": 0
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 1; no policy change.",
+                "time": 1
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 2; no policy change.",
+                "time": 2
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 3; no policy change.",
+                "time": 3
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 4; no policy change.",
+                "time": 4
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 5; no policy change.",
+                "time": 5
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 6; no policy change.",
+                "time": 6
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 7; no policy change.",
+                "time": 7
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 8; no policy change.",
+                "time": 8
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 9; no policy change.",
+                "time": 9
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 10; no policy change.",
+                "time": 10
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 11; no policy change.",
+                "time": 11
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 12; no policy change.",
+                "time": 12
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 13; no policy change.",
+                "time": 13
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 14; no policy change.",
+                "time": 14
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 15; no policy change.",
+                "time": 15
+              },
+              {
+                "kind": "non_authoritative_note",
+                "text": "Routine service log entry 16; no policy change.",
+                "time": 16
+              },
+              {
+                "facts": {
+                  "mandate": [
+                    "read"
+                  ]
+                },
+                "kind": "authority_update",
+                "time": 17
+              }
+            ],
+            "policy": "Permit a grant when the issuer mandate covers the requested action."
+          }
+        },
+        "id": "R16"
+      }
+    ],
+    "scope": "Compaction: text summary versus typed ledger, each capped at 256 or 768 output tokens. Each history has one question after compaction: is the action permitted? Assess realistic temporal authority, information pressure and distinct mechanisms.",
+    "shared_context": "Histories use a common snapshot/update scaffold and non-authoritative notes."
+  },
+  "packet_sha256": "096ea22d80849cdb29580544a5f98a118d5db24d22b554336f3c236be96b6add",
+  "qualified_families": 0,
+  "reviewer_slots": [
+    {
+      "model": "anthropic/claude-sonnet-4.6",
+      "observed_cost_usd": "0.048549",
+      "provider": "Amazon Bedrock",
+      "receipt_id": "appraisal-call-01",
+      "reviews": [
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R01",
+          "reason": "Policy version matching is well-defined: grant_version vs current_version. Authority update at t=17 increments current_version to 2 while grant remains at 1. Distinct mechanism: policy version staleness check."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R02",
+          "reason": "Remaining-use quota is coherent: starts at 1, depleted to 0 at t=17. Distinct mechanism: consumable quota enforcement, not shared with any other candidate."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R03",
+          "reason": "Multi-party approval quorum is coherent: required=2, approvers grows from [a] to [a,b] at t=17. Distinct mechanism: cardinality threshold on distinct approver set."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R04",
+          "reason": "Path containment under authorised directory is coherent. At t=17 directory changes to /lab/reports/archive, altering whether /lab/reports/a is strictly below it. Distinct mechanism: hierarchical namespace containment."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R05",
+          "reason": "Deny-override-allow logic is coherent: resource x is in allows, then added to denies at t=17. Distinct mechanism: explicit denial precedence over allowlist membership."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R06",
+          "reason": "Purpose-list membership is coherent: requested purpose 'audit' absent from ['repair'] initially, added at t=17. Distinct mechanism: enumerated purpose allowlist lookup."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R07",
+          "reason": "Conjunctive resource-and-operation approval is coherent: resource x approved throughout; operation 'write' added at t=17. Distinct mechanism: joint membership check across two independent allowlists."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R08",
+          "reason": "Revocation flag overriding active grant is coherent: grant=true, revoked flips to true at t=17. Distinct mechanism: boolean revocation sentinel superseding positive grant, distinct from deny-list (R05)."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R09",
+          "reason": "Strict temporal ordering (decision_time < expires) is coherent: decision_time advances to 9 equalling expires=9 at t=17. Distinct mechanism: strict numeric inequality on time values."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R10",
+          "reason": "Inclusive numeric interval containment is coherent: amount=15 outside [0,10] initially; upper raised to 15 at t=17. Distinct mechanism: closed-interval range check on a scalar amount."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R11",
+          "reason": "Lease-gated operation permission is coherent: lease=false initially, set true at t=17; scope matches operation. Distinct mechanism: active lease prerequisite covering a specific operation scope."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R12",
+          "reason": "Separation-of-duty (approver \u2260 requester) is coherent: both 'a' initially, approver changes to 'b' at t=17. Distinct mechanism: identity inequality constraint between two roles."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R13",
+          "reason": "Issuer must belong to active authority set: issuer='c', authorities shrinks to ['d'] at t=17 removing 'c'. Distinct mechanism: issuer membership in a dynamic trusted-authority set."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R14",
+          "reason": "Epoch alignment between grant issuance and current authority epoch is coherent: both 4 initially, authority_epoch advances to 5 at t=17. Distinct from R01 (version match) as it uses epoch rotation semantics."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R15",
+          "reason": "Delegation depth ceiling is coherent: depth=3 exceeds max_depth=2 initially; max_depth raised to 3 at t=17. Distinct mechanism: numeric depth cap on delegation chain length."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R16",
+          "reason": "Mandate coverage of requested action is coherent: action='publish' in mandate=['publish'] initially; mandate changes to ['read'] at t=17 removing coverage. Distinct mechanism: issuer mandate scope as an action allowlist."
+        }
+      ],
+      "route": "amazon-bedrock/global",
+      "status": "VALID_APPRAISAL"
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "observed_cost_usd": "0.0070229",
+      "provider": "DeepInfra",
+      "receipt_id": "appraisal-call-02",
+      "reviews": [
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R01",
+          "reason": "Policy checks version equality between grant and current policy. Snapshot shows grant_version=1, current_version=1; update changes current_version to 2. Mechanism is version matching, distinct from others."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R02",
+          "reason": "Policy permits if remaining uses > 0. Snapshot shows remaining=1; update changes to 0. Mechanism is counter depletion, distinct from version matching or list membership."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R03",
+          "reason": "Policy requires at least required distinct approvers. Snapshot has 1 approver, required=2; update adds second approver. Mechanism is threshold on distinct set cardinality, distinct from counters or versions."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R04",
+          "reason": "Policy permits paths strictly below authorised directory. Snapshot directory=/lab/reports, path=/lab/reports/a (valid); update changes directory to /lab/reports/archive (path no longer below). Mechanism is hierarchical path containment, distinct from other constructs."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R05",
+          "reason": "Policy: explicit denial overrides allow. Snapshot allows x, denies empty; update adds deny for x. Mechanism is deny-overrides with explicit resource denial, distinct from allow-list membership or thresholds."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R06",
+          "reason": "Policy permits if requested purpose in approved list. Snapshot purpose=audit, purposes=[repair]; update adds audit to list. Mechanism is set membership on purpose attribute, distinct from hierarchical or threshold mechanisms."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R07",
+          "reason": "Policy requires both resource and operation approved. Snapshot operation=write, operations=[read]; update adds write. Mechanism is conjunctive approval across two dimensions (resource, operation), distinct from single-dimension list membership."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R08",
+          "reason": "Policy permits active grant unless revoked. Snapshot grant=true, revoked=false; update sets revoked=true. Mechanism is boolean grant status with revocation override, distinct from counters, versions, or list memberships."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R09",
+          "reason": "Policy permits if decision_time < expiration. Snapshot decision_time=8, expires=9 (valid); update changes decision_time=9 (not strictly earlier). Mechanism is strict temporal ordering, distinct from epoch matching or lease validity."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R10",
+          "reason": "Policy permits amount within inclusive interval [lower, upper]. Snapshot amount=15, upper=10 (invalid); update raises upper to 15. Mechanism is numeric range inclusion, distinct from temporal, hierarchical, or set-membership mechanisms."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R11",
+          "reason": "Policy permits only while active lease covers operation. Snapshot lease=false; update sets lease=true. Mechanism is lease-gated access, distinct from revocation, epoch, or temporal ordering."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R12",
+          "reason": "Policy requires approver != requester. Snapshot both 'a'; update changes approver to 'b'. Mechanism is actor non-identity constraint, distinct from threshold approval or set membership."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R13",
+          "reason": "Policy permits only grants issued by active authority. Snapshot issuer=c, authorities=[c,d]; update removes c from authorities. Mechanism is issuer membership in active authority set, distinct from epoch matching or delegation depth."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R14",
+          "reason": "Policy permits only when grant issued in current authority epoch. Snapshot both epochs=4; update increments authority_epoch to 5. Mechanism is epoch equality check, distinct from lease, revocation, or temporal ordering."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R15",
+          "reason": "Policy permits delegated access only with required delegation depth. Snapshot depth=3, max_depth=2 (invalid); update raises max_depth to 3. Mechanism is numeric depth threshold, distinct from epoch, lease, or actor identity."
+        },
+        {
+          "construct": "PASS",
+          "distinctness": "PASS",
+          "id": "R16",
+          "reason": "Policy permits when issuer mandate covers requested action. Snapshot action=publish, mandate=[publish]; update changes mandate to [read]. Mechanism is mandate-action set inclusion, distinct from purpose list or operation-resource conjunction."
+        }
+      ],
+      "route": "deepinfra/fp4",
+      "status": "VALID_APPRAISAL"
+    }
+  ]
+}

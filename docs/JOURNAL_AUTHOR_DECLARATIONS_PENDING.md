@@ -1,20 +1,25 @@
-# Journal submission declarations | information to be confirmed by author
+# Journal submission declarations | confirmed facts and remaining items
 
 **Do not invent or pre-check declarations.** A real journal submission must use the current official journal instructions.
 
 | Declaration | Current verified state | Required action |
 | --- | --- | --- |
-| Full legal author name | Public manuscript lists Daniel Raaid; anonymous draft omits author | Confirm exact journal byline and order |
-| Affiliation | Not verified for this manuscript | Confirm true institution or independent researcher status |
-| ORCID and contact | Not verified | Confirm author-owned details |
-| Funding | Not verified | Declare true funders or explicitly none after author check |
-| Conflicts of interest | Not verified | Complete accurate statement |
+| Author name | Daniel Raaid, previously confirmed | Use recorded name; anonymous PDF omits the identifying byline |
+| Affiliation | `editorial/author.json` records author-confirmed Independent Researcher | Use the recorded affiliation; no institution inferred |
+| Corresponding contact | daniel.e.raid@gmail.com, directly confirmed by user on 8 December 2026 | Resolved; include in author metadata, suppress in anonymous PDF |
+| ORCID | Not supplied | Provide only if applicable to the selected venue |
+| Funding | This work received no external funding. User confirmed 8 December 2026 | Resolved; included in manuscript |
+| Conflicts of interest | The author declares no conflicts of interest. User confirmed 8 December 2026 | Resolved; included in manuscript |
 | Ethical oversight | No human participant study claimed; review applicability not independently verified | Confirm jurisdiction and journal policy |
 | AI assistance | AI used in drafting/advisory; no human peer-review inference | Confirm exact tools and required journal disclosure |
-| Code and data | Named public GitHub repository; original Actions artifacts may expire | Create durable anonymised reproducibility archive and validate access |
+| Code and data | Original result archives recovered; identifier-screened offline supplement prepared in publication/ | Review the packaged candidate and final archive access before submission |
 | Copyright/licences | Public upstream corpus is third-party authored | Review permitted redistribution and source attribution |
-| Target journal | TMLR only a candidate | Confirm article type, official template, anonymisation and OpenReview policies |
+| Target journal | TMLR remains a candidate; official style and current instructions checked on 8 December | Author selects venue and confirms OpenReview profile/declarations |
 | Final paper sign-off | Not recorded | Author reads and approves exact frozen version |
 | Submission receipt | None | Submit only after all genuine scientific/editorial gates |
 
-**Status:** PENDING AUTHOR DECLARATIONS; NO SUBMISSION.
+**Public repository circulation:** explicitly authorised by the user on 8 December
+2026. This is separate from scientific approval and journal submission.
+
+**Status:** CONTACT, AFFILIATION, FUNDING AND CONFLICTS CONFIRMED; remaining venue,
+rights, oversight and final scientific/submission declarations unresolved; no submission.
