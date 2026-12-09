@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "classification": "EXPLORATORY_PACKAGE_READY_FOR_AUTHOR_EVALUATION",
   "journal_submitted": false,
   "original_confirmatory_programme_complete": false,
@@ -7,8 +7,8 @@
   "files": [
     {
       "path": "AUTHOR_REVIEW_AND_SUBMISSION.md",
-      "bytes": 6033,
-      "sha256": "315e40032d61263d9fca4b90d3bb061433d95448edb49beac7eea42aa6b3cf92"
+      "bytes": 6088,
+      "sha256": "4453632bc3cc09e70cb75a7d63ee445e18d9af3a860056678b818a6042885247"
     },
     {
       "path": "Article_I_Memory_Exploratory_Manuscript.pdf",

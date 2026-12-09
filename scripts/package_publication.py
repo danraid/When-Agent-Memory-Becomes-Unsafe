@@ -30,7 +30,7 @@ def main():
     files += [p for folder in ("audit", "figures") for p in (PUB / folder).iterdir() if p.is_file()]
     files += [p for p in (PUB / "evidence").rglob("*") if p.is_file()] + supplement
     manifest = {
-        "as_of": "2026-12-08",
+        "as_of": "2026-12-09",
         "classification": "EXPLORATORY_PACKAGE_READY_FOR_AUTHOR_EVALUATION",
         "journal_submitted": False,
         "original_confirmatory_programme_complete": False,

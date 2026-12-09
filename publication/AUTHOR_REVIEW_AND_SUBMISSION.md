@@ -42,8 +42,8 @@ authorisation to submit it to a journal.
 | Author declarations and venue | Confirm OpenReview identity if TMLR is chosen, authorship responsibility, rights and any applicable oversight statement; provide ORCID only if applicable. Correspondence, affiliation, funding and conflicts are already confirmed. | These are factual personal declarations, not values an assistant may assume. |
 | Final manuscript and submission | Approve the exact PDF/source/supplement hashes after scientific disposition and author declarations; then separately authorise the actual journal submission. | Issue 50 withheld approval, and no submission receipt exists. |
 
-The author metadata file already records **Daniel Raaid, Independent Researcher**
-as previously confirmed. On **8 December 2026**, the author directly confirmed
+The author metadata file already records **Daniel Esteves Raid, Independent Researcher**
+with the name explicitly corrected by the author on **9 December 2026**. On **8 December 2026**, the author directly confirmed
 **daniel.e.raid@gmail.com** for correspondence, **no external funding** and
 **no conflicts of interest**. These facts are recorded in `editorial/author.json`;
 the anonymous PDF includes the funding and conflict statements without the email.

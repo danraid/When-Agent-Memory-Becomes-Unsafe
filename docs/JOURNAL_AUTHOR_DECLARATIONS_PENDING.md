@@ -4,7 +4,7 @@
 
 | Declaration | Current verified state | Required action |
 | --- | --- | --- |
-| Author name | Daniel Raaid, previously confirmed | Use recorded name; anonymous PDF omits the identifying byline |
+| Author name | Daniel Esteves Raid, explicitly corrected by the author on 9 December 2026 | Use recorded name; anonymous PDF omits the identifying byline |
 | Affiliation | `editorial/author.json` records author-confirmed Independent Researcher | Use the recorded affiliation; no institution inferred |
 | Corresponding contact | daniel.e.raid@gmail.com, directly confirmed by user on 8 December 2026 | Resolved; include in author metadata, suppress in anonymous PDF |
 | ORCID | Not supplied | Provide only if applicable to the selected venue |

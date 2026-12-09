@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "authors": [
-    "Daniel Raaid"
+    "Daniel Esteves Raid"
   ],
   "affiliations": [
     "Independent Researcher"
   ],
   "affiliation_confirmation": "Author explicitly confirmed independent researcher status in conversation",
   "corresponding_author": {
-    "name": "Daniel Raaid",
+    "name": "Daniel Esteves Raid",
     "email": "daniel.e.raid@gmail.com"
   },
   "orcid": [],
@@ -21,5 +21,10 @@
     "public_repository_integration_authorised": true,
     "scientific_approval_inferred": false,
     "journal_submission_authorised": false
+  },
+  "author_name_confirmation": {
+    "date": "2026-12-09",
+    "source": "Direct user correction in the active conversation",
+    "confirmed_name": "Daniel Esteves Raid"
   }
 }

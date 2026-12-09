@@ -51,4 +51,4 @@ Set `OPENAI_API_KEY` in **this repository's** GitHub Actions secrets; the source
 
 See `docs/SCIENTIFIC_DESIGN.md`, `docs/IMPLEMENTATION_PLAN.json`, `docs/STATUS.md` and `literature/SCREENING_CANDIDATES.md`. Source discovery is not the same as verified full text. The original hub's technical homologation results do not count as this article's observations.
 
-**Author:** Daniel Raaid. Independent Researcher (previously confirmed). Correspondence: daniel.e.raid@gmail.com. On 8 December 2026 the author confirmed no external funding and no conflicts of interest, and authorised public repository integration. ORCID and target journal remain unset; scientific approval and journal submission are separate.
+**Author:** Daniel Esteves Raid (name explicitly corrected by the author on 9 December 2026). Independent Researcher (previously confirmed). Correspondence: daniel.e.raid@gmail.com. On 8 December 2026 the author confirmed no external funding and no conflicts of interest, and authorised public repository integration. ORCID and target journal remain unset; scientific approval and journal submission are separate.
